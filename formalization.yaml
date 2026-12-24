@@ -42,7 +42,7 @@ sources:
     author_endorsement: not-contacted
     note: "Proposition 1, the identity between expected movement and expected uncertainty reduction for a martingale of beliefs."
   - title: "How to Hedge an Option Against an Adversary: Black-Scholes Pricing is Minimax Optimal"
-    authors: ["Jacob Abernethy", "Peter L. Bartlett", "Rafael M. Frongillo", "Andre Wibisono"]
+    authors: ["Jacob Abernethy", "Peter L. Bartlett", "Rafael Frongillo", "Andre Wibisono"]
     id: "NeurIPS-2013-hedge-an-option"
     type: paper
     location: "NeurIPS 2013"
@@ -89,8 +89,8 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Pathwise formulas for the number of trades and the realized profit of given rules, by excursions of a fixed size."
-  - title: "Truncated Variation, Upward Truncated Variation and Downward Truncated Variation of Brownian Motion with Drift"
-    authors: ["Rafal M. Lochowski"]
+  - title: "Truncated Variation, Upward Truncated Variation and Downward Truncated Variation of Brownian Motion with Drift - their Characteristics and Applications"
+    authors: ["Rafał Łochowski"]
     id: "arXiv:0912.4533"
     type: paper
     location: "https://arxiv.org/abs/0912.4533"
