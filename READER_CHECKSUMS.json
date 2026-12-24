@@ -20,35 +20,35 @@
     },
     {
       "path": "CoarseMoveCountTradeableVolatilitySynthesis/fidelity.json",
-      "source_sha256": "79db467064ee51db23fa57cf3da7e01392caf09b52190eb07b406ea2cb8746eb",
-      "source_lines": 888,
-      "reader_sha256": "eb8dc5be8baed6af1abc6c6142438443cd7c89420d7e04ea0e601fdaeca8c9b4",
-      "reader_lines": 852,
+      "source_sha256": "65f57fe8ef511b26455b68dcf57d3eb38a9c8eba667c2b4ec2d22c5ea8867fe0",
+      "source_lines": 748,
+      "reader_sha256": "8cbb0acf89245efcdf614d84a3ebdf84221fa0389518f61c0d1b21ec4f7b2bb2",
+      "reader_lines": 713,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "CoarseMoveCountTradeableVolatilitySynthesis/receipt.json",
-      "source_sha256": "ee1c7a515df1ac6cd01eb3daf864e2981bcdd4c121ca775296931757902dcae5",
-      "source_lines": 7562,
-      "reader_sha256": "10fbbf186cb73db78b5ad69af9a4dcdddda5de6090b68602039fb4e116a63f18",
-      "reader_lines": 6925,
+      "source_sha256": "9436d45bd36f4bd68b996cec0bd0c64308db5023e141105bb8b5e304c70bea20",
+      "source_lines": 7565,
+      "reader_sha256": "164166a8f52c7f5012cf299421219f65ae7f2263911191ea2a66589cd789983b",
+      "reader_lines": 6926,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "ca6e5badab4e09041262271d98307d394b3c6e8b272a88dde741043c9d6fd000",
+      "source_sha256": "8e60ff5c636a386b1e8d0b462c3d0aaeaf3cf2d6dbe2f0bb3718892b920b7fa8",
       "source_lines": 103,
-      "reader_sha256": "5fcd2b3cbc14165528d04592aa64e59400f5aa86a44ba297fc5421736e2f3c6b",
+      "reader_sha256": "73e838eb144835f2d89eefd68a7cd7aa9e20c3f0a46e0bda1367fcf23bb09115",
       "reader_lines": 105,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "9de3262c8bb5189e4e044552307113ed7a73a0ceecc03b319857c2acb705cd17",
-      "source_lines": 176,
-      "reader_sha256": "20f6a7284ae51d30c91a70d9a96b825399fdfc9a8a24e4b1eaacae3b4e4ee40a",
-      "reader_lines": 176,
-      "summary": "standalone reader metadata export; reader prose normalized"
+      "source_sha256": "23f840da241167ca451f57b70a5a8353ec7eafac65e82763ec1d0a4e66d9c27c",
+      "source_lines": 188,
+      "reader_sha256": "841c81299e011e43b4b4b25c590e7942e9dc8e5f0a358d72e0c602ff89cec7e6",
+      "reader_lines": 188,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "sources/litsearch.md",

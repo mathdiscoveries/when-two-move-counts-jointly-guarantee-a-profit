@@ -71,7 +71,7 @@ where Lean argues differently.
 - `CoarseMoveCountTradeableVolatilitySynthesis/Sanity.lean` tests the definitions on small examples
   and gives inputs that satisfy the hypotheses of the theorems.
 - `CoarseMoveCountTradeableVolatilitySynthesis/Verify.lean` prints the axioms of the 14 theorems and
-  of the other public theorems of the library.
+  of the other public theorems of the library. The 847 queries cover the proved library, including 104 tests and witnesses. The 17 audited claims split the worked example into joint and single-count claims. The comparison list contains 14 theorems and no definitions.
 
 ## Checking the package
 
@@ -92,7 +92,7 @@ papers is used as a hypothesis.
 - *[Continuous-time trading and emergence of volatility](https://arxiv.org/abs/0712.1483)* (`arXiv:0712.1483`). Theorem 1 on the variation exponent of a price path. It has a single vanishing grid and no trading cost.
 - *[Robust Hedging with Proportional Transaction Costs](https://arxiv.org/abs/1302.0590)* (`arXiv:1302.0590`). Theorem 2.1, a duality for superreplication with proportional costs over approximate martingale laws with given option prices.
 - *[Belief Movement, Uncertainty Reduction, and Rational Updating](https://doi.org/10.1093/qje/qjaa043)* (`doi:10.1093/qje/qjaa043`). Proposition 1, the identity between expected movement and expected uncertainty reduction for a martingale of beliefs.
-- *How to Hedge an Option Against an Adversary: Black-Scholes Pricing is Minimax Optimal* (NeurIPS 2013). Theorem 1, the limit of a hedging game against price moves with a bounded sum of squares. It has no trading cost.
+- Abernethy, Bartlett, Frongillo and Wibisono (2013), *How to Hedge an Option Against an Adversary: Black-Scholes Pricing is Minimax Optimal* (NeurIPS 2013). Theorem 1, the limit of a hedging game against price moves with a bounded sum of squares. It has no trading cost.
 - *[Multistep Bayesian strategy in coin-tossing games and its application to asset trading games in continuous time](https://arxiv.org/abs/0802.4311)* (`arXiv:0802.4311`). Lemma 4.1 on upward steps of two nested grids with ratio two, in a game without costs.
 - *[Dynamic Grid Trading Strategy: From Zero Expectation to Market Outperformance](https://arxiv.org/abs/2506.11921)* (`arXiv:2506.11921`). Claim 2, zero expected profit of a grid strategy on a fair walk without fees.
 - *[Consistent Price Systems under Model Uncertainty](https://arxiv.org/abs/1408.5510)* (`arXiv:1408.5510`). Theorem 2.6, an equivalence between a no-arbitrage condition and the existence of consistent price systems.

@@ -2,7 +2,7 @@
 
 This page goes through [the written proof](sources/proof.md) in order and names the Lean theorem
 for each step. `Replaced` means that Lean reaches the same conclusion in another way, which the
-row describes. All 14 theorems of `Challenge.lean` are proved.
+row describes. The library imported by `Solution.lean` proves all 14 statements. The copies in `Challenge.lean` contain placeholders.
 
 The notation is that of [the target](sources/target.md). Lean indexes the scales from zero, so
 `d 0` is the finest spacing h. File names are relative to

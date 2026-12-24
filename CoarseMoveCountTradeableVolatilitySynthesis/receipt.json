@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "CoarseMoveCountTradeableVolatilitySynthesis/Verify.lean",
-  "declarations_verified": 847,
-  "axioms_stdout_sha256": "982b5bf8883c9592c923188eb870f22146d56729b745f9a8e58b3f1431162f51",
+  "print_axioms_statements": 847,
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -478,6 +477,3104 @@
     },
     "errors": []
   },
+  "target": "CoarseMoveCountTradeableVolatilitySynthesis",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "CoarseMoveCountTradeableVolatilitySynthesis/Sanity.lean",
+  "source_files": 85,
+  "sources_sha256": "4fc539c0c2893fcf80c82023c403991ad86f4d5c2a39d826d2b15a0a818d7e95",
+  "per_file_sha256": {
+    "CoarseMoveCountTradeableVolatilitySynthesis.lean": "0d52f29276cb391dbacb041da5bd42b98d8f63f062282e81b5c24a056e920cf0",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Approximation.lean": "3c3581b741437121ae5d7df8c106b9a767221aa508e29ae7a410c18455c507e9",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Attain.lean": "671cb2a73e5edce36b14d58d50c5638b23060ba29b5dc78563927f2e7f38c69d",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Attaining.lean": "739f20e8dc6802440fae9e015c9d4fe4f7f42cc8268fe2e94d3d7a99ef98e476",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Attempts.lean": "4d2b92d59fba6277ae7e7776c679624b76418745533ee2cd4cfb8e28b3de3b2f",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Bands.lean": "5ff65e7532768eb32cbbba51fe50ed3fa648597461103a79c342e20a9cef518b",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Binary.lean": "646ebfc5ae702c6cbf7c0208241206e0974f5d2f7e4a952f499d63a6c2540b83",
+    "CoarseMoveCountTradeableVolatilitySynthesis/CaseHalfTick.lean": "9b21b0db2aa7d7a1c265137c7c2c74580c92623ca790b9602b900db6850205ff",
+    "CoarseMoveCountTradeableVolatilitySynthesis/CaseTail.lean": "694713d228b221c97a7d4f0a5bcb8feeed58b6badfed1f28f75ccb7251872623",
+    "CoarseMoveCountTradeableVolatilitySynthesis/CaseThree.lean": "58203470f4698369a3101efccef12b26e58460f276c1fac00f0b5d57aeabd626",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Cash.lean": "8462c64e1739d712990453a63bbccf2156f3791c740dc60dcf0fd35614c717c4",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Chain.lean": "339af20fd9617172e223ca00d7bd45af05c787cbe6ee1df6572a9f78e68c934c",
+    "CoarseMoveCountTradeableVolatilitySynthesis/ChainCounts.lean": "595943f6ec76e0f6ae05698811712ce18ed23d365dd4d804ad0810cdd68f4ba7",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Circulation.lean": "776160253aecbaff40ec043f47eefa147d7d19ab83f45e1f08eab07a265c8527",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Combined.lean": "97b7f135ab72379218bb5d42050006cb0b8ba441b03df5d70a7a1948163856d5",
+    "CoarseMoveCountTradeableVolatilitySynthesis/CompactGame.lean": "57fd31245bead53ebbfafacd1f147b77f9961e9a0b127eb9abc86a88d08f9985",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Corridor.lean": "b350bc5f277c201f9743c1540adaa91784118cc2a88295f66441b736a8445eeb",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Corridors.lean": "ef24293feb857ddcb681cc4629d98d6100002abadc028297107afa412d594769",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Defs.lean": "643474f217c7b25e7e6f83bf2a78f333219b22b97a05f25a5bb0ccc97468e456",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Dual.lean": "3eb5a1bca6ab1d75ca578b4bace2ad289eaaf423ac279cf31e511602fc8a79e2",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Elimination.lean": "fd5fc33d9603bba279e57ad0f406b69ea009efed83a66cc89f10c5fe55176b1c",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Envelope.lean": "736c7b548ff1d12b1030b735a2e4f86b2fba1e2b6bc34c2fe764678940a9e994",
+    "CoarseMoveCountTradeableVolatilitySynthesis/ExampleBounds.lean": "70f24841b485218cf1c309866193116f492e4249c9a18f9d029c27ea072351be",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Expectation.lean": "b8f5630ce3dda6012ec209de3ddae62571bb79097f67b8675b0123a88a1cc0d8",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Extra.lean": "9f9ec5ff8277c8ed49597a2e3dc272a1f7fad1cf1fc82c81c49f18bcd2b630da",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Family.lean": "6c7ece2f781a3c33daeb82b0d811d021c539189f6ccd6ed8799490fab7f07c30",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Feasibility.lean": "6939d3af50f28fc88d8994df6253b207c65f80247d4f35429226f7fc40b98535",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Feedback.lean": "93023133cd129b202a578ba784d60b84061c52afc3e7d81ec3370dc986d123ab",
+    "CoarseMoveCountTradeableVolatilitySynthesis/FiniteGame.lean": "532f22cd0b8ca2d8f5f2940e4415696724e9aa8bb5e7316619ff0bb925152d95",
+    "CoarseMoveCountTradeableVolatilitySynthesis/FlowCone.lean": "197c4132f0e637d2ca424323a964e1a669f5c9a5041bc45dfc31c1be29365a75",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Grid.lean": "1638c99086ca6f3c62b2be76de8121d928be7c2a1b5d1b36418974720256cc9b",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Growth.lean": "d929f26179e4a9d65bf6d0f9d9ccc4207f6c5950e6b235716b1ed33f7acd394a",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Histories.lean": "fbd3e406479c2545ce965718d65d715ca44faae1f7b5094839d03664dfa46579",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Ladder.lean": "76ae3a9fbe8574d9ee0a62a825c2b10dc9f6b4890cdc9b09d7c6d57a7d3611f0",
+    "CoarseMoveCountTradeableVolatilitySynthesis/LocalGap.lean": "2c729baaa7cd8e6fd1e663714147615be8587a4a12c8fe3caaa6322fae27f2f8",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Loop.lean": "a05a1795798082eda51a319a51062b0bab45816c4d2adb650d0a3ff3a7427e0e",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Main.lean": "bb353b8e086bd194174e0dcea1261e4967bda96251f90a216ef6f0abaf38dd6a",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Matching.lean": "74b754f30bed8c3cb3332d39200e7f6fd5e11b49adf602f7cdff21e5580ce127",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Merge.lean": "7926719a8b214ac1692e5c2c3f1d4ef8eb5e39b13124484732ad23a17c682800",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Mixture.lean": "3b29f91fa1ca3eb0caa18d7206b7e5a9b92e78681f02030c10285dc5a93f5186",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Moves.lean": "9ea599e709caaac8708009a993f6848cac4bccaf3a182534774051ae5e50184a",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Net.lean": "dc30fde282b958f72417c1efd9b2b40aa8f56e078deda2dbdf041916688214d8",
+    "CoarseMoveCountTradeableVolatilitySynthesis/OuterRule.lean": "5638278d160509d8f448f4dcc917b9e4fca3f95b6cdda99fe6d10f7a42831f96",
+    "CoarseMoveCountTradeableVolatilitySynthesis/PathBounds.lean": "db9bd6537c12dd242e52ec811380ea57a174e2a81f60671714939542f21e0b65",
+    "CoarseMoveCountTradeableVolatilitySynthesis/PathNet.lean": "11b124a7342dbde55161c3481c6056e5d69773567c2516bfd92b55900554ea26",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Paths.lean": "08aa5f4bd57aaa64c19ffe1f0973b9ecf89d4ad20fa9a4ef314aeee4cea5bf3e",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Pieces.lean": "e268de7310ef702a715a82a59f3961a9d982ac7da80be21c63f4b7b77a111e89",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Policy.lean": "f0925f8646e09e763307d20fe410eda76f748037e4d70626261d0de9a0c15dfe",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Polyhedral.lean": "ac1147f8ea4ab1508717e860e8c69c100f7f086d257f014613e30c66735f13bc",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Position.lean": "554d65c8cd548ae344b119a6297886d3789e937bd02a6ab3231e2b827ab2a2be",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Potential.lean": "fc164851f2dfbaf26a29e60dd52584b6622be9f6a4d68429a2e219d96311b95c",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Prefixes.lean": "60fab046973388c32635c3b3c3d8da15d84a9d7871730ab5d01f2d20778c63ba",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Program.lean": "40d4f1c14361c99bd761bd8d0787be9e063de817f7f1491dff7e71196a388db5",
+    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramMinimum.lean": "2cb46168961c903e6e0736b43d1dbf7f59c92debd4aaa91724bf823d8fae5cf6",
+    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramNet.lean": "87b8b9693575b75c9e73528c0f4674495111e1393390ebdd83bf851e7703655e",
+    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramValue.lean": "f85da2c7879a6556dddba8acd1bc87c30389cc6ad0c6fa95da2604c65e8c750e",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Projection.lean": "14a74358702c9b0581847a6d4788db0e2dc9ec50e2f15f11a5fe1e2df2055716",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Pure.lean": "bc63026e5aa9c130c45e89bae412dba36611ab6d5d9209147fcac7a8f5577a8e",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Ramp.lean": "087a03d50060065a1f8a8ec224c5397845c3b82cdbba1667da3331265f40d5f3",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Ray.lean": "f2892dd84fa3136fb21ea54aaaba0af2ddf152f7931ce50704fa6b052a03f59d",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Realize.lean": "ed1bcab4e87762cf1f6760c2cf7e949a091b656be20ba6afa45923bf449f2572",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Refine.lean": "58975f48d1237003c8c74c1d13672251d92dd3074da02d4634e2534ad886d933",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Replace.lean": "1fd15437e6939a5c4da33f45b2a72b963ca990b488ebba3a73a8d8e39cfecdc0",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Retreat.lean": "cdc9cdc924aa1e141ae3d7279176b2dbfd2d784e0bc5af78bcd723d97975f91d",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Sanity.lean": "cc75d1f3d7aa2c009f22850a92cc9f0ca788b244840238962cfd6517cef5c908",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Segments.lean": "b9aca8bbc30def88b9081c42abe12b09fb1c7e9ac409662b4b184601b079e2d2",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Shadow.lean": "27994d650a91aecf5cf6c855be32051a98203c1fa461066d7c3186f5dde0a406",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Shift.lean": "1a15c9a713e8a03ea5f499220a353983bb6083fd79b6ba66afe209baa9b62c9b",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Shortfall.lean": "eb6ca0f6a0924c54364c99e14401b04e29b206ffa98c0ad31935558343cf3f3b",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Size.lean": "ff2ae083ef42db0868f1d25209732cc1d1386cb1aca7f3fdbf1d36259286fcc1",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Split.lean": "c66511f6f5ec94f86e542eb60a513dce50abd28ca58f85ef02e69150f4354f33",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Spread.lean": "b9bacfe267a103a638b81209bd71ac13c4b260fc568b79cd842cc35b90399aee",
+    "CoarseMoveCountTradeableVolatilitySynthesis/StoppedBound.lean": "717c0c707227f29205fad963530a4df6e130be98341237ee569d38829ee24ba8",
+    "CoarseMoveCountTradeableVolatilitySynthesis/SupportTrade.lean": "a3c18ebbbfd98484a6189f0a21321201403a6063cf62ad795a598ae34bbc5f78",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Threshold.lean": "99aee7f2b27c184bfa037ff167a4abb74deab7c44bb62144cfde6cbe2d6f67dd",
+    "CoarseMoveCountTradeableVolatilitySynthesis/TickChain.lean": "a16dd2665f63370231ed328cbf2a82515722d5b1ad166acffcccc451574aeddd",
+    "CoarseMoveCountTradeableVolatilitySynthesis/TickEstimate.lean": "55d066c357ebc324dd11b53ed7afd00c8c1880fc9b92e26cca4c2407af16cdec",
+    "CoarseMoveCountTradeableVolatilitySynthesis/TickProfit.lean": "6a11f76cc778e5a4036103e1709f7555cf2c98dc1dfb1ffdf0937d162713b2de",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Timely.lean": "11e6457f6538678eb2901e71e902cab78499ae77eb11dd417a2c20259f80abea",
+    "CoarseMoveCountTradeableVolatilitySynthesis/TreeSums.lean": "ffd414d564b7fb6d82336b0f26e2035d02d27ac5a45f539ef01fc2568249ed40",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Trips.lean": "03e10ea6d237903cdf3f644ab4d340c74555515de7c13a9a21d33ff800f7c0cd",
+    "CoarseMoveCountTradeableVolatilitySynthesis/TwoScale.lean": "3ccac1b873873b6045df5206d10a089965064fa242aeb17ad045824346ce1478",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Verify.lean": "d45fb5f823bc041ab2cc87ed3ec5f5ff23ae04d99567974549857da10ab78a41",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Visit.lean": "ffae0e94f794d03d9b50cd89e6c2b0e713d35dc74c6ae8a64f5e4a04d9096a7b",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Visits.lean": "2a3edec933b0a7a57782756ff344a5756921321ffa3483303e89f72e3b277120"
+  },
+  "inputs_sha256": {
+    "CoarseMoveCountTradeableVolatilitySynthesis/Verify.lean": "d45fb5f823bc041ab2cc87ed3ec5f5ff23ae04d99567974549857da10ab78a41",
+    "CoarseMoveCountTradeableVolatilitySynthesis.lean": "0d52f29276cb391dbacb041da5bd42b98d8f63f062282e81b5c24a056e920cf0",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Approximation.lean": "3c3581b741437121ae5d7df8c106b9a767221aa508e29ae7a410c18455c507e9",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Attain.lean": "671cb2a73e5edce36b14d58d50c5638b23060ba29b5dc78563927f2e7f38c69d",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Attaining.lean": "739f20e8dc6802440fae9e015c9d4fe4f7f42cc8268fe2e94d3d7a99ef98e476",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Attempts.lean": "4d2b92d59fba6277ae7e7776c679624b76418745533ee2cd4cfb8e28b3de3b2f",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Bands.lean": "5ff65e7532768eb32cbbba51fe50ed3fa648597461103a79c342e20a9cef518b",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Binary.lean": "646ebfc5ae702c6cbf7c0208241206e0974f5d2f7e4a952f499d63a6c2540b83",
+    "CoarseMoveCountTradeableVolatilitySynthesis/CaseHalfTick.lean": "9b21b0db2aa7d7a1c265137c7c2c74580c92623ca790b9602b900db6850205ff",
+    "CoarseMoveCountTradeableVolatilitySynthesis/CaseTail.lean": "694713d228b221c97a7d4f0a5bcb8feeed58b6badfed1f28f75ccb7251872623",
+    "CoarseMoveCountTradeableVolatilitySynthesis/CaseThree.lean": "58203470f4698369a3101efccef12b26e58460f276c1fac00f0b5d57aeabd626",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Cash.lean": "8462c64e1739d712990453a63bbccf2156f3791c740dc60dcf0fd35614c717c4",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Chain.lean": "339af20fd9617172e223ca00d7bd45af05c787cbe6ee1df6572a9f78e68c934c",
+    "CoarseMoveCountTradeableVolatilitySynthesis/ChainCounts.lean": "595943f6ec76e0f6ae05698811712ce18ed23d365dd4d804ad0810cdd68f4ba7",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Circulation.lean": "776160253aecbaff40ec043f47eefa147d7d19ab83f45e1f08eab07a265c8527",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Combined.lean": "97b7f135ab72379218bb5d42050006cb0b8ba441b03df5d70a7a1948163856d5",
+    "CoarseMoveCountTradeableVolatilitySynthesis/CompactGame.lean": "57fd31245bead53ebbfafacd1f147b77f9961e9a0b127eb9abc86a88d08f9985",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Corridor.lean": "b350bc5f277c201f9743c1540adaa91784118cc2a88295f66441b736a8445eeb",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Corridors.lean": "ef24293feb857ddcb681cc4629d98d6100002abadc028297107afa412d594769",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Defs.lean": "643474f217c7b25e7e6f83bf2a78f333219b22b97a05f25a5bb0ccc97468e456",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Dual.lean": "3eb5a1bca6ab1d75ca578b4bace2ad289eaaf423ac279cf31e511602fc8a79e2",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Elimination.lean": "fd5fc33d9603bba279e57ad0f406b69ea009efed83a66cc89f10c5fe55176b1c",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Envelope.lean": "736c7b548ff1d12b1030b735a2e4f86b2fba1e2b6bc34c2fe764678940a9e994",
+    "CoarseMoveCountTradeableVolatilitySynthesis/ExampleBounds.lean": "70f24841b485218cf1c309866193116f492e4249c9a18f9d029c27ea072351be",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Expectation.lean": "b8f5630ce3dda6012ec209de3ddae62571bb79097f67b8675b0123a88a1cc0d8",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Extra.lean": "9f9ec5ff8277c8ed49597a2e3dc272a1f7fad1cf1fc82c81c49f18bcd2b630da",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Family.lean": "6c7ece2f781a3c33daeb82b0d811d021c539189f6ccd6ed8799490fab7f07c30",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Feasibility.lean": "6939d3af50f28fc88d8994df6253b207c65f80247d4f35429226f7fc40b98535",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Feedback.lean": "93023133cd129b202a578ba784d60b84061c52afc3e7d81ec3370dc986d123ab",
+    "CoarseMoveCountTradeableVolatilitySynthesis/FiniteGame.lean": "532f22cd0b8ca2d8f5f2940e4415696724e9aa8bb5e7316619ff0bb925152d95",
+    "CoarseMoveCountTradeableVolatilitySynthesis/FlowCone.lean": "197c4132f0e637d2ca424323a964e1a669f5c9a5041bc45dfc31c1be29365a75",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Grid.lean": "1638c99086ca6f3c62b2be76de8121d928be7c2a1b5d1b36418974720256cc9b",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Growth.lean": "d929f26179e4a9d65bf6d0f9d9ccc4207f6c5950e6b235716b1ed33f7acd394a",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Histories.lean": "fbd3e406479c2545ce965718d65d715ca44faae1f7b5094839d03664dfa46579",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Ladder.lean": "76ae3a9fbe8574d9ee0a62a825c2b10dc9f6b4890cdc9b09d7c6d57a7d3611f0",
+    "CoarseMoveCountTradeableVolatilitySynthesis/LocalGap.lean": "2c729baaa7cd8e6fd1e663714147615be8587a4a12c8fe3caaa6322fae27f2f8",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Loop.lean": "a05a1795798082eda51a319a51062b0bab45816c4d2adb650d0a3ff3a7427e0e",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Main.lean": "bb353b8e086bd194174e0dcea1261e4967bda96251f90a216ef6f0abaf38dd6a",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Matching.lean": "74b754f30bed8c3cb3332d39200e7f6fd5e11b49adf602f7cdff21e5580ce127",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Merge.lean": "7926719a8b214ac1692e5c2c3f1d4ef8eb5e39b13124484732ad23a17c682800",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Mixture.lean": "3b29f91fa1ca3eb0caa18d7206b7e5a9b92e78681f02030c10285dc5a93f5186",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Moves.lean": "9ea599e709caaac8708009a993f6848cac4bccaf3a182534774051ae5e50184a",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Net.lean": "dc30fde282b958f72417c1efd9b2b40aa8f56e078deda2dbdf041916688214d8",
+    "CoarseMoveCountTradeableVolatilitySynthesis/OuterRule.lean": "5638278d160509d8f448f4dcc917b9e4fca3f95b6cdda99fe6d10f7a42831f96",
+    "CoarseMoveCountTradeableVolatilitySynthesis/PathBounds.lean": "db9bd6537c12dd242e52ec811380ea57a174e2a81f60671714939542f21e0b65",
+    "CoarseMoveCountTradeableVolatilitySynthesis/PathNet.lean": "11b124a7342dbde55161c3481c6056e5d69773567c2516bfd92b55900554ea26",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Paths.lean": "08aa5f4bd57aaa64c19ffe1f0973b9ecf89d4ad20fa9a4ef314aeee4cea5bf3e",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Pieces.lean": "e268de7310ef702a715a82a59f3961a9d982ac7da80be21c63f4b7b77a111e89",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Policy.lean": "f0925f8646e09e763307d20fe410eda76f748037e4d70626261d0de9a0c15dfe",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Polyhedral.lean": "ac1147f8ea4ab1508717e860e8c69c100f7f086d257f014613e30c66735f13bc",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Position.lean": "554d65c8cd548ae344b119a6297886d3789e937bd02a6ab3231e2b827ab2a2be",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Potential.lean": "fc164851f2dfbaf26a29e60dd52584b6622be9f6a4d68429a2e219d96311b95c",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Prefixes.lean": "60fab046973388c32635c3b3c3d8da15d84a9d7871730ab5d01f2d20778c63ba",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Program.lean": "40d4f1c14361c99bd761bd8d0787be9e063de817f7f1491dff7e71196a388db5",
+    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramMinimum.lean": "2cb46168961c903e6e0736b43d1dbf7f59c92debd4aaa91724bf823d8fae5cf6",
+    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramNet.lean": "87b8b9693575b75c9e73528c0f4674495111e1393390ebdd83bf851e7703655e",
+    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramValue.lean": "f85da2c7879a6556dddba8acd1bc87c30389cc6ad0c6fa95da2604c65e8c750e",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Projection.lean": "14a74358702c9b0581847a6d4788db0e2dc9ec50e2f15f11a5fe1e2df2055716",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Pure.lean": "bc63026e5aa9c130c45e89bae412dba36611ab6d5d9209147fcac7a8f5577a8e",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Ramp.lean": "087a03d50060065a1f8a8ec224c5397845c3b82cdbba1667da3331265f40d5f3",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Ray.lean": "f2892dd84fa3136fb21ea54aaaba0af2ddf152f7931ce50704fa6b052a03f59d",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Realize.lean": "ed1bcab4e87762cf1f6760c2cf7e949a091b656be20ba6afa45923bf449f2572",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Refine.lean": "58975f48d1237003c8c74c1d13672251d92dd3074da02d4634e2534ad886d933",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Replace.lean": "1fd15437e6939a5c4da33f45b2a72b963ca990b488ebba3a73a8d8e39cfecdc0",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Retreat.lean": "cdc9cdc924aa1e141ae3d7279176b2dbfd2d784e0bc5af78bcd723d97975f91d",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Sanity.lean": "cc75d1f3d7aa2c009f22850a92cc9f0ca788b244840238962cfd6517cef5c908",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Segments.lean": "b9aca8bbc30def88b9081c42abe12b09fb1c7e9ac409662b4b184601b079e2d2",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Shadow.lean": "27994d650a91aecf5cf6c855be32051a98203c1fa461066d7c3186f5dde0a406",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Shift.lean": "1a15c9a713e8a03ea5f499220a353983bb6083fd79b6ba66afe209baa9b62c9b",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Shortfall.lean": "eb6ca0f6a0924c54364c99e14401b04e29b206ffa98c0ad31935558343cf3f3b",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Size.lean": "ff2ae083ef42db0868f1d25209732cc1d1386cb1aca7f3fdbf1d36259286fcc1",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Split.lean": "c66511f6f5ec94f86e542eb60a513dce50abd28ca58f85ef02e69150f4354f33",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Spread.lean": "b9bacfe267a103a638b81209bd71ac13c4b260fc568b79cd842cc35b90399aee",
+    "CoarseMoveCountTradeableVolatilitySynthesis/StoppedBound.lean": "717c0c707227f29205fad963530a4df6e130be98341237ee569d38829ee24ba8",
+    "CoarseMoveCountTradeableVolatilitySynthesis/SupportTrade.lean": "a3c18ebbbfd98484a6189f0a21321201403a6063cf62ad795a598ae34bbc5f78",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Threshold.lean": "99aee7f2b27c184bfa037ff167a4abb74deab7c44bb62144cfde6cbe2d6f67dd",
+    "CoarseMoveCountTradeableVolatilitySynthesis/TickChain.lean": "a16dd2665f63370231ed328cbf2a82515722d5b1ad166acffcccc451574aeddd",
+    "CoarseMoveCountTradeableVolatilitySynthesis/TickEstimate.lean": "55d066c357ebc324dd11b53ed7afd00c8c1880fc9b92e26cca4c2407af16cdec",
+    "CoarseMoveCountTradeableVolatilitySynthesis/TickProfit.lean": "6a11f76cc778e5a4036103e1709f7555cf2c98dc1dfb1ffdf0937d162713b2de",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Timely.lean": "11e6457f6538678eb2901e71e902cab78499ae77eb11dd417a2c20259f80abea",
+    "CoarseMoveCountTradeableVolatilitySynthesis/TreeSums.lean": "ffd414d564b7fb6d82336b0f26e2035d02d27ac5a45f539ef01fc2568249ed40",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Trips.lean": "03e10ea6d237903cdf3f644ab4d340c74555515de7c13a9a21d33ff800f7c0cd",
+    "CoarseMoveCountTradeableVolatilitySynthesis/TwoScale.lean": "3ccac1b873873b6045df5206d10a089965064fa242aeb17ad045824346ce1478",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Visit.lean": "ffae0e94f794d03d9b50cd89e6c2b0e713d35dc74c6ae8a64f5e4a04d9096a7b",
+    "CoarseMoveCountTradeableVolatilitySynthesis/Visits.lean": "2a3edec933b0a7a57782756ff344a5756921321ffa3483303e89f72e3b277120",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "c91333df7f937121f549772e3296cf9193b56960562070bcf856b2532ff0c22c"
+  },
+  "per_file_code_signatures": {
+    "CoarseMoveCountTradeableVolatilitySynthesis.lean": {
+      "code_sha256": "e728e7d77abfd17d0582e15b2027f6224e1b755dcdd85256c7a0f88ebeb1ac6e",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Approximation.lean": {
+      "code_sha256": "958da826f42061c1e53def0aec6021eef2d65e3b4128a7100fe4df37fc2e8118",
+      "code_lines": 72,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Attain.lean": {
+      "code_sha256": "35c3b4d78947cf40c523ae769fa0e50d7610a5e8ce31efc2dcee732d2e723dcf",
+      "code_lines": 136,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Attaining.lean": {
+      "code_sha256": "3b17f48519a5a23b3aed1df109fe2a8443cbc28d15bcdca675aefeb2a2b62ed0",
+      "code_lines": 168,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Attempts.lean": {
+      "code_sha256": "6519a74e28b39255a0653268303405af751a38b6975c21a618cd67bc666e435b",
+      "code_lines": 275,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Bands.lean": {
+      "code_sha256": "7cb0cda623e6c47ba1247710a6370c67d982563601ef9454ebc51f331553d296",
+      "code_lines": 152,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Binary.lean": {
+      "code_sha256": "55352704ef2d47a98e2db9642ba0377d7fb9c77b4e4173ab9de7844a3a9a9b7d",
+      "code_lines": 151,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/CaseHalfTick.lean": {
+      "code_sha256": "0c8bf6a5832f648c01e3f77e1e05d5f827e18c7d5dda56088889e131da0a89e2",
+      "code_lines": 230,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/CaseTail.lean": {
+      "code_sha256": "6f8ff917d7c32e43c4eecebc7045732d61c3463db578c8140e0162e39885b2e5",
+      "code_lines": 231,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/CaseThree.lean": {
+      "code_sha256": "f029b8572c11833aca64987e8bda801aa9ea5ee18a1a094377b20aada0b19e85",
+      "code_lines": 215,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Cash.lean": {
+      "code_sha256": "b6a5e384c39f71e9cbb3e37dfebb1b96771d987d46679bf4f90b5130fc06338b",
+      "code_lines": 114,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Chain.lean": {
+      "code_sha256": "2e6fcf7748fd176d339ba1b77b219f853a7561aa1bc5aa021af1ca448b1a9b64",
+      "code_lines": 75,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/ChainCounts.lean": {
+      "code_sha256": "5695a0cb6ea6375e86c3b2840123a5977a366e0bac076e246c2f202026a0aeda",
+      "code_lines": 94,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Circulation.lean": {
+      "code_sha256": "ae43b9b5cdd8c8f330293fa642660bc152184675b84e144c2160e1a26585c7cc",
+      "code_lines": 268,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Combined.lean": {
+      "code_sha256": "83dd4a9174985cb66608233977bf152e1633e68719ad7b6ca8ba576288e6b7c0",
+      "code_lines": 146,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/CompactGame.lean": {
+      "code_sha256": "e8f0281018b06334a8dc9dec2f91b6e7d0118e9572440f6a6cfec09a288c3c92",
+      "code_lines": 115,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Corridor.lean": {
+      "code_sha256": "fd79a36e250565eca52558ed33acd3a8af174e8fa144911fd86c6b04037dbac0",
+      "code_lines": 255,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          189,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Corridors.lean": {
+      "code_sha256": "8dd52370211ebf38f1980e5a295a0783e520f1ae32b3c3c4e6b2fd3b494e4bf4",
+      "code_lines": 82,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Defs.lean": {
+      "code_sha256": "ce233f9f08f3e91b5e2f128593c0164520d565d4c55244c5dfa466a683a2e408",
+      "code_lines": 144,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "mod_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "mod_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          139,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Dual.lean": {
+      "code_sha256": "a371b20d2a8d8b69955ca27a2bd271dd8bd521324f615d09f29e339faa51512f",
+      "code_lines": 96,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Elimination.lean": {
+      "code_sha256": "b170d7c433a8a641ec06adf5d716dfd34edca2b8aef29c9414c7845aa0856c96",
+      "code_lines": 85,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Envelope.lean": {
+      "code_sha256": "767b386ba3cdf6b1206b776b97aadb69ada02e60070a26b01ae7f6a3057ebf01",
+      "code_lines": 91,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/ExampleBounds.lean": {
+      "code_sha256": "2a27e6f889b460a12cc8daa0ea3ba719aeaa0cc796b3ceae3ffbec05400707b4",
+      "code_lines": 50,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Expectation.lean": {
+      "code_sha256": "6c62f9a9c15424d2c9e4f24eb99f703700d5af959e0485f7b323877734680baf",
+      "code_lines": 71,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Extra.lean": {
+      "code_sha256": "4150248227a1575b069e9d14a13bc16497ecb1068bb194bcebb9eb2424b788ed",
+      "code_lines": 269,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Family.lean": {
+      "code_sha256": "1aada0de1ba2847ace935496c7e65c79eb08926567a420b92dfb5dd98a13f10f",
+      "code_lines": 369,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Feasibility.lean": {
+      "code_sha256": "140b18f043556d6576985f2f9eaf63f6903e12f0ac898c16d3c86ace66a86195",
+      "code_lines": 95,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Feedback.lean": {
+      "code_sha256": "86fc83e9bc806f47d18bb23d4cbd71686668c7eea8de0f75c374f2adac3c4646",
+      "code_lines": 88,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/FiniteGame.lean": {
+      "code_sha256": "d2a9db4f0f1609e14c31aa3a1effb70117e465033971dfadbb8a7ea30181d168",
+      "code_lines": 73,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/FlowCone.lean": {
+      "code_sha256": "07922001ecc794ecc89ea4c12d50e772965df8c95181bc51eb0705ef8b443133",
+      "code_lines": 93,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Grid.lean": {
+      "code_sha256": "f1f5c19c027939fc2d5e62aef74949d7a3b6c61dbb7793610bdc75b9bff861a3",
+      "code_lines": 55,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Growth.lean": {
+      "code_sha256": "dd5ade4d72b9032a8c01e1ab812424d6949c4751f0faed7e72cec5f4b704f27b",
+      "code_lines": 153,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Histories.lean": {
+      "code_sha256": "7a073c1424c896666883b53b379638d1b66a07935e5116c129d542e61a3bfb6f",
+      "code_lines": 105,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Ladder.lean": {
+      "code_sha256": "61b9d9b26893691f9a31abe49635855bab0e5193537e0d354a64845fd380b4d1",
+      "code_lines": 122,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/LocalGap.lean": {
+      "code_sha256": "d59af7f873f7bcee91a79531c88c3a739a7ee4cb15c510fc2fc2efec60ea655e",
+      "code_lines": 82,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Loop.lean": {
+      "code_sha256": "99d72028b610ea984d2497c677bdc648bdf2092f32d52187117eb94fd2617859",
+      "code_lines": 116,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Main.lean": {
+      "code_sha256": "fb87b6307ea5b474f9bad62c3250d6bfc1f2361ea2b2dc4a39b5f295414859e0",
+      "code_lines": 11,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Matching.lean": {
+      "code_sha256": "5323a3fc3a9bdae99206333cfb09614b9c361f1ad518a1519274d322250fa602",
+      "code_lines": 171,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Merge.lean": {
+      "code_sha256": "6e2b6a45a7028b02d26c4795bd6e6b90de91adc77c9c1658f7128aae87552f73",
+      "code_lines": 275,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Mixture.lean": {
+      "code_sha256": "c441804bb5a0f7ea5be209e61d5a4850a6e2722bc1ea29610ce77721ebdfe045",
+      "code_lines": 71,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Moves.lean": {
+      "code_sha256": "44f80adb832c4d152741edf2479d8efa8eb60ef5dee0212ee4bad045b88e2cf7",
+      "code_lines": 194,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          139,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Net.lean": {
+      "code_sha256": "4e2affd0c797094d45d581264dfae398e0f3ddbe85ac735443b7a416ef7354ff",
+      "code_lines": 155,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/OuterRule.lean": {
+      "code_sha256": "f64e514a5c525db657fae6daf939d1d4a6b4e43d64c6dddce6c121cd43d6b0e4",
+      "code_lines": 95,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/PathBounds.lean": {
+      "code_sha256": "d35646b3e7ca8fbd182708c5db785993e58e16937090617f1f2b5f81ee344812",
+      "code_lines": 80,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/PathNet.lean": {
+      "code_sha256": "00da8b8ff13dc4e1f9b76d9e1b4a31663ed6bcaa4b6f177227979c23fb2a35e9",
+      "code_lines": 91,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Paths.lean": {
+      "code_sha256": "6b848b3ecf0d247290b7df879b6cb83fc76cf04190c3ff06e0a30a642476f60a",
+      "code_lines": 96,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Pieces.lean": {
+      "code_sha256": "72c18cdfb6b5a425941507d5499214eddc2fa3d9db500e9c26e11875f4195f02",
+      "code_lines": 187,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Policy.lean": {
+      "code_sha256": "f83416bbdfd5af5d297923b9b94a01761c45c36d860d529cd1c3fe7fcf5fff3a",
+      "code_lines": 103,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Polyhedral.lean": {
+      "code_sha256": "a361154cb8c730f123136b14e66ba9e2da505bf9e47c057b3c0f6d81e1668932",
+      "code_lines": 76,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Position.lean": {
+      "code_sha256": "6c70b94371e6ae547ea7b6cf266bb9300f1d1b7a67964226010dd4bfa4dc933c",
+      "code_lines": 86,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Potential.lean": {
+      "code_sha256": "9fc33c31b24a8ec938e68567bfae82b0e14d40566f715d6d630f9c3194bca4f2",
+      "code_lines": 95,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Prefixes.lean": {
+      "code_sha256": "0a8ac0a228477f7ecad9843bd5e907d0c9dc8f23ffd31e7b9a174ad1f685bdfc",
+      "code_lines": 163,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Program.lean": {
+      "code_sha256": "853665707cfc4bb820226ab0541cf70b1c7ea4f07ed08901ff8acabf3bb3f744",
+      "code_lines": 75,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramMinimum.lean": {
+      "code_sha256": "cdacef59792e28ae46e9607a1a78436630bfb169e67da6f3967dcd43a0c87703",
+      "code_lines": 43,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramNet.lean": {
+      "code_sha256": "bf25e3cb7faf5e1640f379562967c1c030e95fe1a54598288f4cff3ca1fdc87d",
+      "code_lines": 141,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramValue.lean": {
+      "code_sha256": "a73358929cee3f73a6300e4a1296514ec51b931fd799b487dea0950dcbb8a62f",
+      "code_lines": 177,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Projection.lean": {
+      "code_sha256": "209bc2d890ccc33b33b561075a237ce4a11a632b4b32afa41a791d993c55c61c",
+      "code_lines": 125,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Pure.lean": {
+      "code_sha256": "664f00be3d4cc1a8f44e87e5bafacccec790c4b615607ae6502d399b3ca8fa66",
+      "code_lines": 89,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Ramp.lean": {
+      "code_sha256": "93273eb13f7a6bc1fbad5400a44c5d433626c01dded9822580711f28f259c859",
+      "code_lines": 196,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Ray.lean": {
+      "code_sha256": "b86a830de2781c77e715bbcffdae68c11c0285dd1f80e4808adb0f3bcbe00deb",
+      "code_lines": 274,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          161,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Realize.lean": {
+      "code_sha256": "e7d96ae8cc5ee55d9697f710f52f4b9e605a9555fb87abf66e22985740b4ff5e",
+      "code_lines": 251,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Refine.lean": {
+      "code_sha256": "8248b736b091c40514762f2f78ba30e64fcf0be52eb10e414d878f0e61ec18cb",
+      "code_lines": 378,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          222,
+          false,
+          "decl_doc"
+        ],
+        [
+          340,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Replace.lean": {
+      "code_sha256": "c2c03da3036b3182fef197a48e1c94afa01c84d41740357fc7ee58a6ef406f8b",
+      "code_lines": 60,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Retreat.lean": {
+      "code_sha256": "607cdee3f787e5d0b17cab8d1f749be9c3d6d11bc087d7280fad588ce59577cb",
+      "code_lines": 96,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Sanity.lean": {
+      "code_sha256": "b5236aa7a01ef8be4258bf5d31af3e11e96243f405aa4206a4617d35164f1dbe",
+      "code_lines": 411,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          151,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "mod_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          163,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ],
+        [
+          165,
+          false,
+          "decl_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ],
+        [
+          237,
+          false,
+          "decl_doc"
+        ],
+        [
+          240,
+          false,
+          "decl_doc"
+        ],
+        [
+          320,
+          false,
+          "mod_doc"
+        ],
+        [
+          341,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Segments.lean": {
+      "code_sha256": "7a7c6c08fd4504610b99fda8c404c13a0b8ce1170736f36fea96c68db3ab169b",
+      "code_lines": 128,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Shadow.lean": {
+      "code_sha256": "4df6eac8698d538e2596c796eba6c0fb869b0c8b5438307008f08da8c36123ea",
+      "code_lines": 82,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Shift.lean": {
+      "code_sha256": "28ae63fcde9df7be0eda7b52524fdee28f9f1e1595678942d04bb4a0cdd85db6",
+      "code_lines": 99,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Shortfall.lean": {
+      "code_sha256": "c1be402b4c30dfd7dc79cc330048f549b91bd98dfe7e8bd4501be8b3d9827f17",
+      "code_lines": 95,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Size.lean": {
+      "code_sha256": "56f735cebfd1e07b42310bfb9f8b8d631d47180cf801c8ba04f87d9ffe34e448",
+      "code_lines": 133,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Split.lean": {
+      "code_sha256": "474c63230780da361c5a4faae6df72db923ffe04a87f842a56e6e471d1b102e0",
+      "code_lines": 129,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Spread.lean": {
+      "code_sha256": "22a7197e67a4e52dab267df1cd8ef1d4db00a6a2ce8e60ebaf04dca2a705bc84",
+      "code_lines": 238,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ],
+        [
+          170,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/StoppedBound.lean": {
+      "code_sha256": "e770a43a44e512c31a8084176627dc62f16e00bc40b53dde22ee83490b93c3b9",
+      "code_lines": 69,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/SupportTrade.lean": {
+      "code_sha256": "0192b1bc6fecd75b4cc0333629ff81b62b8ef280d9c31d732dfe646823d4e14d",
+      "code_lines": 66,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Threshold.lean": {
+      "code_sha256": "f52d5ec4faafbf3061b57319591c1b29ef70bf1b0d48378974de6084cbf3a4a5",
+      "code_lines": 207,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/TickChain.lean": {
+      "code_sha256": "96608da956132324beae93e479b70b20ffd218f8cc41faa3b7dc9f8795ea1c40",
+      "code_lines": 79,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/TickEstimate.lean": {
+      "code_sha256": "29858bd2a925ff051013fdd12fd930eeeaa28ba7f89ea4d624996a82945b2f7a",
+      "code_lines": 71,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/TickProfit.lean": {
+      "code_sha256": "e5d7cda7a623c6cf123229637ce32355456f9c9b0cc3e1dca5d9bfc35e295461",
+      "code_lines": 100,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Timely.lean": {
+      "code_sha256": "0a62e1ddbf13cf9c9a64f2530740788f23717c445914cd504999ae81e8cee3eb",
+      "code_lines": 63,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/TreeSums.lean": {
+      "code_sha256": "056c848293613c686fa224eed13fc92142e8836f758c9028acd1837f60d57472",
+      "code_lines": 42,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Trips.lean": {
+      "code_sha256": "b6779123e6dab37e3e801f0c09d25a89ecdc58bb424cce71a33050a4fc26b579",
+      "code_lines": 121,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/TwoScale.lean": {
+      "code_sha256": "57c1912a54094f3724649aa12ebab84728be702a0ffc5f12cbad0d2c82152193",
+      "code_lines": 95,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Verify.lean": {
+      "code_sha256": "6c14cc1716866631d4866af153b49e54b6a95de749da3cbf7c2ac3f5230ba55f",
+      "code_lines": 849,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Visit.lean": {
+      "code_sha256": "3ebc9fb80e286b1cd7cd8d1583a4918b713ca98b52fbc39440768866298b3603",
+      "code_lines": 77,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoarseMoveCountTradeableVolatilitySynthesis/Visits.lean": {
+      "code_sha256": "2506c3ac4eff84a19c5709c417987cfc4a9c412ad5e01a5cb4512e18db664cd9",
+      "code_lines": 89,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "c91333df7f937121f549772e3296cf9193b56960562070bcf856b2532ff0c22c",
+    "lakefile.toml": "fe1eb5436102d6b0392485eeac18027e47dcbfed411db613ed14d99ebe36835e"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.totals_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.program_size_nonvacuous",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.one_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.copies_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.copies_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.two_scale_attaining_laws_nonvacuous",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.gap_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.profit_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.rule_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.outer_rule_guarantee_nonvacuous",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.mean_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.extended_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.reachable_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.expected_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.follows_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.move_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.move_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_cost_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.last_move",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.cutoff_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.next_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.gap_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.attaining_law_iff_nonvacuous",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.count_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.initial_vertex",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.cap_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.nonnegative_gaps",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.start_copy",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.fine_count",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.extra_count_improves_iff_nonvacuous",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.settlement_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.law_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.terminal_vertex",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.costs_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_cost_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.one_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.ramp_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.ramp_half",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.holding_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.zero_value",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.outer_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.follows_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.grid_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.cap_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.costs_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flat_profit",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.many_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.expected_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.list_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.nearly_attaining_law_nonvacuous",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.mean_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.feasible_means_iff_nonvacuous",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.extended_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.vertices_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.path_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_max_affine_nonvacuous",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.profit_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.settlement_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.reachable_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.joint_move_count_threshold_nonvacuous",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.integrable_value_eq_nonvacuous",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.outer_right",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.labels_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.final_edge",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.cutoff_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.list_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.reference_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.reference_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.previous_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.joint_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.next_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.vertices_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.totals_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.grid_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.count_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.many_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.joint_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_eq_linear_program_nonvacuous",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_count_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.outer_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.edges_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_along_gap_ray_nonvacuous",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.optimal_reference_rule_nonvacuous",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.law_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.stop_copy",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.boundary_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.previous_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.defined_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.path_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.rule_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.labels_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_count_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.edges_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.defined_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.example_tail_nonvacuous",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.boundary_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.holding_ok",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.fine_mean",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.ramp_bad",
+      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flat_defined"
+    ],
+    "nonvacuous_witnesses": 11,
+    "positive_tests": 52,
+    "negative_tests": 37,
+    "errors": []
+  },
+  "declarations_verified": 847,
+  "axioms_stdout_sha256": "982b5bf8883c9592c923188eb870f22146d56729b745f9a8e58b3f1431162f51",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -3825,3101 +6922,5 @@
         "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.vertices_bad"
       ]
     }
-  },
-  "target": "CoarseMoveCountTradeableVolatilitySynthesis",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "CoarseMoveCountTradeableVolatilitySynthesis/Sanity.lean",
-  "source_files": 85,
-  "sources_sha256": "4fc539c0c2893fcf80c82023c403991ad86f4d5c2a39d826d2b15a0a818d7e95",
-  "per_file_sha256": {
-    "CoarseMoveCountTradeableVolatilitySynthesis.lean": "0d52f29276cb391dbacb041da5bd42b98d8f63f062282e81b5c24a056e920cf0",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Approximation.lean": "3c3581b741437121ae5d7df8c106b9a767221aa508e29ae7a410c18455c507e9",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Attain.lean": "671cb2a73e5edce36b14d58d50c5638b23060ba29b5dc78563927f2e7f38c69d",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Attaining.lean": "739f20e8dc6802440fae9e015c9d4fe4f7f42cc8268fe2e94d3d7a99ef98e476",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Attempts.lean": "4d2b92d59fba6277ae7e7776c679624b76418745533ee2cd4cfb8e28b3de3b2f",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Bands.lean": "5ff65e7532768eb32cbbba51fe50ed3fa648597461103a79c342e20a9cef518b",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Binary.lean": "646ebfc5ae702c6cbf7c0208241206e0974f5d2f7e4a952f499d63a6c2540b83",
-    "CoarseMoveCountTradeableVolatilitySynthesis/CaseHalfTick.lean": "9b21b0db2aa7d7a1c265137c7c2c74580c92623ca790b9602b900db6850205ff",
-    "CoarseMoveCountTradeableVolatilitySynthesis/CaseTail.lean": "694713d228b221c97a7d4f0a5bcb8feeed58b6badfed1f28f75ccb7251872623",
-    "CoarseMoveCountTradeableVolatilitySynthesis/CaseThree.lean": "58203470f4698369a3101efccef12b26e58460f276c1fac00f0b5d57aeabd626",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Cash.lean": "8462c64e1739d712990453a63bbccf2156f3791c740dc60dcf0fd35614c717c4",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Chain.lean": "339af20fd9617172e223ca00d7bd45af05c787cbe6ee1df6572a9f78e68c934c",
-    "CoarseMoveCountTradeableVolatilitySynthesis/ChainCounts.lean": "595943f6ec76e0f6ae05698811712ce18ed23d365dd4d804ad0810cdd68f4ba7",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Circulation.lean": "776160253aecbaff40ec043f47eefa147d7d19ab83f45e1f08eab07a265c8527",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Combined.lean": "97b7f135ab72379218bb5d42050006cb0b8ba441b03df5d70a7a1948163856d5",
-    "CoarseMoveCountTradeableVolatilitySynthesis/CompactGame.lean": "57fd31245bead53ebbfafacd1f147b77f9961e9a0b127eb9abc86a88d08f9985",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Corridor.lean": "b350bc5f277c201f9743c1540adaa91784118cc2a88295f66441b736a8445eeb",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Corridors.lean": "ef24293feb857ddcb681cc4629d98d6100002abadc028297107afa412d594769",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Defs.lean": "643474f217c7b25e7e6f83bf2a78f333219b22b97a05f25a5bb0ccc97468e456",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Dual.lean": "3eb5a1bca6ab1d75ca578b4bace2ad289eaaf423ac279cf31e511602fc8a79e2",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Elimination.lean": "fd5fc33d9603bba279e57ad0f406b69ea009efed83a66cc89f10c5fe55176b1c",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Envelope.lean": "736c7b548ff1d12b1030b735a2e4f86b2fba1e2b6bc34c2fe764678940a9e994",
-    "CoarseMoveCountTradeableVolatilitySynthesis/ExampleBounds.lean": "70f24841b485218cf1c309866193116f492e4249c9a18f9d029c27ea072351be",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Expectation.lean": "b8f5630ce3dda6012ec209de3ddae62571bb79097f67b8675b0123a88a1cc0d8",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Extra.lean": "9f9ec5ff8277c8ed49597a2e3dc272a1f7fad1cf1fc82c81c49f18bcd2b630da",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Family.lean": "6c7ece2f781a3c33daeb82b0d811d021c539189f6ccd6ed8799490fab7f07c30",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Feasibility.lean": "6939d3af50f28fc88d8994df6253b207c65f80247d4f35429226f7fc40b98535",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Feedback.lean": "93023133cd129b202a578ba784d60b84061c52afc3e7d81ec3370dc986d123ab",
-    "CoarseMoveCountTradeableVolatilitySynthesis/FiniteGame.lean": "532f22cd0b8ca2d8f5f2940e4415696724e9aa8bb5e7316619ff0bb925152d95",
-    "CoarseMoveCountTradeableVolatilitySynthesis/FlowCone.lean": "197c4132f0e637d2ca424323a964e1a669f5c9a5041bc45dfc31c1be29365a75",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Grid.lean": "1638c99086ca6f3c62b2be76de8121d928be7c2a1b5d1b36418974720256cc9b",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Growth.lean": "d929f26179e4a9d65bf6d0f9d9ccc4207f6c5950e6b235716b1ed33f7acd394a",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Histories.lean": "fbd3e406479c2545ce965718d65d715ca44faae1f7b5094839d03664dfa46579",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Ladder.lean": "76ae3a9fbe8574d9ee0a62a825c2b10dc9f6b4890cdc9b09d7c6d57a7d3611f0",
-    "CoarseMoveCountTradeableVolatilitySynthesis/LocalGap.lean": "2c729baaa7cd8e6fd1e663714147615be8587a4a12c8fe3caaa6322fae27f2f8",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Loop.lean": "a05a1795798082eda51a319a51062b0bab45816c4d2adb650d0a3ff3a7427e0e",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Main.lean": "bb353b8e086bd194174e0dcea1261e4967bda96251f90a216ef6f0abaf38dd6a",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Matching.lean": "74b754f30bed8c3cb3332d39200e7f6fd5e11b49adf602f7cdff21e5580ce127",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Merge.lean": "7926719a8b214ac1692e5c2c3f1d4ef8eb5e39b13124484732ad23a17c682800",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Mixture.lean": "3b29f91fa1ca3eb0caa18d7206b7e5a9b92e78681f02030c10285dc5a93f5186",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Moves.lean": "9ea599e709caaac8708009a993f6848cac4bccaf3a182534774051ae5e50184a",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Net.lean": "dc30fde282b958f72417c1efd9b2b40aa8f56e078deda2dbdf041916688214d8",
-    "CoarseMoveCountTradeableVolatilitySynthesis/OuterRule.lean": "5638278d160509d8f448f4dcc917b9e4fca3f95b6cdda99fe6d10f7a42831f96",
-    "CoarseMoveCountTradeableVolatilitySynthesis/PathBounds.lean": "db9bd6537c12dd242e52ec811380ea57a174e2a81f60671714939542f21e0b65",
-    "CoarseMoveCountTradeableVolatilitySynthesis/PathNet.lean": "11b124a7342dbde55161c3481c6056e5d69773567c2516bfd92b55900554ea26",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Paths.lean": "08aa5f4bd57aaa64c19ffe1f0973b9ecf89d4ad20fa9a4ef314aeee4cea5bf3e",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Pieces.lean": "e268de7310ef702a715a82a59f3961a9d982ac7da80be21c63f4b7b77a111e89",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Policy.lean": "f0925f8646e09e763307d20fe410eda76f748037e4d70626261d0de9a0c15dfe",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Polyhedral.lean": "ac1147f8ea4ab1508717e860e8c69c100f7f086d257f014613e30c66735f13bc",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Position.lean": "554d65c8cd548ae344b119a6297886d3789e937bd02a6ab3231e2b827ab2a2be",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Potential.lean": "fc164851f2dfbaf26a29e60dd52584b6622be9f6a4d68429a2e219d96311b95c",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Prefixes.lean": "60fab046973388c32635c3b3c3d8da15d84a9d7871730ab5d01f2d20778c63ba",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Program.lean": "40d4f1c14361c99bd761bd8d0787be9e063de817f7f1491dff7e71196a388db5",
-    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramMinimum.lean": "2cb46168961c903e6e0736b43d1dbf7f59c92debd4aaa91724bf823d8fae5cf6",
-    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramNet.lean": "87b8b9693575b75c9e73528c0f4674495111e1393390ebdd83bf851e7703655e",
-    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramValue.lean": "f85da2c7879a6556dddba8acd1bc87c30389cc6ad0c6fa95da2604c65e8c750e",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Projection.lean": "14a74358702c9b0581847a6d4788db0e2dc9ec50e2f15f11a5fe1e2df2055716",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Pure.lean": "bc63026e5aa9c130c45e89bae412dba36611ab6d5d9209147fcac7a8f5577a8e",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Ramp.lean": "087a03d50060065a1f8a8ec224c5397845c3b82cdbba1667da3331265f40d5f3",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Ray.lean": "f2892dd84fa3136fb21ea54aaaba0af2ddf152f7931ce50704fa6b052a03f59d",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Realize.lean": "ed1bcab4e87762cf1f6760c2cf7e949a091b656be20ba6afa45923bf449f2572",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Refine.lean": "58975f48d1237003c8c74c1d13672251d92dd3074da02d4634e2534ad886d933",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Replace.lean": "1fd15437e6939a5c4da33f45b2a72b963ca990b488ebba3a73a8d8e39cfecdc0",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Retreat.lean": "cdc9cdc924aa1e141ae3d7279176b2dbfd2d784e0bc5af78bcd723d97975f91d",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Sanity.lean": "cc75d1f3d7aa2c009f22850a92cc9f0ca788b244840238962cfd6517cef5c908",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Segments.lean": "b9aca8bbc30def88b9081c42abe12b09fb1c7e9ac409662b4b184601b079e2d2",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Shadow.lean": "27994d650a91aecf5cf6c855be32051a98203c1fa461066d7c3186f5dde0a406",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Shift.lean": "1a15c9a713e8a03ea5f499220a353983bb6083fd79b6ba66afe209baa9b62c9b",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Shortfall.lean": "eb6ca0f6a0924c54364c99e14401b04e29b206ffa98c0ad31935558343cf3f3b",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Size.lean": "ff2ae083ef42db0868f1d25209732cc1d1386cb1aca7f3fdbf1d36259286fcc1",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Split.lean": "c66511f6f5ec94f86e542eb60a513dce50abd28ca58f85ef02e69150f4354f33",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Spread.lean": "b9bacfe267a103a638b81209bd71ac13c4b260fc568b79cd842cc35b90399aee",
-    "CoarseMoveCountTradeableVolatilitySynthesis/StoppedBound.lean": "717c0c707227f29205fad963530a4df6e130be98341237ee569d38829ee24ba8",
-    "CoarseMoveCountTradeableVolatilitySynthesis/SupportTrade.lean": "a3c18ebbbfd98484a6189f0a21321201403a6063cf62ad795a598ae34bbc5f78",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Threshold.lean": "99aee7f2b27c184bfa037ff167a4abb74deab7c44bb62144cfde6cbe2d6f67dd",
-    "CoarseMoveCountTradeableVolatilitySynthesis/TickChain.lean": "a16dd2665f63370231ed328cbf2a82515722d5b1ad166acffcccc451574aeddd",
-    "CoarseMoveCountTradeableVolatilitySynthesis/TickEstimate.lean": "55d066c357ebc324dd11b53ed7afd00c8c1880fc9b92e26cca4c2407af16cdec",
-    "CoarseMoveCountTradeableVolatilitySynthesis/TickProfit.lean": "6a11f76cc778e5a4036103e1709f7555cf2c98dc1dfb1ffdf0937d162713b2de",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Timely.lean": "11e6457f6538678eb2901e71e902cab78499ae77eb11dd417a2c20259f80abea",
-    "CoarseMoveCountTradeableVolatilitySynthesis/TreeSums.lean": "ffd414d564b7fb6d82336b0f26e2035d02d27ac5a45f539ef01fc2568249ed40",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Trips.lean": "03e10ea6d237903cdf3f644ab4d340c74555515de7c13a9a21d33ff800f7c0cd",
-    "CoarseMoveCountTradeableVolatilitySynthesis/TwoScale.lean": "3ccac1b873873b6045df5206d10a089965064fa242aeb17ad045824346ce1478",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Verify.lean": "d45fb5f823bc041ab2cc87ed3ec5f5ff23ae04d99567974549857da10ab78a41",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Visit.lean": "ffae0e94f794d03d9b50cd89e6c2b0e713d35dc74c6ae8a64f5e4a04d9096a7b",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Visits.lean": "2a3edec933b0a7a57782756ff344a5756921321ffa3483303e89f72e3b277120"
-  },
-  "inputs_sha256": {
-    "CoarseMoveCountTradeableVolatilitySynthesis/Verify.lean": "d45fb5f823bc041ab2cc87ed3ec5f5ff23ae04d99567974549857da10ab78a41",
-    "CoarseMoveCountTradeableVolatilitySynthesis.lean": "0d52f29276cb391dbacb041da5bd42b98d8f63f062282e81b5c24a056e920cf0",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Approximation.lean": "3c3581b741437121ae5d7df8c106b9a767221aa508e29ae7a410c18455c507e9",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Attain.lean": "671cb2a73e5edce36b14d58d50c5638b23060ba29b5dc78563927f2e7f38c69d",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Attaining.lean": "739f20e8dc6802440fae9e015c9d4fe4f7f42cc8268fe2e94d3d7a99ef98e476",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Attempts.lean": "4d2b92d59fba6277ae7e7776c679624b76418745533ee2cd4cfb8e28b3de3b2f",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Bands.lean": "5ff65e7532768eb32cbbba51fe50ed3fa648597461103a79c342e20a9cef518b",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Binary.lean": "646ebfc5ae702c6cbf7c0208241206e0974f5d2f7e4a952f499d63a6c2540b83",
-    "CoarseMoveCountTradeableVolatilitySynthesis/CaseHalfTick.lean": "9b21b0db2aa7d7a1c265137c7c2c74580c92623ca790b9602b900db6850205ff",
-    "CoarseMoveCountTradeableVolatilitySynthesis/CaseTail.lean": "694713d228b221c97a7d4f0a5bcb8feeed58b6badfed1f28f75ccb7251872623",
-    "CoarseMoveCountTradeableVolatilitySynthesis/CaseThree.lean": "58203470f4698369a3101efccef12b26e58460f276c1fac00f0b5d57aeabd626",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Cash.lean": "8462c64e1739d712990453a63bbccf2156f3791c740dc60dcf0fd35614c717c4",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Chain.lean": "339af20fd9617172e223ca00d7bd45af05c787cbe6ee1df6572a9f78e68c934c",
-    "CoarseMoveCountTradeableVolatilitySynthesis/ChainCounts.lean": "595943f6ec76e0f6ae05698811712ce18ed23d365dd4d804ad0810cdd68f4ba7",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Circulation.lean": "776160253aecbaff40ec043f47eefa147d7d19ab83f45e1f08eab07a265c8527",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Combined.lean": "97b7f135ab72379218bb5d42050006cb0b8ba441b03df5d70a7a1948163856d5",
-    "CoarseMoveCountTradeableVolatilitySynthesis/CompactGame.lean": "57fd31245bead53ebbfafacd1f147b77f9961e9a0b127eb9abc86a88d08f9985",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Corridor.lean": "b350bc5f277c201f9743c1540adaa91784118cc2a88295f66441b736a8445eeb",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Corridors.lean": "ef24293feb857ddcb681cc4629d98d6100002abadc028297107afa412d594769",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Defs.lean": "643474f217c7b25e7e6f83bf2a78f333219b22b97a05f25a5bb0ccc97468e456",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Dual.lean": "3eb5a1bca6ab1d75ca578b4bace2ad289eaaf423ac279cf31e511602fc8a79e2",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Elimination.lean": "fd5fc33d9603bba279e57ad0f406b69ea009efed83a66cc89f10c5fe55176b1c",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Envelope.lean": "736c7b548ff1d12b1030b735a2e4f86b2fba1e2b6bc34c2fe764678940a9e994",
-    "CoarseMoveCountTradeableVolatilitySynthesis/ExampleBounds.lean": "70f24841b485218cf1c309866193116f492e4249c9a18f9d029c27ea072351be",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Expectation.lean": "b8f5630ce3dda6012ec209de3ddae62571bb79097f67b8675b0123a88a1cc0d8",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Extra.lean": "9f9ec5ff8277c8ed49597a2e3dc272a1f7fad1cf1fc82c81c49f18bcd2b630da",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Family.lean": "6c7ece2f781a3c33daeb82b0d811d021c539189f6ccd6ed8799490fab7f07c30",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Feasibility.lean": "6939d3af50f28fc88d8994df6253b207c65f80247d4f35429226f7fc40b98535",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Feedback.lean": "93023133cd129b202a578ba784d60b84061c52afc3e7d81ec3370dc986d123ab",
-    "CoarseMoveCountTradeableVolatilitySynthesis/FiniteGame.lean": "532f22cd0b8ca2d8f5f2940e4415696724e9aa8bb5e7316619ff0bb925152d95",
-    "CoarseMoveCountTradeableVolatilitySynthesis/FlowCone.lean": "197c4132f0e637d2ca424323a964e1a669f5c9a5041bc45dfc31c1be29365a75",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Grid.lean": "1638c99086ca6f3c62b2be76de8121d928be7c2a1b5d1b36418974720256cc9b",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Growth.lean": "d929f26179e4a9d65bf6d0f9d9ccc4207f6c5950e6b235716b1ed33f7acd394a",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Histories.lean": "fbd3e406479c2545ce965718d65d715ca44faae1f7b5094839d03664dfa46579",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Ladder.lean": "76ae3a9fbe8574d9ee0a62a825c2b10dc9f6b4890cdc9b09d7c6d57a7d3611f0",
-    "CoarseMoveCountTradeableVolatilitySynthesis/LocalGap.lean": "2c729baaa7cd8e6fd1e663714147615be8587a4a12c8fe3caaa6322fae27f2f8",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Loop.lean": "a05a1795798082eda51a319a51062b0bab45816c4d2adb650d0a3ff3a7427e0e",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Main.lean": "bb353b8e086bd194174e0dcea1261e4967bda96251f90a216ef6f0abaf38dd6a",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Matching.lean": "74b754f30bed8c3cb3332d39200e7f6fd5e11b49adf602f7cdff21e5580ce127",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Merge.lean": "7926719a8b214ac1692e5c2c3f1d4ef8eb5e39b13124484732ad23a17c682800",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Mixture.lean": "3b29f91fa1ca3eb0caa18d7206b7e5a9b92e78681f02030c10285dc5a93f5186",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Moves.lean": "9ea599e709caaac8708009a993f6848cac4bccaf3a182534774051ae5e50184a",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Net.lean": "dc30fde282b958f72417c1efd9b2b40aa8f56e078deda2dbdf041916688214d8",
-    "CoarseMoveCountTradeableVolatilitySynthesis/OuterRule.lean": "5638278d160509d8f448f4dcc917b9e4fca3f95b6cdda99fe6d10f7a42831f96",
-    "CoarseMoveCountTradeableVolatilitySynthesis/PathBounds.lean": "db9bd6537c12dd242e52ec811380ea57a174e2a81f60671714939542f21e0b65",
-    "CoarseMoveCountTradeableVolatilitySynthesis/PathNet.lean": "11b124a7342dbde55161c3481c6056e5d69773567c2516bfd92b55900554ea26",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Paths.lean": "08aa5f4bd57aaa64c19ffe1f0973b9ecf89d4ad20fa9a4ef314aeee4cea5bf3e",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Pieces.lean": "e268de7310ef702a715a82a59f3961a9d982ac7da80be21c63f4b7b77a111e89",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Policy.lean": "f0925f8646e09e763307d20fe410eda76f748037e4d70626261d0de9a0c15dfe",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Polyhedral.lean": "ac1147f8ea4ab1508717e860e8c69c100f7f086d257f014613e30c66735f13bc",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Position.lean": "554d65c8cd548ae344b119a6297886d3789e937bd02a6ab3231e2b827ab2a2be",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Potential.lean": "fc164851f2dfbaf26a29e60dd52584b6622be9f6a4d68429a2e219d96311b95c",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Prefixes.lean": "60fab046973388c32635c3b3c3d8da15d84a9d7871730ab5d01f2d20778c63ba",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Program.lean": "40d4f1c14361c99bd761bd8d0787be9e063de817f7f1491dff7e71196a388db5",
-    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramMinimum.lean": "2cb46168961c903e6e0736b43d1dbf7f59c92debd4aaa91724bf823d8fae5cf6",
-    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramNet.lean": "87b8b9693575b75c9e73528c0f4674495111e1393390ebdd83bf851e7703655e",
-    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramValue.lean": "f85da2c7879a6556dddba8acd1bc87c30389cc6ad0c6fa95da2604c65e8c750e",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Projection.lean": "14a74358702c9b0581847a6d4788db0e2dc9ec50e2f15f11a5fe1e2df2055716",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Pure.lean": "bc63026e5aa9c130c45e89bae412dba36611ab6d5d9209147fcac7a8f5577a8e",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Ramp.lean": "087a03d50060065a1f8a8ec224c5397845c3b82cdbba1667da3331265f40d5f3",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Ray.lean": "f2892dd84fa3136fb21ea54aaaba0af2ddf152f7931ce50704fa6b052a03f59d",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Realize.lean": "ed1bcab4e87762cf1f6760c2cf7e949a091b656be20ba6afa45923bf449f2572",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Refine.lean": "58975f48d1237003c8c74c1d13672251d92dd3074da02d4634e2534ad886d933",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Replace.lean": "1fd15437e6939a5c4da33f45b2a72b963ca990b488ebba3a73a8d8e39cfecdc0",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Retreat.lean": "cdc9cdc924aa1e141ae3d7279176b2dbfd2d784e0bc5af78bcd723d97975f91d",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Sanity.lean": "cc75d1f3d7aa2c009f22850a92cc9f0ca788b244840238962cfd6517cef5c908",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Segments.lean": "b9aca8bbc30def88b9081c42abe12b09fb1c7e9ac409662b4b184601b079e2d2",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Shadow.lean": "27994d650a91aecf5cf6c855be32051a98203c1fa461066d7c3186f5dde0a406",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Shift.lean": "1a15c9a713e8a03ea5f499220a353983bb6083fd79b6ba66afe209baa9b62c9b",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Shortfall.lean": "eb6ca0f6a0924c54364c99e14401b04e29b206ffa98c0ad31935558343cf3f3b",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Size.lean": "ff2ae083ef42db0868f1d25209732cc1d1386cb1aca7f3fdbf1d36259286fcc1",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Split.lean": "c66511f6f5ec94f86e542eb60a513dce50abd28ca58f85ef02e69150f4354f33",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Spread.lean": "b9bacfe267a103a638b81209bd71ac13c4b260fc568b79cd842cc35b90399aee",
-    "CoarseMoveCountTradeableVolatilitySynthesis/StoppedBound.lean": "717c0c707227f29205fad963530a4df6e130be98341237ee569d38829ee24ba8",
-    "CoarseMoveCountTradeableVolatilitySynthesis/SupportTrade.lean": "a3c18ebbbfd98484a6189f0a21321201403a6063cf62ad795a598ae34bbc5f78",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Threshold.lean": "99aee7f2b27c184bfa037ff167a4abb74deab7c44bb62144cfde6cbe2d6f67dd",
-    "CoarseMoveCountTradeableVolatilitySynthesis/TickChain.lean": "a16dd2665f63370231ed328cbf2a82515722d5b1ad166acffcccc451574aeddd",
-    "CoarseMoveCountTradeableVolatilitySynthesis/TickEstimate.lean": "55d066c357ebc324dd11b53ed7afd00c8c1880fc9b92e26cca4c2407af16cdec",
-    "CoarseMoveCountTradeableVolatilitySynthesis/TickProfit.lean": "6a11f76cc778e5a4036103e1709f7555cf2c98dc1dfb1ffdf0937d162713b2de",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Timely.lean": "11e6457f6538678eb2901e71e902cab78499ae77eb11dd417a2c20259f80abea",
-    "CoarseMoveCountTradeableVolatilitySynthesis/TreeSums.lean": "ffd414d564b7fb6d82336b0f26e2035d02d27ac5a45f539ef01fc2568249ed40",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Trips.lean": "03e10ea6d237903cdf3f644ab4d340c74555515de7c13a9a21d33ff800f7c0cd",
-    "CoarseMoveCountTradeableVolatilitySynthesis/TwoScale.lean": "3ccac1b873873b6045df5206d10a089965064fa242aeb17ad045824346ce1478",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Visit.lean": "ffae0e94f794d03d9b50cd89e6c2b0e713d35dc74c6ae8a64f5e4a04d9096a7b",
-    "CoarseMoveCountTradeableVolatilitySynthesis/Visits.lean": "2a3edec933b0a7a57782756ff344a5756921321ffa3483303e89f72e3b277120",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "c91333df7f937121f549772e3296cf9193b56960562070bcf856b2532ff0c22c"
-  },
-  "per_file_code_signatures": {
-    "CoarseMoveCountTradeableVolatilitySynthesis.lean": {
-      "code_sha256": "e728e7d77abfd17d0582e15b2027f6224e1b755dcdd85256c7a0f88ebeb1ac6e",
-      "code_lines": 3,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Approximation.lean": {
-      "code_sha256": "958da826f42061c1e53def0aec6021eef2d65e3b4128a7100fe4df37fc2e8118",
-      "code_lines": 72,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          62,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Attain.lean": {
-      "code_sha256": "35c3b4d78947cf40c523ae769fa0e50d7610a5e8ce31efc2dcee732d2e723dcf",
-      "code_lines": 136,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          69,
-          false,
-          "decl_doc"
-        ],
-        [
-          81,
-          false,
-          "decl_doc"
-        ],
-        [
-          88,
-          false,
-          "decl_doc"
-        ],
-        [
-          105,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Attaining.lean": {
-      "code_sha256": "3b17f48519a5a23b3aed1df109fe2a8443cbc28d15bcdca675aefeb2a2b62ed0",
-      "code_lines": 168,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          30,
-          false,
-          "decl_doc"
-        ],
-        [
-          128,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Attempts.lean": {
-      "code_sha256": "6519a74e28b39255a0653268303405af751a38b6975c21a618cd67bc666e435b",
-      "code_lines": 275,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          81,
-          false,
-          "decl_doc"
-        ],
-        [
-          83,
-          false,
-          "decl_doc"
-        ],
-        [
-          84,
-          false,
-          "decl_doc"
-        ],
-        [
-          86,
-          false,
-          "decl_doc"
-        ],
-        [
-          91,
-          false,
-          "decl_doc"
-        ],
-        [
-          136,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Bands.lean": {
-      "code_sha256": "7cb0cda623e6c47ba1247710a6370c67d982563601ef9454ebc51f331553d296",
-      "code_lines": 152,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          39,
-          false,
-          "decl_doc"
-        ],
-        [
-          81,
-          false,
-          "decl_doc"
-        ],
-        [
-          110,
-          false,
-          "decl_doc"
-        ],
-        [
-          129,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Binary.lean": {
-      "code_sha256": "55352704ef2d47a98e2db9642ba0377d7fb9c77b4e4173ab9de7844a3a9a9b7d",
-      "code_lines": 151,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          54,
-          false,
-          "decl_doc"
-        ],
-        [
-          77,
-          false,
-          "decl_doc"
-        ],
-        [
-          93,
-          false,
-          "decl_doc"
-        ],
-        [
-          111,
-          false,
-          "decl_doc"
-        ],
-        [
-          114,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/CaseHalfTick.lean": {
-      "code_sha256": "0c8bf6a5832f648c01e3f77e1e05d5f827e18c7d5dda56088889e131da0a89e2",
-      "code_lines": 230,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          119,
-          false,
-          "decl_doc"
-        ],
-        [
-          123,
-          false,
-          "decl_doc"
-        ],
-        [
-          124,
-          false,
-          "decl_doc"
-        ],
-        [
-          125,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/CaseTail.lean": {
-      "code_sha256": "6f8ff917d7c32e43c4eecebc7045732d61c3463db578c8140e0162e39885b2e5",
-      "code_lines": 231,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          119,
-          false,
-          "decl_doc"
-        ],
-        [
-          123,
-          false,
-          "decl_doc"
-        ],
-        [
-          124,
-          false,
-          "decl_doc"
-        ],
-        [
-          125,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/CaseThree.lean": {
-      "code_sha256": "f029b8572c11833aca64987e8bda801aa9ea5ee18a1a094377b20aada0b19e85",
-      "code_lines": 215,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          109,
-          false,
-          "decl_doc"
-        ],
-        [
-          113,
-          false,
-          "decl_doc"
-        ],
-        [
-          114,
-          false,
-          "decl_doc"
-        ],
-        [
-          115,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Cash.lean": {
-      "code_sha256": "b6a5e384c39f71e9cbb3e37dfebb1b96771d987d46679bf4f90b5130fc06338b",
-      "code_lines": 114,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          39,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Chain.lean": {
-      "code_sha256": "2e6fcf7748fd176d339ba1b77b219f853a7561aa1bc5aa021af1ca448b1a9b64",
-      "code_lines": 75,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          51,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/ChainCounts.lean": {
-      "code_sha256": "5695a0cb6ea6375e86c3b2840123a5977a366e0bac076e246c2f202026a0aeda",
-      "code_lines": 94,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Circulation.lean": {
-      "code_sha256": "ae43b9b5cdd8c8f330293fa642660bc152184675b84e144c2160e1a26585c7cc",
-      "code_lines": 268,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          213,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Combined.lean": {
-      "code_sha256": "83dd4a9174985cb66608233977bf152e1633e68719ad7b6ca8ba576288e6b7c0",
-      "code_lines": 146,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ],
-        [
-          101,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/CompactGame.lean": {
-      "code_sha256": "e8f0281018b06334a8dc9dec2f91b6e7d0118e9572440f6a6cfec09a288c3c92",
-      "code_lines": 115,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Corridor.lean": {
-      "code_sha256": "fd79a36e250565eca52558ed33acd3a8af174e8fa144911fd86c6b04037dbac0",
-      "code_lines": 255,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          45,
-          false,
-          "decl_doc"
-        ],
-        [
-          46,
-          false,
-          "decl_doc"
-        ],
-        [
-          79,
-          false,
-          "decl_doc"
-        ],
-        [
-          86,
-          false,
-          "decl_doc"
-        ],
-        [
-          154,
-          false,
-          "decl_doc"
-        ],
-        [
-          189,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Corridors.lean": {
-      "code_sha256": "8dd52370211ebf38f1980e5a295a0783e520f1ae32b3c3c4e6b2fd3b494e4bf4",
-      "code_lines": 82,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Defs.lean": {
-      "code_sha256": "ce233f9f08f3e91b5e2f128593c0164520d565d4c55244c5dfa466a683a2e408",
-      "code_lines": 144,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          27,
-          false,
-          "decl_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "decl_doc"
-        ],
-        [
-          38,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          46,
-          false,
-          "decl_doc"
-        ],
-        [
-          49,
-          false,
-          "decl_doc"
-        ],
-        [
-          51,
-          false,
-          "decl_doc"
-        ],
-        [
-          53,
-          false,
-          "decl_doc"
-        ],
-        [
-          56,
-          false,
-          "decl_doc"
-        ],
-        [
-          59,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ],
-        [
-          74,
-          false,
-          "decl_doc"
-        ],
-        [
-          79,
-          false,
-          "mod_doc"
-        ],
-        [
-          79,
-          false,
-          "decl_doc"
-        ],
-        [
-          81,
-          false,
-          "decl_doc"
-        ],
-        [
-          84,
-          false,
-          "decl_doc"
-        ],
-        [
-          87,
-          false,
-          "decl_doc"
-        ],
-        [
-          90,
-          false,
-          "decl_doc"
-        ],
-        [
-          94,
-          false,
-          "decl_doc"
-        ],
-        [
-          98,
-          false,
-          "decl_doc"
-        ],
-        [
-          101,
-          false,
-          "decl_doc"
-        ],
-        [
-          110,
-          false,
-          "decl_doc"
-        ],
-        [
-          113,
-          false,
-          "decl_doc"
-        ],
-        [
-          117,
-          false,
-          "decl_doc"
-        ],
-        [
-          119,
-          false,
-          "decl_doc"
-        ],
-        [
-          124,
-          false,
-          "decl_doc"
-        ],
-        [
-          128,
-          false,
-          "mod_doc"
-        ],
-        [
-          128,
-          false,
-          "decl_doc"
-        ],
-        [
-          130,
-          false,
-          "decl_doc"
-        ],
-        [
-          133,
-          false,
-          "decl_doc"
-        ],
-        [
-          136,
-          false,
-          "decl_doc"
-        ],
-        [
-          139,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Dual.lean": {
-      "code_sha256": "a371b20d2a8d8b69955ca27a2bd271dd8bd521324f615d09f29e339faa51512f",
-      "code_lines": 96,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Elimination.lean": {
-      "code_sha256": "b170d7c433a8a641ec06adf5d716dfd34edca2b8aef29c9414c7845aa0856c96",
-      "code_lines": 85,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Envelope.lean": {
-      "code_sha256": "767b386ba3cdf6b1206b776b97aadb69ada02e60070a26b01ae7f6a3057ebf01",
-      "code_lines": 91,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/ExampleBounds.lean": {
-      "code_sha256": "2a27e6f889b460a12cc8daa0ea3ba719aeaa0cc796b3ceae3ffbec05400707b4",
-      "code_lines": 50,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Expectation.lean": {
-      "code_sha256": "6c62f9a9c15424d2c9e4f24eb99f703700d5af959e0485f7b323877734680baf",
-      "code_lines": 71,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Extra.lean": {
-      "code_sha256": "4150248227a1575b069e9d14a13bc16497ecb1068bb194bcebb9eb2424b788ed",
-      "code_lines": 269,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          56,
-          false,
-          "decl_doc"
-        ],
-        [
-          102,
-          false,
-          "decl_doc"
-        ],
-        [
-          141,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Family.lean": {
-      "code_sha256": "1aada0de1ba2847ace935496c7e65c79eb08926567a420b92dfb5dd98a13f10f",
-      "code_lines": 369,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          97,
-          false,
-          "decl_doc"
-        ],
-        [
-          98,
-          false,
-          "decl_doc"
-        ],
-        [
-          210,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Feasibility.lean": {
-      "code_sha256": "140b18f043556d6576985f2f9eaf63f6903e12f0ac898c16d3c86ace66a86195",
-      "code_lines": 95,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          85,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Feedback.lean": {
-      "code_sha256": "86fc83e9bc806f47d18bb23d4cbd71686668c7eea8de0f75c374f2adac3c4646",
-      "code_lines": 88,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/FiniteGame.lean": {
-      "code_sha256": "d2a9db4f0f1609e14c31aa3a1effb70117e465033971dfadbb8a7ea30181d168",
-      "code_lines": 73,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/FlowCone.lean": {
-      "code_sha256": "07922001ecc794ecc89ea4c12d50e772965df8c95181bc51eb0705ef8b443133",
-      "code_lines": 93,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "decl_doc"
-        ],
-        [
-          38,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Grid.lean": {
-      "code_sha256": "f1f5c19c027939fc2d5e62aef74949d7a3b6c61dbb7793610bdc75b9bff861a3",
-      "code_lines": 55,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Growth.lean": {
-      "code_sha256": "dd5ade4d72b9032a8c01e1ab812424d6949c4751f0faed7e72cec5f4b704f27b",
-      "code_lines": 153,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          53,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Histories.lean": {
-      "code_sha256": "7a073c1424c896666883b53b379638d1b66a07935e5116c129d542e61a3bfb6f",
-      "code_lines": 105,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ],
-        [
-          54,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Ladder.lean": {
-      "code_sha256": "61b9d9b26893691f9a31abe49635855bab0e5193537e0d354a64845fd380b4d1",
-      "code_lines": 122,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/LocalGap.lean": {
-      "code_sha256": "d59af7f873f7bcee91a79531c88c3a739a7ee4cb15c510fc2fc2efec60ea655e",
-      "code_lines": 82,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          64,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Loop.lean": {
-      "code_sha256": "99d72028b610ea984d2497c677bdc648bdf2092f32d52187117eb94fd2617859",
-      "code_lines": 116,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          59,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Main.lean": {
-      "code_sha256": "fb87b6307ea5b474f9bad62c3250d6bfc1f2361ea2b2dc4a39b5f295414859e0",
-      "code_lines": 11,
-      "doc_slots": [
-        [
-          11,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Matching.lean": {
-      "code_sha256": "5323a3fc3a9bdae99206333cfb09614b9c361f1ad518a1519274d322250fa602",
-      "code_lines": 171,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Merge.lean": {
-      "code_sha256": "6e2b6a45a7028b02d26c4795bd6e6b90de91adc77c9c1658f7128aae87552f73",
-      "code_lines": 275,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          83,
-          false,
-          "decl_doc"
-        ],
-        [
-          120,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Mixture.lean": {
-      "code_sha256": "c441804bb5a0f7ea5be209e61d5a4850a6e2722bc1ea29610ce77721ebdfe045",
-      "code_lines": 71,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Moves.lean": {
-      "code_sha256": "44f80adb832c4d152741edf2479d8efa8eb60ef5dee0212ee4bad045b88e2cf7",
-      "code_lines": 194,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          63,
-          false,
-          "decl_doc"
-        ],
-        [
-          118,
-          false,
-          "decl_doc"
-        ],
-        [
-          139,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Net.lean": {
-      "code_sha256": "4e2affd0c797094d45d581264dfae398e0f3ddbe85ac735443b7a416ef7354ff",
-      "code_lines": 155,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ],
-        [
-          53,
-          false,
-          "decl_doc"
-        ],
-        [
-          55,
-          false,
-          "decl_doc"
-        ],
-        [
-          63,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ],
-        [
-          67,
-          false,
-          "decl_doc"
-        ],
-        [
-          118,
-          false,
-          "decl_doc"
-        ],
-        [
-          132,
-          false,
-          "decl_doc"
-        ],
-        [
-          134,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/OuterRule.lean": {
-      "code_sha256": "f64e514a5c525db657fae6daf939d1d4a6b4e43d64c6dddce6c121cd43d6b0e4",
-      "code_lines": 95,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          63,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/PathBounds.lean": {
-      "code_sha256": "d35646b3e7ca8fbd182708c5db785993e58e16937090617f1f2b5f81ee344812",
-      "code_lines": 80,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/PathNet.lean": {
-      "code_sha256": "00da8b8ff13dc4e1f9b76d9e1b4a31663ed6bcaa4b6f177227979c23fb2a35e9",
-      "code_lines": 91,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Paths.lean": {
-      "code_sha256": "6b848b3ecf0d247290b7df879b6cb83fc76cf04190c3ff06e0a30a642476f60a",
-      "code_lines": 96,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Pieces.lean": {
-      "code_sha256": "72c18cdfb6b5a425941507d5499214eddc2fa3d9db500e9c26e11875f4195f02",
-      "code_lines": 187,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          89,
-          false,
-          "decl_doc"
-        ],
-        [
-          91,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Policy.lean": {
-      "code_sha256": "f83416bbdfd5af5d297923b9b94a01761c45c36d860d529cd1c3fe7fcf5fff3a",
-      "code_lines": 103,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Polyhedral.lean": {
-      "code_sha256": "a361154cb8c730f123136b14e66ba9e2da505bf9e47c057b3c0f6d81e1668932",
-      "code_lines": 76,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Position.lean": {
-      "code_sha256": "6c70b94371e6ae547ea7b6cf266bb9300f1d1b7a67964226010dd4bfa4dc933c",
-      "code_lines": 86,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          59,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Potential.lean": {
-      "code_sha256": "9fc33c31b24a8ec938e68567bfae82b0e14d40566f715d6d630f9c3194bca4f2",
-      "code_lines": 95,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          66,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Prefixes.lean": {
-      "code_sha256": "0a8ac0a228477f7ecad9843bd5e907d0c9dc8f23ffd31e7b9a174ad1f685bdfc",
-      "code_lines": 163,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          30,
-          false,
-          "decl_doc"
-        ],
-        [
-          90,
-          false,
-          "decl_doc"
-        ],
-        [
-          114,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Program.lean": {
-      "code_sha256": "853665707cfc4bb820226ab0541cf70b1c7ea4f07ed08901ff8acabf3bb3f744",
-      "code_lines": 75,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          55,
-          false,
-          "decl_doc"
-        ],
-        [
-          67,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramMinimum.lean": {
-      "code_sha256": "cdacef59792e28ae46e9607a1a78436630bfb169e67da6f3967dcd43a0c87703",
-      "code_lines": 43,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramNet.lean": {
-      "code_sha256": "bf25e3cb7faf5e1640f379562967c1c030e95fe1a54598288f4cff3ca1fdc87d",
-      "code_lines": 141,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/ProgramValue.lean": {
-      "code_sha256": "a73358929cee3f73a6300e4a1296514ec51b931fd799b487dea0950dcbb8a62f",
-      "code_lines": 177,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          69,
-          false,
-          "decl_doc"
-        ],
-        [
-          85,
-          false,
-          "decl_doc"
-        ],
-        [
-          113,
-          false,
-          "decl_doc"
-        ],
-        [
-          130,
-          false,
-          "decl_doc"
-        ],
-        [
-          154,
-          false,
-          "decl_doc"
-        ],
-        [
-          164,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Projection.lean": {
-      "code_sha256": "209bc2d890ccc33b33b561075a237ce4a11a632b4b32afa41a791d993c55c61c",
-      "code_lines": 125,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Pure.lean": {
-      "code_sha256": "664f00be3d4cc1a8f44e87e5bafacccec790c4b615607ae6502d399b3ca8fa66",
-      "code_lines": 89,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Ramp.lean": {
-      "code_sha256": "93273eb13f7a6bc1fbad5400a44c5d433626c01dded9822580711f28f259c859",
-      "code_lines": 196,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          72,
-          false,
-          "decl_doc"
-        ],
-        [
-          93,
-          false,
-          "decl_doc"
-        ],
-        [
-          111,
-          false,
-          "decl_doc"
-        ],
-        [
-          146,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Ray.lean": {
-      "code_sha256": "b86a830de2781c77e715bbcffdae68c11c0285dd1f80e4808adb0f3bcbe00deb",
-      "code_lines": 274,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          61,
-          false,
-          "decl_doc"
-        ],
-        [
-          75,
-          false,
-          "decl_doc"
-        ],
-        [
-          126,
-          false,
-          "decl_doc"
-        ],
-        [
-          161,
-          false,
-          "decl_doc"
-        ],
-        [
-          179,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Realize.lean": {
-      "code_sha256": "e7d96ae8cc5ee55d9697f710f52f4b9e605a9555fb87abf66e22985740b4ff5e",
-      "code_lines": 251,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          69,
-          false,
-          "decl_doc"
-        ],
-        [
-          78,
-          false,
-          "decl_doc"
-        ],
-        [
-          137,
-          false,
-          "decl_doc"
-        ],
-        [
-          171,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Refine.lean": {
-      "code_sha256": "8248b736b091c40514762f2f78ba30e64fcf0be52eb10e414d878f0e61ec18cb",
-      "code_lines": 378,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          100,
-          false,
-          "decl_doc"
-        ],
-        [
-          222,
-          false,
-          "decl_doc"
-        ],
-        [
-          340,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Replace.lean": {
-      "code_sha256": "c2c03da3036b3182fef197a48e1c94afa01c84d41740357fc7ee58a6ef406f8b",
-      "code_lines": 60,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Retreat.lean": {
-      "code_sha256": "607cdee3f787e5d0b17cab8d1f749be9c3d6d11bc087d7280fad588ce59577cb",
-      "code_lines": 96,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          71,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Sanity.lean": {
-      "code_sha256": "b5236aa7a01ef8be4258bf5d31af3e11e96243f405aa4206a4617d35164f1dbe",
-      "code_lines": 411,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          81,
-          false,
-          "decl_doc"
-        ],
-        [
-          87,
-          false,
-          "decl_doc"
-        ],
-        [
-          151,
-          false,
-          "decl_doc"
-        ],
-        [
-          162,
-          false,
-          "mod_doc"
-        ],
-        [
-          162,
-          false,
-          "decl_doc"
-        ],
-        [
-          163,
-          false,
-          "decl_doc"
-        ],
-        [
-          164,
-          false,
-          "decl_doc"
-        ],
-        [
-          165,
-          false,
-          "decl_doc"
-        ],
-        [
-          235,
-          false,
-          "decl_doc"
-        ],
-        [
-          237,
-          false,
-          "decl_doc"
-        ],
-        [
-          240,
-          false,
-          "decl_doc"
-        ],
-        [
-          320,
-          false,
-          "mod_doc"
-        ],
-        [
-          341,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Segments.lean": {
-      "code_sha256": "7a7c6c08fd4504610b99fda8c404c13a0b8ce1170736f36fea96c68db3ab169b",
-      "code_lines": 128,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Shadow.lean": {
-      "code_sha256": "4df6eac8698d538e2596c796eba6c0fb869b0c8b5438307008f08da8c36123ea",
-      "code_lines": 82,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Shift.lean": {
-      "code_sha256": "28ae63fcde9df7be0eda7b52524fdee28f9f1e1595678942d04bb4a0cdd85db6",
-      "code_lines": 99,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Shortfall.lean": {
-      "code_sha256": "c1be402b4c30dfd7dc79cc330048f549b91bd98dfe7e8bd4501be8b3d9827f17",
-      "code_lines": 95,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Size.lean": {
-      "code_sha256": "56f735cebfd1e07b42310bfb9f8b8d631d47180cf801c8ba04f87d9ffe34e448",
-      "code_lines": 133,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          95,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Split.lean": {
-      "code_sha256": "474c63230780da361c5a4faae6df72db923ffe04a87f842a56e6e471d1b102e0",
-      "code_lines": 129,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ],
-        [
-          67,
-          false,
-          "decl_doc"
-        ],
-        [
-          93,
-          false,
-          "decl_doc"
-        ],
-        [
-          105,
-          false,
-          "decl_doc"
-        ],
-        [
-          106,
-          false,
-          "decl_doc"
-        ],
-        [
-          116,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Spread.lean": {
-      "code_sha256": "22a7197e67a4e52dab267df1cd8ef1d4db00a6a2ce8e60ebaf04dca2a705bc84",
-      "code_lines": 238,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          128,
-          false,
-          "decl_doc"
-        ],
-        [
-          170,
-          false,
-          "decl_doc"
-        ],
-        [
-          182,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/StoppedBound.lean": {
-      "code_sha256": "e770a43a44e512c31a8084176627dc62f16e00bc40b53dde22ee83490b93c3b9",
-      "code_lines": 69,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/SupportTrade.lean": {
-      "code_sha256": "0192b1bc6fecd75b4cc0333629ff81b62b8ef280d9c31d732dfe646823d4e14d",
-      "code_lines": 66,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Threshold.lean": {
-      "code_sha256": "f52d5ec4faafbf3061b57319591c1b29ef70bf1b0d48378974de6084cbf3a4a5",
-      "code_lines": 207,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ],
-        [
-          71,
-          false,
-          "decl_doc"
-        ],
-        [
-          89,
-          false,
-          "decl_doc"
-        ],
-        [
-          94,
-          false,
-          "decl_doc"
-        ],
-        [
-          162,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/TickChain.lean": {
-      "code_sha256": "96608da956132324beae93e479b70b20ffd218f8cc41faa3b7dc9f8795ea1c40",
-      "code_lines": 79,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          60,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/TickEstimate.lean": {
-      "code_sha256": "29858bd2a925ff051013fdd12fd930eeeaa28ba7f89ea4d624996a82945b2f7a",
-      "code_lines": 71,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/TickProfit.lean": {
-      "code_sha256": "e5d7cda7a623c6cf123229637ce32355456f9c9b0cc3e1dca5d9bfc35e295461",
-      "code_lines": 100,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Timely.lean": {
-      "code_sha256": "0a62e1ddbf13cf9c9a64f2530740788f23717c445914cd504999ae81e8cee3eb",
-      "code_lines": 63,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/TreeSums.lean": {
-      "code_sha256": "056c848293613c686fa224eed13fc92142e8836f758c9028acd1837f60d57472",
-      "code_lines": 42,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Trips.lean": {
-      "code_sha256": "b6779123e6dab37e3e801f0c09d25a89ecdc58bb424cce71a33050a4fc26b579",
-      "code_lines": 121,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/TwoScale.lean": {
-      "code_sha256": "57c1912a54094f3724649aa12ebab84728be702a0ffc5f12cbad0d2c82152193",
-      "code_lines": 95,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          56,
-          false,
-          "decl_doc"
-        ],
-        [
-          66,
-          false,
-          "decl_doc"
-        ],
-        [
-          79,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Verify.lean": {
-      "code_sha256": "6c14cc1716866631d4866af153b49e54b6a95de749da3cbf7c2ac3f5230ba55f",
-      "code_lines": 849,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Visit.lean": {
-      "code_sha256": "3ebc9fb80e286b1cd7cd8d1583a4918b713ca98b52fbc39440768866298b3603",
-      "code_lines": 77,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoarseMoveCountTradeableVolatilitySynthesis/Visits.lean": {
-      "code_sha256": "2506c3ac4eff84a19c5709c417987cfc4a9c412ad5e01a5cb4512e18db664cd9",
-      "code_lines": 89,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "c91333df7f937121f549772e3296cf9193b56960562070bcf856b2532ff0c22c",
-    "lakefile.toml": "fe1eb5436102d6b0392485eeac18027e47dcbfed411db613ed14d99ebe36835e"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.totals_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.program_size_nonvacuous",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.one_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.copies_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.copies_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.two_scale_attaining_laws_nonvacuous",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.gap_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.profit_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.rule_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.outer_rule_guarantee_nonvacuous",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.mean_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.extended_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.reachable_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.expected_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.follows_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.move_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.move_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_cost_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.last_move",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.cutoff_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.next_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.gap_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.attaining_law_iff_nonvacuous",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.count_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.initial_vertex",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.cap_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.nonnegative_gaps",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.start_copy",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.fine_count",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.extra_count_improves_iff_nonvacuous",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.settlement_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.law_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.terminal_vertex",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.costs_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_cost_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.one_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.ramp_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.ramp_half",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.holding_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.zero_value",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.outer_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.follows_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.grid_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.cap_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.costs_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flat_profit",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.many_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.expected_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.list_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.nearly_attaining_law_nonvacuous",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.mean_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.feasible_means_iff_nonvacuous",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.extended_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.vertices_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.path_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_max_affine_nonvacuous",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.profit_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.settlement_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.reachable_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.joint_move_count_threshold_nonvacuous",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.integrable_value_eq_nonvacuous",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.outer_right",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.labels_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.final_edge",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.cutoff_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.list_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.reference_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.reference_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.previous_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.joint_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.next_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.vertices_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.totals_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.grid_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.count_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.many_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.joint_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_eq_linear_program_nonvacuous",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_count_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.outer_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.edges_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_along_gap_ray_nonvacuous",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.optimal_reference_rule_nonvacuous",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.law_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.stop_copy",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.boundary_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.previous_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.defined_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.path_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.rule_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.labels_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_count_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.edges_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.defined_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.example_tail_nonvacuous",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.boundary_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.holding_ok",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.fine_mean",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.ramp_bad",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flat_defined"
-    ],
-    "nonvacuous_witnesses": 11,
-    "positive_tests": 52,
-    "negative_tests": 37,
-    "errors": []
   }
 }

@@ -18,6 +18,7 @@ sources:
     author_endorsement: participated
     note: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
   - title: "Continuous-time trading and emergence of volatility"
+    authors: ["Vladimir Vovk"]
     id: "arXiv:0712.1483"
     type: paper
     location: "https://arxiv.org/abs/0712.1483"
@@ -25,6 +26,7 @@ sources:
     author_endorsement: not-contacted
     note: "Theorem 1 on the variation exponent of a price path. It has a single vanishing grid and no trading cost."
   - title: "Robust Hedging with Proportional Transaction Costs"
+    authors: ["Yan Dolinsky", "H. Mete Soner"]
     id: "arXiv:1302.0590"
     type: paper
     location: "https://arxiv.org/abs/1302.0590"
@@ -32,6 +34,7 @@ sources:
     author_endorsement: not-contacted
     note: "Theorem 2.1, a duality for superreplication with proportional costs over approximate martingale laws with given option prices."
   - title: "Belief Movement, Uncertainty Reduction, and Rational Updating"
+    authors: ["Ned Augenblick", "Matthew Rabin"]
     id: "doi:10.1093/qje/qjaa043"
     type: paper
     location: "https://doi.org/10.1093/qje/qjaa043"
@@ -39,6 +42,7 @@ sources:
     author_endorsement: not-contacted
     note: "Proposition 1, the identity between expected movement and expected uncertainty reduction for a martingale of beliefs."
   - title: "How to Hedge an Option Against an Adversary: Black-Scholes Pricing is Minimax Optimal"
+    authors: ["Jacob Abernethy", "Peter L. Bartlett", "Rafael M. Frongillo", "Andre Wibisono"]
     id: "NeurIPS-2013-hedge-an-option"
     type: paper
     location: "NeurIPS 2013"
@@ -46,6 +50,7 @@ sources:
     author_endorsement: not-contacted
     note: "Theorem 1, the limit of a hedging game against price moves with a bounded sum of squares. It has no trading cost."
   - title: "Multistep Bayesian strategy in coin-tossing games and its application to asset trading games in continuous time"
+    authors: ["Kei Takeuchi", "Masayuki Kumon", "Akimichi Takemura"]
     id: "arXiv:0802.4311"
     type: paper
     location: "https://arxiv.org/abs/0802.4311"
@@ -53,6 +58,7 @@ sources:
     author_endorsement: not-contacted
     note: "Lemma 4.1 on upward steps of two nested grids with ratio two, in a game without costs."
   - title: "Dynamic Grid Trading Strategy: From Zero Expectation to Market Outperformance"
+    authors: ["Kai-Yuan Chen", "Kai-Hsin Chen", "Jyh-Shing Roger Jang"]
     id: "arXiv:2506.11921"
     type: paper
     location: "https://arxiv.org/abs/2506.11921"
@@ -60,6 +66,7 @@ sources:
     author_endorsement: not-contacted
     note: "Claim 2, zero expected profit of a grid strategy on a fair walk without fees."
   - title: "Consistent Price Systems under Model Uncertainty"
+    authors: ["Bruno Bouchard", "Marcel Nutz"]
     id: "arXiv:1408.5510"
     type: paper
     location: "https://arxiv.org/abs/1408.5510"
@@ -67,6 +74,7 @@ sources:
     author_endorsement: not-contacted
     note: "Theorem 2.6, an equivalence between a no-arbitrage condition and the existence of consistent price systems."
   - title: "A game-theoretic derivation of the √dt effect"
+    authors: ["Vladimir Vovk", "Glenn Shafer"]
     id: "arXiv:1802.01219"
     type: paper
     location: "https://arxiv.org/abs/1802.01219"
@@ -74,6 +82,7 @@ sources:
     author_endorsement: not-contacted
     note: "Theorems 3 and 4 on game-theoretic probabilities given a bound on the sum of squared increments at one scale."
   - title: "Model-free Analysis of Dynamic Trading Strategies"
+    authors: ["Anna Ananova", "Rama Cont", "Renyuan Xu"]
     id: "arXiv:2011.02870"
     type: paper
     location: "https://arxiv.org/abs/2011.02870"
@@ -81,6 +90,7 @@ sources:
     author_endorsement: not-contacted
     note: "Pathwise formulas for the number of trades and the realized profit of given rules, by excursions of a fixed size."
   - title: "Truncated Variation, Upward Truncated Variation and Downward Truncated Variation of Brownian Motion with Drift"
+    authors: ["Rafal M. Lochowski"]
     id: "arXiv:0912.4533"
     type: paper
     location: "https://arxiv.org/abs/0912.4533"
@@ -88,6 +98,7 @@ sources:
     author_endorsement: not-contacted
     note: "Upward truncated variation as a bound on the return of any trading with a flat commission, for Brownian motion with drift."
   - title: "Frictional martingale optimal transport and robust hedging"
+    authors: ["Pratik Rai"]
     id: "arXiv:2510.08182"
     type: paper
     location: "https://arxiv.org/abs/2510.08182"
@@ -95,6 +106,7 @@ sources:
     author_endorsement: not-contacted
     note: "Theorem 2.1, a strong duality with frictions under marginal constraints."
   - title: "Consistent price systems and superhedging under model uncertainty with transaction costs and short-sale constraints"
+    authors: ["Wenqing Zhang", "Lin Zhang"]
     id: "arXiv:2608.21873"
     type: paper
     location: "https://arxiv.org/abs/2608.21873"
@@ -113,8 +125,8 @@ lean:
 verification:
   status: "verified"
   compared_theorems: 14
-  exact_claims: 16
-  total_claims: 16
+  exact_claims: 17
+  total_claims: 17
   sorry_count: 0
   native_decide_count: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]

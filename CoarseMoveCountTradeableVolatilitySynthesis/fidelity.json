@@ -1,334 +1,195 @@
 {
   "schema_version": 2,
+  "discipline": "econ-finance",
   "sources_sha256": "4fc539c0c2893fcf80c82023c403991ad86f4d5c2a39d826d2b15a0a818d7e95",
   "verdict": "PASS",
   "blocking_reds": 0,
-  "discipline": "econ-finance",
   "scope": {
-    "axiom_reports": [
-      "CoarseMoveCountTradeableVolatilitySynthesis/Verify.lean"
-    ],
-    "specification_definitions": [
-      "CoarseMoveCountTradeableVolatilitySynthesis.gap",
-      "CoarseMoveCountTradeableVolatilitySynthesis.lawsWithMeans",
-      "CoarseMoveCountTradeableVolatilitySynthesis.HasMeanCount",
-      "CoarseMoveCountTradeableVolatilitySynthesis.moveCount",
-      "CoarseMoveCountTradeableVolatilitySynthesis.settleTime",
-      "CoarseMoveCountTradeableVolatilitySynthesis.reference",
-      "CoarseMoveCountTradeableVolatilitySynthesis.IsPriceLaw",
-      "CoarseMoveCountTradeableVolatilitySynthesis.IsPricePath",
-      "CoarseMoveCountTradeableVolatilitySynthesis.IsGrid",
-      "CoarseMoveCountTradeableVolatilitySynthesis.guaranteedValue",
-      "CoarseMoveCountTradeableVolatilitySynthesis.expectedProfit",
-      "CoarseMoveCountTradeableVolatilitySynthesis.profit",
-      "CoarseMoveCountTradeableVolatilitySynthesis.prevHolding",
-      "CoarseMoveCountTradeableVolatilitySynthesis.holding",
-      "CoarseMoveCountTradeableVolatilitySynthesis.Rule",
-      "CoarseMoveCountTradeableVolatilitySynthesis.extendedMean",
-      "CoarseMoveCountTradeableVolatilitySynthesis.HasExtendedMean",
-      "CoarseMoveCountTradeableVolatilitySynthesis.programCosts",
-      "CoarseMoveCountTradeableVolatilitySynthesis.flowCost",
-      "CoarseMoveCountTradeableVolatilitySynthesis.edges",
-      "CoarseMoveCountTradeableVolatilitySynthesis.copies",
-      "CoarseMoveCountTradeableVolatilitySynthesis.labels",
-      "CoarseMoveCountTradeableVolatilitySynthesis.priceList",
-      "CoarseMoveCountTradeableVolatilitySynthesis.vertices",
-      "CoarseMoveCountTradeableVolatilitySynthesis.IsMove",
-      "CoarseMoveCountTradeableVolatilitySynthesis.nextReferences",
-      "CoarseMoveCountTradeableVolatilitySynthesis.flowCount",
-      "CoarseMoveCountTradeableVolatilitySynthesis.IsFlow",
-      "CoarseMoveCountTradeableVolatilitySynthesis.FollowsReferences",
-      "CoarseMoveCountTradeableVolatilitySynthesis.CapsEveryRule",
-      "CoarseMoveCountTradeableVolatilitySynthesis.IsReachableFlow",
-      "CoarseMoveCountTradeableVolatilitySynthesis.relaxedTotals",
-      "CoarseMoveCountTradeableVolatilitySynthesis.lawsWithMean",
-      "CoarseMoveCountTradeableVolatilitySynthesis.ramp",
-      "CoarseMoveCountTradeableVolatilitySynthesis.jointValue",
-      "CoarseMoveCountTradeableVolatilitySynthesis.coarseBoundary",
-      "CoarseMoveCountTradeableVolatilitySynthesis.cutoff",
-      "CoarseMoveCountTradeableVolatilitySynthesis.outerPosition"
-    ],
-    "compared_theorems": [
-      "CoarseMoveCountTradeableVolatilitySynthesis.feasible_means_iff",
-      "CoarseMoveCountTradeableVolatilitySynthesis.value_eq_linear_program",
-      "CoarseMoveCountTradeableVolatilitySynthesis.program_size",
-      "CoarseMoveCountTradeableVolatilitySynthesis.value_max_affine",
-      "CoarseMoveCountTradeableVolatilitySynthesis.optimal_reference_rule",
-      "CoarseMoveCountTradeableVolatilitySynthesis.integrable_value_eq",
-      "CoarseMoveCountTradeableVolatilitySynthesis.nearly_attaining_law",
-      "CoarseMoveCountTradeableVolatilitySynthesis.attaining_law_iff",
-      "CoarseMoveCountTradeableVolatilitySynthesis.value_along_gap_ray",
-      "CoarseMoveCountTradeableVolatilitySynthesis.extra_count_improves_iff",
-      "CoarseMoveCountTradeableVolatilitySynthesis.joint_move_count_threshold",
-      "CoarseMoveCountTradeableVolatilitySynthesis.example_single_counts",
-      "CoarseMoveCountTradeableVolatilitySynthesis.outer_rule_guarantee",
-      "CoarseMoveCountTradeableVolatilitySynthesis.two_scale_attaining_laws"
-    ],
-    "supporting": [
-      "CoarseMoveCountTradeableVolatilitySynthesis/Approximation.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Attain.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Attaining.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Attempts.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Bands.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Binary.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/CaseHalfTick.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/CaseTail.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/CaseThree.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Cash.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Chain.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/ChainCounts.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Circulation.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Combined.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/CompactGame.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Corridor.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Corridors.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Dual.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Elimination.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Envelope.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/ExampleBounds.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Expectation.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Extra.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Family.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Feasibility.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Feedback.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/FiniteGame.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/FlowCone.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Grid.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Growth.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Histories.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Ladder.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/LocalGap.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Loop.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Main.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Matching.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Merge.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Mixture.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Moves.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Net.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/OuterRule.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/PathBounds.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/PathNet.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Paths.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Pieces.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Policy.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Polyhedral.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Position.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Potential.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Prefixes.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Program.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/ProgramMinimum.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/ProgramNet.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/ProgramValue.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Projection.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Pure.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Ramp.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Ray.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Realize.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Refine.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Replace.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Retreat.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Sanity.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Segments.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Shadow.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Shift.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Shortfall.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Size.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Split.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Spread.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/StoppedBound.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/SupportTrade.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Threshold.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/TickChain.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/TickEstimate.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/TickProfit.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Timely.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/TreeSums.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Trips.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/TwoScale.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Visit.lean",
-      "CoarseMoveCountTradeableVolatilitySynthesis/Visits.lean"
-    ],
-    "note": "CoarseMoveCountTradeableVolatilitySynthesis/Verify.lean executes standalone #print axioms queries on 847 public theorems (all 14 compared theorems in Challenge.lean, 104 Sanity tests and nonvacuity witnesses, and 729 supporting library theorems), all using only propext, Classical.choice, and Quot.sound with zero sorry, admit, axiom, or native_decide. The 190 def, 18 structure, 9 abbrev, and 4 private theorem declarations do not carry standalone #print axioms queries; the 38 specification definitions in Defs.lean are verified structurally against Challenge.lean by the comparator (48 definition entries checked, zero mismatches), and every definition and private helper used by the 14 compared theorems is transitively checked through their axiom reports."
+    "axiom_reports": 847,
+    "specification_definitions": 38,
+    "compared_theorems": 14,
+    "supporting": 833,
+    "note": "CoarseMoveCountTradeableVolatilitySynthesis/Verify.lean and Solution.lean each import only CoarseMoveCountTradeableVolatilitySynthesis (which imports Main and Sanity, transitively importing all 83 non-Verify library submodules) and do not import Challenge.lean. Challenge.lean imports only Mathlib, repeats the 38 source-level specification definitions (36 defs and 2 structures) of CoarseMoveCountTradeableVolatilitySynthesis/Defs.lean line-for-line, and declares the 14 theorem statements with `by sorry` placeholders (all 14 `sorry` occurrences in the package reside in Challenge.lean). Zero `sorry`, `admit`, `axiom`, or `native_decide` occurrences exist in Solution.lean, CoarseMoveCountTradeableVolatilitySynthesis.lean, or any module under CoarseMoveCountTradeableVolatilitySynthesis/. Because Verify.lean imports CoarseMoveCountTradeableVolatilitySynthesis, its 847 standalone `#print axioms` queries (receipt.json: declarations_verified = 847, kernel_audit.verify_axiom_queries_count = 847) inspect the proved library implementations re-exported by Solution.lean rather than the `sorry` placeholders in Challenge.lean: the 14 proved library implementations of the theorems listed in comparator.json's theorem_names, all 104 public sanity checks and nonvacuity witnesses in Sanity.lean, and all 729 other public library theorems (833 supporting theorems total). The permitted-axiom finding (only propext, Classical.choice, Quot.sound, matching comparator.json's permitted_axioms) applies to these 847 queried proved declarations in CoarseMoveCountTradeableVolatilitySynthesis and transitively to every helper they use, not to Challenge.lean's placeholders. Separately, comparator.json specifies challenge_module = \"Challenge\", solution_module = \"Solution\", theorem_names (14 entries), and permitted_axioms (3 entries), with definition_names absent; the local kernel comparison recorded in receipt.json (kernel_audit) checks 62 declarations between Challenge and Solution with 0 mismatches (spec_comparator_theorems_checked = 14, spec_comparator_definitions_checked = 48, spec_mismatches = 0). The 38 specification definitions in Defs.lean, 179 auxiliary library definitions (154 defs, 16 structures, 9 abbrevs), 1 auxiliary instance (Pure.lean: Nonempty Pure), and 4 private helper lemmas (Sanity.distinct, Sanity.sum_flow, Sanity.indices, Size.union_bound) do not have standalone `#print axioms` queries; every helper used by the 847 queried proved theorems — including all 38 specification definitions in Defs.lean, all 4 private helper lemmas, and the 364 non-theorem library constants in receipt.json's kernel_audit.trusted_definition_surface — is transitively checked under standard Lean axioms only (propext, Classical.choice, Quot.sound)."
   },
   "claims": [
     {
       "id": "C1",
+      "is_main": true,
       "informal_statement": "For a price moving one tick at a time, two large average move counts can jointly guarantee a profit even though either count alone guarantees zero. We determine exactly how many steps back toward the previous grid level the guarantee can withstand. With a cost of four ticks per unit traded, the average counts of single ticks and eight-tick crossings can together guarantee three ticks of expected profit. [Theorem context: For n ≥ 3, p ≥ 2, 0 < k < n, h ≥ 1, d = ph, c ≥ d/2 and feasible means the value is R(f) for μ ≥ pF, where either mean alone has the value zero. For c ≤ d−h and f ≤ f_* it is R(f) exactly when μ ≥ B(f) and larger otherwise. It is zero for c ≤ d−h, f ≥ f_*, μ ≥ B(f_*) and for c ≥ d−h, μ ≥ F. In the example with N = 24, start 8, spacings 1 and 8, c = 4 and μ = 16 the values are 3 at ν = 128, 1/2 at ν = 129 and 0 for ν ≥ 388/3.]",
       "lean_theorem": "CoarseMoveCountTradeableVolatilitySynthesis.joint_move_count_threshold",
       "lean_statement_sha256": "ccd3b2147b22a11ae5747200123cec68eb34a4e17334dac3dc47249dc3ab88da",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "inapplicable"
     },
     {
       "id": "C2",
+      "is_main": true,
       "informal_statement": "The feasible region is exactly \\(z\\ge0\\).",
       "lean_theorem": "CoarseMoveCountTradeableVolatilitySynthesis.feasible_means_iff",
       "lean_statement_sha256": "acd806b63f9dd7b05b0ecfd9b621c090469c298f9b2d38176ab9d8c8f4c1492c",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.feasible_means_iff_nonvacuous"
     },
     {
       "id": "C3",
+      "is_main": true,
       "informal_statement": "For such grids, every cost c ≥ 0 and all means with nonnegative gaps, the linear program in units of the finest spacing has a minimum, and the guaranteed value is the finest spacing times this minimum.",
       "lean_theorem": "CoarseMoveCountTradeableVolatilitySynthesis.value_eq_linear_program",
       "lean_statement_sha256": "63ba74176159fbf3ee39b107cfe139ecf103d36de899a4a6a3b4d58e4326cdfb",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_eq_linear_program_nonvacuous"
     },
     {
       "id": "C4",
+      "is_main": true,
       "informal_statement": "The program has \\(O(M^4)\\) variables and constraints.",
       "lean_theorem": "CoarseMoveCountTradeableVolatilitySynthesis.program_size",
       "lean_statement_sha256": "4d81e05a4ee84b9e275e5fe1a91257e66c147f3a19cb6300aad7126fb18eb485",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "inapplicable"
     },
     {
       "id": "C5",
+      "is_main": true,
       "informal_statement": "The value is a maximum of finitely many affine functions on its entire domain.",
       "lean_theorem": "CoarseMoveCountTradeableVolatilitySynthesis.value_max_affine",
       "lean_statement_sha256": "f2ff2c8c1cff170ba7cc0198b8955c3e047ec0218684d9211047b90748a4f4a8",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_max_affine_nonvacuous"
     },
     {
       "id": "C6",
+      "is_main": true,
       "informal_statement": "An optimal deterministic rule trades only at inception and changes of the finest reference. Its new holding can be chosen as a function of the current reference vector and incoming holding.",
       "lean_theorem": "CoarseMoveCountTradeableVolatilitySynthesis.optimal_reference_rule",
       "lean_statement_sha256": "6a1720b8eb0a183675d7e54ef8151913e966f39d434078fdd3d8142c6cb6ca11",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.optimal_reference_rule_nonvacuous"
     },
     {
       "id": "C7",
+      "is_main": true,
       "informal_statement": "Requiring integrable profits under every allowed law gives the same value.",
       "lean_theorem": "CoarseMoveCountTradeableVolatilitySynthesis.integrable_value_eq",
       "lean_statement_sha256": "1ebe47cc6beef1122230e4664b4d24ce40d7a05b1baf1f001b719851e499d0b3",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.integrable_value_eq_nonvacuous"
     },
     {
       "id": "C8",
+      "is_main": true,
       "informal_statement": "For each \\(\\epsilon>0\\) a law with the **exact** prescribed means and finite expected tick duration bounds every rule's expected profit by \\(V(m)+\\epsilon\\).",
       "lean_theorem": "CoarseMoveCountTradeableVolatilitySynthesis.nearly_attaining_law",
       "lean_statement_sha256": "d8361a8a793f70a7073a6106b91d979b663a63edc22d84a1e14d7444ae4d4cb8",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.nearly_attaining_law_nonvacuous"
     },
     {
       "id": "C9",
+      "is_main": true,
       "informal_statement": "Such a simultaneous bound with \\(\\epsilon=0\\) exists, even allowing arbitrary almost surely finite durations, if and only if (1) has an optimizer in which every positive edge is reachable along positive edges from a copy with positive initial mass. When it exists it can be achieved with finite expected tick duration.",
       "lean_theorem": "CoarseMoveCountTradeableVolatilitySynthesis.attaining_law_iff",
       "lean_statement_sha256": "07e710aff15e71426c33ad1a6989f7b470280a6ca1e3d1ad38a39686b3e542b6",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.attaining_law_iff_nonvacuous"
     },
     {
       "id": "C10",
+      "is_main": true,
       "informal_statement": "Write \\(V\\) in the coordinates \\(z\\). For any \\(u\\ge0\\), the value along \\(z+\\lambda u\\), \\(\\lambda\\ge0\\), is bounded if and only if \\(u_i=0\\) whenever \\(d_i>2c\\). In the bounded case it is nonincreasing and eventually constant. Otherwise it eventually grows affinely with positive slope.",
       "lean_theorem": "CoarseMoveCountTradeableVolatilitySynthesis.value_along_gap_ray",
       "lean_statement_sha256": "ab420a117e372bc3a9d89b7670e7dcb1e95730be55dbaaf0c331e65be257dc8e",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_along_gap_ray_nonvacuous"
     },
     {
       "id": "C11",
+      "is_main": true,
       "informal_statement": "For at least two spacings, c ≥ 0 and feasible means at all but the finest spacing h, a feasible mean m_1 at h strictly raises the value exactly when it lies outside the interval from the minimum to the supremum of the total flow in the relaxed program. With p the ratio of the two finest spacings and m_2 the mean at the second, the minimum is between p m_2 and p² m_2 and the supremum is at least p² m_2. The supremum is infinite exactly when 2c ≥ h.",
       "lean_theorem": "CoarseMoveCountTradeableVolatilitySynthesis.extra_count_improves_iff",
       "lean_statement_sha256": "90b0a082dac1fb3311b514de53b27afa59d45937e5c2e1817e080b9e1bd455af",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.extra_count_improves_iff_nonvacuous"
     },
     {
       "id": "C12",
-      "informal_statement": "> \\[\n>  \\boxed{\\displaystyle V(\\nu,\\mu)=R(f)\\qquad(\\mu\\ge pF).} \\tag{2}\n> \\]\n> Throughout this range either mean alone gives zero value. The pair gives strictly positive value exactly when\n> \\[\n>  f<f_*=\\max\\left\\{0,\\ \\max_{1\\le j<p}\n>  \\frac{j}{C}\\left(b-\\frac{(j-1)h}{2}\\right)\\right\\}.\n> \\]\n> In particular such pairs exist exactly for \\(d/2\\le c<d-h\\) within the assumed cost range. [Theorem context: For n ≥ 3, p ≥ 2, 0 < k < n, h ≥ 1, d = ph, c ≥ d/2 and feasible means the value is R(f) for μ ≥ pF, where either mean alone has the value zero. For c ≤ d−h and f ≤ f_* it is R(f) exactly when μ ≥ B(f) and larger otherwise. It is zero for c ≤ d−h, f ≥ f_*, μ ≥ B(f_*) and for c ≥ d−h, μ ≥ F. In the example with N = 24, start 8, spacings 1 and 8, c = 4 and μ = 16 the values are 3 at ν = 128, 1/2 at ν = 129 and 0 for ν ≥ 388/3.]",
+      "is_main": true,
+      "informal_statement": "\\[\n>  \\boxed{\\displaystyle V(\\nu,\\mu)=R(f)\\qquad(\\mu\\ge pF).} \\tag{2}\n> \\]\n> Throughout this range either mean alone gives zero value. The pair gives strictly positive value exactly when\n> \\[\n>  f<f_*=\\max\\left\\{0,\\ \\max_{1\\le j<p}\n>  \\frac{j}{C}\\left(b-\\frac{(j-1)h}{2}\\right)\\right\\}.\n> \\]\n> In particular such pairs exist exactly for \\(d/2\\le c<d-h\\) within the assumed cost range. [Theorem context: For n ≥ 3, p ≥ 2, 0 < k < n, h ≥ 1, d = ph, c ≥ d/2 and feasible means the value is R(f) for μ ≥ pF, where either mean alone has the value zero. For c ≤ d−h and f ≤ f_* it is R(f) exactly when μ ≥ B(f) and larger otherwise. It is zero for c ≤ d−h, f ≥ f_*, μ ≥ B(f_*) and for c ≥ d−h, μ ≥ F. In the example with N = 24, start 8, spacings 1 and 8, c = 4 and μ = 16 the values are 3 at ν = 128, 1/2 at ν = 129 and 0 for ν ≥ 388/3.]",
       "lean_theorem": "CoarseMoveCountTradeableVolatilitySynthesis.joint_move_count_threshold",
       "lean_statement_sha256": "ccd3b2147b22a11ae5747200123cec68eb34a4e17334dac3dc47249dc3ab88da",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "inapplicable"
     },
     {
       "id": "C13",
-      "informal_statement": "> For a maximizing positive term \\(j\\), at finest reference price \\(s\\le d\\) hold\n> \\(-\\min(1,(d-s)/(jh))\\), at \\(s\\ge N-d\\) hold \\(+\\min(1,(s-N+d)/(jh))\\), and elsewhere stay flat. The zero term uses the flat rule.",
+      "is_main": true,
+      "informal_statement": "For a maximizing positive term \\(j\\), at finest reference price \\(s\\le d\\) hold\n> \\(-\\min(1,(d-s)/(jh))\\), at \\(s\\ge N-d\\) hold \\(+\\min(1,(s-N+d)/(jh))\\), and elsewhere stay flat. The zero term uses the flat rule.",
       "lean_theorem": "CoarseMoveCountTradeableVolatilitySynthesis.outer_rule_guarantee",
       "lean_statement_sha256": "cc2d58a7ef6cf168a83dc260e43a1873c3d54e66fbc78f2308c58a530df1626e",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.outer_rule_guarantee_nonvacuous"
     },
     {
       "id": "C14",
-      "informal_statement": "> More precisely, for \\(d/2\\le c\\le d-h\\) put\n> \\[\n>  B(f)=\\frac{dF-cD-2b-(n-2)R(f)}{d-2b}.\n> \\]\n> For every \\(0\\le f\\le f_*\\) and **all** feasible \\(\\mu\\),\n> \\[\n>  V(p\\mu+2f,\\mu)=R(f)\\quad\\Longleftrightarrow\\quad\\mu\\ge B(f).\n> \\]\n> Below this boundary the value is strictly larger. For \\(f\\ge f_*\\) it is zero whenever \\(\\mu\\ge B(f_*)\\). For \\(c\\ge d-h\\) it is zero whenever \\(\\mu\\ge F\\). [Theorem context: For n ≥ 3, p ≥ 2, 0 < k < n, h ≥ 1, d = ph, c ≥ d/2 and feasible means the value is R(f) for μ ≥ pF, where either mean alone has the value zero. For c ≤ d−h and f ≤ f_* it is R(f) exactly when μ ≥ B(f) and larger otherwise. It is zero for c ≤ d−h, f ≥ f_*, μ ≥ B(f_*) and for c ≥ d−h, μ ≥ F. In the example with N = 24, start 8, spacings 1 and 8, c = 4 and μ = 16 the values are 3 at ν = 128, 1/2 at ν = 129 and 0 for ν ≥ 388/3.]",
+      "is_main": true,
+      "informal_statement": "More precisely, for \\(d/2\\le c\\le d-h\\) put\n> \\[\n>  B(f)=\\frac{dF-cD-2b-(n-2)R(f)}{d-2b}.\n> \\]\n> For every \\(0\\le f\\le f_*\\) and **all** feasible \\(\\mu\\),\n> \\[\n>  V(p\\mu+2f,\\mu)=R(f)\\quad\\Longleftrightarrow\\quad\\mu\\ge B(f).\n> \\]\n> Below this boundary the value is strictly larger. For \\(f\\ge f_*\\) it is zero whenever \\(\\mu\\ge B(f_*)\\). For \\(c\\ge d-h\\) it is zero whenever \\(\\mu\\ge F\\). [Theorem context: For n ≥ 3, p ≥ 2, 0 < k < n, h ≥ 1, d = ph, c ≥ d/2 and feasible means the value is R(f) for μ ≥ pF, where either mean alone has the value zero. For c ≤ d−h and f ≤ f_* it is R(f) exactly when μ ≥ B(f) and larger otherwise. It is zero for c ≤ d−h, f ≥ f_*, μ ≥ B(f_*) and for c ≥ d−h, μ ≥ F. In the example with N = 24, start 8, spacings 1 and 8, c = 4 and μ = 16 the values are 3 at ν = 128, 1/2 at ν = 129 and 0 for ν ≥ 388/3.]",
       "lean_theorem": "CoarseMoveCountTradeableVolatilitySynthesis.joint_move_count_threshold",
       "lean_statement_sha256": "ccd3b2147b22a11ae5747200123cec68eb34a4e17334dac3dc47249dc3ab88da",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "inapplicable"
     },
     {
       "id": "C15a",
+      "is_main": false,
       "informal_statement": "For example, with \\(N=24,\\ x=8,\\ h=1,\\ d=8,\\ c=4,\\ \\mu=16\\), the pair with \\(\\nu=128\\) guarantees three ticks, and that with \\(\\nu=129\\) guarantees half a tick. [Theorem context: For n ≥ 3, p ≥ 2, 0 < k < n, h ≥ 1, d = ph, c ≥ d/2 and feasible means the value is R(f) for μ ≥ pF, where either mean alone has the value zero. For c ≤ d−h and f ≤ f_* it is R(f) exactly when μ ≥ B(f) and larger otherwise. It is zero for c ≤ d−h, f ≥ f_*, μ ≥ B(f_*) and for c ≥ d−h, μ ≥ F. In the example with N = 24, start 8, spacings 1 and 8, c = 4 and μ = 16 the values are 3 at ν = 128, 1/2 at ν = 129 and 0 for ν ≥ 388/3.]",
       "lean_theorem": "CoarseMoveCountTradeableVolatilitySynthesis.joint_move_count_threshold",
       "lean_statement_sha256": "ccd3b2147b22a11ae5747200123cec68eb34a4e17334dac3dc47249dc3ab88da",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
       "witness_coverage": "inapplicable"
     },
     {
       "id": "C15b",
+      "is_main": false,
       "informal_statement": "Each of the individual means gives zero on its own.",
       "lean_theorem": "CoarseMoveCountTradeableVolatilitySynthesis.example_single_counts",
       "lean_statement_sha256": "5a87a0b0fd80d64e289f76b2b8ea05ec731b47be3aa2c9ee0239bcab91d5f48b",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
       "witness_coverage": "inapplicable"
     },
     {
       "id": "C16",
+      "is_main": true,
       "informal_statement": "All equality bounds in this theorem admit simultaneous attaining laws of finite mean duration.",
       "lean_theorem": "CoarseMoveCountTradeableVolatilitySynthesis.two_scale_attaining_laws",
       "lean_statement_sha256": "a15df689b6cee5dbe15e12412a3af2b4ebd86380feefedeb24c2a917a6ad7fc6",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "CoarseMoveCountTradeableVolatilitySynthesis.Sanity.two_scale_attaining_laws_nonvacuous"
     }
@@ -337,516 +198,516 @@
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.HasMeanCount",
       "kind": "junk_value_api",
-      "justification": "Guarded by explicit Integrable (fun omega => (moveCount N d omega : Real)) Q conjunct, ruling out Mathlib's Bochner integral junk value 0 for non-integrable move counts."
+      "justification": "MeasureTheory.integral is guarded by the explicit conjunct Integrable (fun omega => (moveCount N d omega : Real)) Q, ruling out Bochner integral's junk value 0 on non-integrable move counts."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.IsGrid",
       "kind": "division_operator",
-      "justification": "Natural-number division N / d (Fin.last L) in three_le is exact under the structure fields scale_pos, strictMono (giving 0 < d (Fin.last L)), and dvd_end (d (Fin.last L) | N)."
+      "justification": "Nat division N / d (Fin.last L) in three_le is exact under IsGrid: scale_pos and strictMono give 0 < d (Fin.last L), and dvd_end gives d (Fin.last L) | N."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.mk",
       "kind": "division_operator",
-      "justification": "Constructor field three_le : 3 <= N / d (Fin.last L) uses exact natural division guaranteed by 0 < d (Fin.last L) and dvd_end."
+      "justification": "Structure constructor for IsGrid; the Nat division N / d (Fin.last L) is exact because scale_pos and strictMono ensure d (Fin.last L) > 0 and dvd_end ensures d (Fin.last L) | N."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.rec",
       "kind": "division_operator",
-      "justification": "Recursor mirrors IsGrid.three_le, where N / d (Fin.last L) is exact under 0 < d (Fin.last L) and dvd_end."
+      "justification": "Structure recursor for IsGrid inheriting the guarded exact Nat division N / d (Fin.last L) from IsGrid.three_le."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.IsMove",
       "kind": "nat_truncating_sub",
-      "justification": "Static-only false positive (details empty): v 0 - 1 is integer subtraction on Int, never truncating Nat subtraction."
+      "justification": "Static-scanner false positive (no kernel Nat subtraction): v 0 - 1 is exact subtraction in Int."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.IsPricePath",
       "kind": "nat_truncating_sub",
-      "justification": "Static-only false positive (details empty): omega t - 1 is integer subtraction on Int, never truncating Nat subtraction."
+      "justification": "Static-scanner false positive (no kernel Nat subtraction): omega t - 1 is exact subtraction in Int."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.attaining_law_iff",
       "kind": "division_operator",
-      "justification": "Under IsGrid N x d, d 0 > 0 and d 0 divides N, x, and every d i, so Nat divisions N / d 0, x / d 0, d i / d 0 are exact and Real division c / d 0 has strictly positive denominator."
+      "justification": "Under IsGrid N x d, d 0 > 0 and d 0 divides every d i, x, and N, so Nat divisions N / d 0, x / d 0, d i / d 0 are exact and Real division c / d 0 has strictly positive denominator."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.coarseBoundary",
       "kind": "division_operator",
-      "justification": "In every theorem invoking coarseBoundary (joint_move_count_threshold, two_scale_attaining_laws), 1 <= h, 2 <= p, d = p * h, and d <= 2 * c imply denominator d - 2*(d - h - c) = 2*c + 2*h - d >= 2*h >= 2 > 0."
+      "justification": "Real division by d - 2 * (d - h - c) = 2 * h + 2 * c - d, which is >= 2 * h >= 2 > 0 under the theorem hypotheses 1 <= h and d <= 2 * c whenever coarseBoundary is invoked."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.coarseBoundary",
       "kind": "nat_truncating_sub",
-      "justification": "Static-only false positive (details empty): all subtractions in coarseBoundary are on Real, never truncating Nat subtraction."
+      "justification": "Static-scanner false positive (no kernel Nat subtraction): all subtractions in coarseBoundary are in Real."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.cutoff",
       "kind": "division_operator",
-      "justification": "Real divisions are by constant 2 and by h + 2 * c; every invocation assumes 1 <= h and 0 <= c, so h + 2 * c >= 1 > 0."
+      "justification": "Real division by 2 and by h + 2 * c; under the theorem hypotheses 1 <= h and 0 <= c, h + 2 * c >= 1 > 0."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.cutoff",
       "kind": "nat_truncating_sub",
-      "justification": "Static-only false positive (details empty): all subtractions in cutoff are on Real, never truncating Nat subtraction."
+      "justification": "Static-scanner false positive (no kernel Nat subtraction): all subtractions in cutoff are in Real."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.extendedMean",
       "kind": "nat_truncating_sub",
-      "justification": "Static-only false positive (details empty): subtraction is on EReal, guarded everywhere by HasExtendedMean which excludes top - top."
+      "justification": "Static-scanner false positive (no kernel Nat subtraction): subtraction is in EReal and is guarded by HasExtendedMean at every use in guaranteedValue and CapsEveryRule so top - top cannot occur."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.extra_count_improves_iff",
       "kind": "division_operator",
-      "justification": "Under IsGrid N x d, d 0 > 0 and d 0 divides N, x, and every d i, so all Nat divisions are exact and Real divisions c / d 0, v0 / d 0, (d 1 : Real) / d 0 have positive denominator."
+      "justification": "Under IsGrid N x d, d 0 > 0 and d 0 divides every d i, x, and N, so Nat divisions N / d 0, x / d 0, d i / d 0 are exact and Real divisions c / d 0, v_0 / d 0, d 1 / d 0 have strictly positive denominator."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.flowCost",
       "kind": "nat_truncating_sub",
-      "justification": "Static-only false positive (details empty): e.2.2 - e.1.2 is Real subtraction, never truncating Nat subtraction."
+      "justification": "Static-scanner false positive (no kernel Nat subtraction): e.2.2 - e.1.2 is exact subtraction in Real."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.gap",
       "kind": "division_operator",
-      "justification": "Under IsGrid N x d, d i > 0 for every i, so Real division d (i+1) / d i has positive denominator; at Fin.last L, d L divides x and N - x (with x < N), so Nat divisions x / d L and (N - x) / d L are exact."
+      "justification": "Under IsGrid N x d, d i > 0 for all i, so Real division d (i+1) / d i is exact and non-degenerate, and at i = Fin.last L, d L divides both x and N - x so Nat divisions x / d L and (N - x) / d L are exact."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.gap",
       "kind": "nat_truncating_sub",
-      "justification": "Nat subtraction N - x occurs only in the Fin.last L branch; under IsGrid.start_lt : x < N it is exact and positive, and d L divides N - x."
+      "justification": "Nat subtraction N - x at i = Fin.last L is guarded by IsGrid.start_lt (x < N), so N - x is exact without underflow."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.guaranteedValue",
       "kind": "junk_value_api",
-      "justification": "iSup over admissible rules is always nonempty (witnessed by the flat rule H = 0, Sanity.flat_defined), and in every theorem Qset is nonempty (by feasible_means_iff under nonnegative gaps or explicit feasibility hypotheses), so neither iSup nor iInf hits empty-set junk values."
+      "justification": "iSup and iInf operate in EReal (complete lattice without Real's sSup/sInf junk value 0). The admissible rule set always contains the flat rule H = 0, and lawsWithMeans is nonempty under every theorem's nonnegative-gap hypothesis (feasible_means_iff)."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.integrable_value_eq",
       "kind": "junk_value_api",
-      "justification": "lawsWithMeans N x d m is nonempty by hm and feasible_means_iff, and the flat rule has integrable profit 0 under every law, so neither iSup nor iInf is taken over an empty set."
+      "justification": "iSup and iInf operate in EReal; the flat rule H = 0 has integrable profit 0 under every Q, and lawsWithMeans is nonempty under the nonnegative-gap hypothesis."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.joint_move_count_threshold",
       "kind": "division_operator",
-      "justification": "Real divisions are by nonzero constants 2 and 3 (plus non-degenerate divisions inside ramp, cutoff, coarseBoundary)."
+      "justification": "Real divisions are only by nonzero constants 2 and 3 (in (nu - p*mu)/2, 1/2, and 388/3); internal divisions in ramp, cutoff, coarseBoundary are guarded by 1 <= h, 1 <= j < p, and d <= 2*c."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.joint_move_count_threshold",
       "kind": "nat_truncating_sub",
-      "justification": "Nat subtraction n - k in min k (n - k) is guarded by explicit hypothesis k < n, so n - k >= 1 is exact."
+      "justification": "Nat subtraction n - k in min k (n - k) is guarded by the explicit hypothesis k < n, so n - k is exact without underflow."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.labels",
       "kind": "nat_truncating_sub",
-      "justification": "Static-only false positive (details empty): (v 0 : Real) - g is Real subtraction, never truncating Nat subtraction."
+      "justification": "Static-scanner false positive (no kernel Nat subtraction): (v 0 : Real) - g is exact subtraction in Real."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.outerPosition",
       "kind": "division_operator",
-      "justification": "Real division by j * h is non-degenerate whenever outerPosition is invoked (outer_rule_guarantee requires 1 <= h and 1 <= j, so j * h >= 1 > 0)."
+      "justification": "Real division by j * h is guarded by 1 <= h and 1 <= j in outer_rule_guarantee, so j * h >= 1 > 0."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.outerPosition",
       "kind": "nat_truncating_sub",
-      "justification": "Static-only false positive (details empty): subtractions are on Int and Real, never truncating Nat subtraction."
+      "justification": "Static-scanner false positive (no kernel Nat subtraction): subtractions are in Int and Real."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.outer_rule_guarantee",
       "kind": "division_operator",
-      "justification": "Real divisions are by constant 2 and by j; explicit hypothesis 1 <= j guarantees j > 0."
+      "justification": "Real divisions are by nonzero constant 2 and by j >= 1 (guarded by hypothesis 1 <= j)."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.outer_rule_guarantee",
       "kind": "nat_truncating_sub",
-      "justification": "Static-only false positive (details empty): all subtractions in outer_rule_guarantee are on Real, never truncating Nat subtraction."
+      "justification": "Static-scanner false positive (no kernel Nat subtraction): all subtractions in outer_rule_guarantee are in Real."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.priceList",
       "kind": "nat_truncating_sub",
-      "justification": "Static-only false positive (details empty): (j : Real) - g is Real subtraction, never truncating Nat subtraction."
+      "justification": "Static-scanner false positive (no kernel Nat subtraction): (j : Real) - g is exact subtraction in Real."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.profit",
       "kind": "nat_truncating_sub",
-      "justification": "Static-only false positive (details empty): all subtractions in profit are on Real, never truncating Nat subtraction."
+      "justification": "Static-scanner false positive (no kernel Nat subtraction): all subtractions in profit are in Real."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.program_size",
       "kind": "division_operator",
-      "justification": "Under IsGrid N x d, d 0 > 0 and d 0 divides N, x, and every d i, so all Nat divisions are exact and Real division c / d 0 has positive denominator."
+      "justification": "Under IsGrid N x d, d 0 > 0 and d 0 divides every d i, x, and N, so Nat divisions N / d 0, x / d 0, d i / d 0 are exact and Real division c / d 0 has strictly positive denominator."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.ramp",
       "kind": "division_operator",
-      "justification": "Real divisions are by constant 2 and by j for j in Finset.Ico 1 p, guaranteeing j >= 1 > 0."
+      "justification": "Real divisions are by 2 and by j for j in Finset.Ico 1 p, guaranteeing j >= 1 > 0."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.ramp",
       "kind": "nat_truncating_sub",
-      "justification": "Static-only false positive (details empty): all subtractions in ramp are on Real, never truncating Nat subtraction."
+      "justification": "Static-scanner false positive (no kernel Nat subtraction): all subtractions in ramp are in Real."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.settleTime",
       "kind": "junk_value_api",
-      "justification": "On every IsPricePath, existential hitting guarantees {t | omega t = 0 or omega t = N} is nonempty so Nat.sInf is the true first hitting time; the convention 0 on non-hitting paths applies only on Q-null sets under IsPriceLaw and is documented in the docstring."
+      "justification": "sInf on Nat returns the exact first hitting time whenever the set is nonempty. IsPricePath requires exists t, omega t = 0 or omega t = N, and IsPriceLaw enforces IsPricePath Q-a.e., so the junk value 0 occurs only on a Q-null set (while preserving measurability)."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.two_scale_attaining_laws",
       "kind": "division_operator",
-      "justification": "Real division in f = (nu - p * mu) / 2 is by nonzero constant 2 (and divisions inside ramp, cutoff, coarseBoundary have strictly positive denominators under 1 <= h, 2 <= p, d <= 2 * c)."
+      "justification": "Real division in f = (nu - p*mu)/2 is by nonzero constant 2; divisions in ramp, cutoff, coarseBoundary are guarded by 1 <= h, 1 <= j < p, and d <= 2*c."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.two_scale_attaining_laws",
       "kind": "nat_truncating_sub",
-      "justification": "Nat subtraction n - k in min k (n - k) is guarded by explicit hypothesis k < n, so n - k >= 1 is exact."
+      "justification": "Nat subtraction n - k in min k (n - k) is guarded by the explicit hypothesis k < n, so n - k is exact without underflow."
     },
     {
       "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.value_eq_linear_program",
       "kind": "division_operator",
-      "justification": "Under IsGrid N x d, d 0 > 0 and d 0 divides N, x, and every d i, so Nat divisions N / d 0, x / d 0, d i / d 0 are exact and Real division c / d 0 has positive denominator."
+      "justification": "Under IsGrid N x d, d 0 > 0 and d 0 divides every d i, x, and N, so Nat divisions N / d 0, x / d 0, d i / d 0 are exact and Real division c / d 0 has strictly positive denominator."
     }
   ],
   "domain_model_checks": [
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.gap",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Section 'Market and data'.",
+      "canonical_reference": "Defined by this work (gap coordinates z_i of mean move counts); stated in the Market and data section of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact gap coordinates z_i = m_i - (d_{i+1}/d_i) m_{i+1} for i < L and z_L = m_L - min(x/d_L, (N - x)/d_L)."
+      "notes": "Exact match: z_i = m_i - (d_{i+1}/d_i) m_{i+1} for i < L and z_L = m_L - min(x/d_L, (N - x)/d_L)."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.lawsWithMeans",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Section 'Market and data'.",
+      "canonical_reference": "Defined by this work (multi-scale price-law constraint set); stated in the Market and data section and Theorem 1 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact multi-scale ambiguity set of price laws with E_Q[K_{d_i}] = m_i for every i in Fin (L + 1)."
+      "notes": "Exact match: set of all Q satisfying IsPriceLaw N x Q and HasMeanCount N (d i) (m i) Q for all scales i."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.HasMeanCount",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Section 'Market and data'.",
+      "canonical_reference": "Defined by this work (prescribed finite mean move count E_Q[K_d] = m); stated in the Market and data section of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Explicitly requires both Bochner Integrable moveCount and integral equality to m, matching finite prescribed expectation E_Q[K_d] = m."
+      "notes": "Exact match: requires both Bochner integrability of moveCount N d under Q and integral equal to m."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.moveCount",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Section 'Market and data'.",
+      "canonical_reference": "Defined by this work (scale-d reference move count K_d); stated in the Market and data section of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact count K_d of reference changes over t < settleTime N omega, including the change at settlement."
+      "notes": "Exact match: counts steps t < settleTime N omega at which reference d changes, including any change occurring at settlement."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.settleTime",
       "discipline": "econ-finance",
-      "canonical_reference": "William Feller, An Introduction to Probability Theory and Its Applications, Vol. I, 3rd ed., Wiley, 1968, Chapter XIV, Section 2; David Williams, Probability with Martingales, Cambridge University Press, 1991, Section 10.8 (first hitting time); stated in Section 'Market and data'.",
+      "canonical_reference": "D. Williams, Probability with Martingales, Cambridge University Press (1991), Ch. 10 (first hitting time / stopping time); stated in the Market and data section of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact first hitting time sInf {t | omega t = 0 or omega t = N}; nonempty on every IsPricePath."
+      "notes": "Exact first hitting time T = inf {t : omega t in {0, N}} on every price path; sInf junk value 0 occurs only on the Q-null set of non-hitting sequences."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.reference",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Section 'Market and data'.",
+      "canonical_reference": "Defined by this work (nested-grid reference price tracking); stated in the Market and data section of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact recursive definition of the scale-d reference price initialized at omega 0 and updated to omega (t + 1) whenever d divides omega (t + 1)."
+      "notes": "Exact match: starts at omega 0 and updates to omega (t+1) whenever d divides omega (t+1)."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.IsPriceLaw",
       "discipline": "econ-finance",
-      "canonical_reference": "Patrick Billingsley, Probability and Measure, 3rd ed., Wiley, 1995, Section 36; Hans Föllmer and Alexander Schied, Stochastic Finance: An Introduction in Discrete Time, 4th ed., de Gruyter, 2016, Chapter 5 (canonical path-space probability law); stated in Section 'Market and data'.",
+      "canonical_reference": "Y. Dolinsky and H. M. Soner, Robust Hedging with Proportional Transaction Costs, Finance and Stochastics (2014), arXiv:1302.0590 (canonical path-measure formulation of discrete-time price laws); stated in the Market and data section of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Probability measure on canonical sequence space N -> Z supported a.s. on IsPricePath N x; permits infinite expected settlement time with no finite-support or bounded-horizon restriction."
+      "notes": "Exact match: probability measure on Nat -> Int assigning probability 1 to IsPricePath N x, allowing arbitrary almost surely finite settlement times including infinite expected duration."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.IsPricePath",
       "discipline": "econ-finance",
-      "canonical_reference": "William Feller, An Introduction to Probability Theory and Its Applications, Vol. I, 3rd ed., Wiley, 1968, Chapter XIV, Section 2 (absorbing nearest-neighbor walk on {0, ..., N}); stated in Section 'Market and data'.",
+      "canonical_reference": "W. Feller, An Introduction to Probability Theory and Its Applications, Vol. 1, 3rd ed., Wiley (1968), Ch. XIV (absorbing nearest-neighbor lattice walks on {0, ..., N}); stated in the Market and data section of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact match to absorbing +/-1-step price paths from x hitting {0, N} in finite time. Constant extension after settlement is purely representational because moveCount and profit read only indices t < settleTime."
+      "notes": "Exact match to absorbing +/-1-tick integer price paths from x stopped on first hitting {0, N}. Post-settlement constancy is a lossless infinite-sequence encoding because settleTime, moveCount, and profit ignore post-settlement steps."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.IsGrid",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Section 'Market and data'.",
+      "canonical_reference": "Defined by this work (nested integer grid standing assumptions); stated in the Market and data section of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact encoding of nested positive integer scales d_0 < ... < d_L with successive divisibility, d_L | x, d_L | N, 0 < x < N, and N / d_L >= 3."
+      "notes": "Exact match: encodes 0 < x < N, 0 < d_0 < ... < d_L, d_i | d_{i+1}, d_L | x, d_L | N, and 3 <= N / d_L with 0-based indexing Fin (L + 1) representing a nonempty family of L + 1 >= 1 scales."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.guaranteedValue",
       "discipline": "econ-finance",
-      "canonical_reference": "Yan Dolinsky and H. Mete Soner, 'Robust Hedging with Proportional Transaction Costs', Finance and Stochastics 18 (2014), 327-347 (arXiv:1302.0590); Jacob Abernethy, Peter L. Bartlett, Rafael Frongillo, and André Wibisono, 'How to Hedge an Option Against an Adversary: Black-Scholes Pricing is Minimax Optimal', Advances in Neural Information Processing Systems 26 (NeurIPS 2013) (adversarial/robust maximin trading value); stated in Section 'Market and data'.",
+      "canonical_reference": "J. Abernethy et al., How to Hedge an Option Against an Adversary: Black-Scholes Pricing is Minimax Optimal, NeurIPS 2013, and Y. Dolinsky and H. M. Soner, Robust Hedging with Proportional Transaction Costs, Finance and Stochastics (2014), arXiv:1302.0590 (worst-case robust trading value); stated in the Market and data section of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact maximin value sup_H inf_{Q in Qset} expectedProfit N c H Q over rules with defined extended mean under every Q in Qset."
+      "notes": "Exact match: EReal supremum over rules H with defined extended mean under all Q in Qset of inf_{Q in Qset} expectedProfit N c H Q."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.expectedProfit",
       "discipline": "econ-finance",
-      "canonical_reference": "Hans Föllmer and Alexander Schied, Stochastic Finance: An Introduction in Discrete Time, 4th ed., de Gruyter, 2016, Chapter 5 (expected trading profit); stated in Section 'Market and data'.",
+      "canonical_reference": "J. Abernethy et al., How to Hedge an Option Against an Adversary: Black-Scholes Pricing is Minimax Optimal, NeurIPS 2013 (expected payoff of a randomized trading rule against an adversarial price law); stated in the Market and data section of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact extended expectation of profit over the product measure H.seedLaw.prod Q, implementing independence of the randomization seed and price path."
+      "notes": "Exact match: extendedMean of profit under the product measure H.seedLaw.prod Q, encoding independence of seed and price path."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.profit",
       "discipline": "econ-finance",
-      "canonical_reference": "Yan Dolinsky and H. Mete Soner, 'Robust Hedging with Proportional Transaction Costs', Finance and Stochastics 18 (2014), 327-347 (arXiv:1302.0590); Hans Föllmer and Alexander Schied, Stochastic Finance: An Introduction in Discrete Time, 4th ed., de Gruyter, 2016, Section 5.1 (discrete-time trading profit with proportional transaction costs); stated in Section 'Market and data'.",
+      "canonical_reference": "Y. Dolinsky and H. M. Soner, Robust Hedging with Proportional Transaction Costs, Finance and Stochastics (2014), arXiv:1302.0590, and R. M. Lochowski, Truncated Variation, Upward Truncated Variation and Downward Truncated Variation of Brownian Motion with Drift, arXiv:0912.4533 (discrete-time trading gain net of linear per-unit transaction cost); stated in the Market and data section of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact pathwise profit sum_{t < T} [H_t (X_{t+1} - X_t) - c |H_t - H_{t-1}|] with zero cash rate, opening trade cost at t = 0, and free settlement."
+      "notes": "Exact match: sums H_t (X_{t+1} - X_t) - c |H_t - H_{t-1}| over t < settleTime N omega with H_{-1} = 0, zero cash interest, and free settlement."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.prevHolding",
       "discipline": "econ-finance",
-      "canonical_reference": "Hans Föllmer and Alexander Schied, Stochastic Finance: An Introduction in Discrete Time, 4th ed., de Gruyter, 2016, Section 5.1; Yan Dolinsky and H. Mete Soner, 'Robust Hedging with Proportional Transaction Costs', Finance and Stochastics 18 (2014), 327-347 (arXiv:1302.0590); stated in Section 'Market and data'.",
+      "canonical_reference": "H. Follmer and A. Schied, Stochastic Finance: An Introduction in Discrete Time, 4th ed., De Gruyter (2016), Ch. 5, and Y. Dolinsky and H. M. Soner, Robust Hedging with Proportional Transaction Costs, Finance and Stochastics (2014), arXiv:1302.0590 (lagged holding with flat initial inventory H_{-1} = 0); stated in the Market and data section of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact prior holding H_{t-1} with H_{-1} = 0 (starting flat at inception)."
+      "notes": "Exact match: returns 0 at t = 0 (starting flat, charging the opening trade) and holding H s omega t at t + 1."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.holding",
       "discipline": "econ-finance",
-      "canonical_reference": "Hans Föllmer and Alexander Schied, Stochastic Finance: An Introduction in Discrete Time, 4th ed., de Gruyter, 2016, Section 5.1 (discrete-time portfolio position); stated in Section 'Market and data'.",
+      "canonical_reference": "H. Follmer and A. Schied, Stochastic Finance: An Introduction in Discrete Time, 4th ed., De Gruyter (2016), Ch. 5 (portfolio holding process H_t); stated in the Market and data section of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact adapted holding H_t reading only the seed s and price history omega 0, ..., omega t."
+      "notes": "Exact match: evaluates H.position t s on the price prefix omega 0, ..., omega t."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.Rule",
       "discipline": "econ-finance",
-      "canonical_reference": "Hans Föllmer and Alexander Schied, Stochastic Finance: An Introduction in Discrete Time, 4th ed., de Gruyter, 2016, Section 5.1; Yan Dolinsky and H. Mete Soner, 'Robust Hedging with Proportional Transaction Costs', Finance and Stochastics 18 (2014), 327-347 (arXiv:1302.0590) (adapted bounded trading strategies); stated in Section 'Market and data'.",
+      "canonical_reference": "H. Follmer and A. Schied, Stochastic Finance: An Introduction in Discrete Time, 4th ed., De Gruyter (2016), Ch. 5 (adapted discrete-time trading strategies); stated in the Market and data section of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Adapted measurable [-1, 1]-bounded rule with an independent Real-valued randomization seed. Because finite integer histories form a countable set, [-1, 1]^H is standard Borel and Borel-isomorphic to Real, so fixing the seed space to Real loses no generality."
+      "notes": "Exact match: adapted measurable positions in [-1, 1] depending on price history through time t and an independent random seed with arbitrary Borel probability measure on Real. Because finite integer histories form a countable set, Real is Borel isomorphic to the full randomized strategy space [-1, 1]^{countable}, imposing zero restriction."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.extendedMean",
       "discipline": "econ-finance",
-      "canonical_reference": "Patrick Billingsley, Probability and Measure, 3rd ed., Wiley, 1995, Section 15; Walter Rudin, Real and Complex Analysis, 3rd ed., McGraw-Hill, 1987, Definition 1.31 (extended Lebesgue integral); stated in Section 'Market and data'.",
+      "canonical_reference": "G. B. Folland, Real Analysis: Modern Techniques and Their Applications, 2nd ed., Wiley (1999), Ch. 2, Sec. 2.3 (extended Lebesgue integral); stated in the Market and data section of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact extended expectation integral(f^+) - integral(f^-) in EReal."
+      "notes": "Exact match: EReal difference between Lebesgue integrals of positive and negative parts."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.HasExtendedMean",
       "discipline": "econ-finance",
-      "canonical_reference": "Patrick Billingsley, Probability and Measure, 3rd ed., Wiley, 1995, Section 15; Walter Rudin, Real and Complex Analysis, 3rd ed., McGraw-Hill, 1987, Section 1.31 (quasi-integrability excluding inf - inf); stated in Section 'Market and data'.",
+      "canonical_reference": "G. B. Folland, Real Analysis: Modern Techniques and Their Applications, 2nd ed., Wiley (1999), Ch. 2, Sec. 2.3 (existence of extended Lebesgue integral); stated in the Market and data section of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact condition that at least one of the positive or negative part has finite Lebesgue integral, excluding indeterminate inf - inf."
+      "notes": "Exact match: requires at least one of the positive or negative part integrals to be finite, excluding indeterminate inf - inf."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.programCosts",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 1, eq. (1).",
+      "canonical_reference": "Defined by this work (set of feasible objective values of linear program (1)); stated in Theorem 1 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact set of flowCost values attained by valid flows matching flowCount = m."
+      "notes": "Exact match: image of flowCost over all flows (f, alpha) satisfying IsFlow and matching flowCount at every scale."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.flowCost",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 1, eq. (1).",
+      "canonical_reference": "Defined by this work (total absolute shadow-price drift objective of formula (1), using shadow-price drift in the tradition of Y. Dolinsky and H. M. Soner, Robust Hedging with Proportional Transaction Costs, Finance and Stochastics (2014), arXiv:1302.0590); stated in Theorem 1 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact normalized objective sum over interior copies of |sum_{e out of u} (e.2.2 - e.1.2) * f e|."
+      "notes": "Exact match: sums |sum_{e out of u} (e.2.2 - e.1.2) f e| over all interior copies u."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.edges",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 1.",
+      "canonical_reference": "Defined by this work (directed copy-graph edges joining every copy of v to every copy of w along IsMove); stated in Theorem 1 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact directed edge set joining every copy of v to every copy of w whenever IsMove M q v w."
+      "notes": "Exact match: since q 0 = 1, up and down moves from v yield distinct next prices v 0 +/- 1, so representing edges as ordered copy pairs collapses no parallel edges."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.copies",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 1.",
+      "canonical_reference": "Defined by this work (shadow-labeled vertex copies (v, s)); stated in Theorem 1 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact finite set of state-label copy pairs (v, s) with v in vertices and s in labels v."
+      "notes": "Exact match: finite set of all pairs (v, s) with v in vertices and s in labels M g v."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.labels",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 1.",
+      "canonical_reference": "Defined by this work (vertex shadow-price label set G_v); stated in Theorem 1 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact admissible label set G_v = priceList intersect [v_0 - g, v_0 + g] at interior vertices and {v_0} at terminals."
+      "notes": "Exact match: priceList M g intersected with [v 0 - g, v 0 + g] at interior vertices and singleton {v 0} at terminal vertices."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.priceList",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 1.",
+      "canonical_reference": "Defined by this work (global shadow-price label grid {0, M} U {j - g, j + g : 0 < j < M}); stated in Theorem 1 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact finite global shadow-price list {0, M} U {j - g, j + g : 1 <= j < M}."
+      "notes": "Exact match to the global label set in Theorem 1."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.vertices",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 1.",
+      "canonical_reference": "Defined by this work (reachable reference vectors of the normalized graph); stated in Theorem 1 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact finite set of reference vectors reachable from (y, ..., y) under IsMove; the ambient box [0, M]^{L+1} contains all reachable vectors automatically when 0 < y < M."
+      "notes": "Exact match: reachable reference vectors from (y, ..., y) under IsMove. Intersecting with [0, M]^{L+1} is redundant for 0 < y < M and imposes no restriction."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.IsMove",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 1.",
+      "canonical_reference": "Defined by this work (directed edges of the normalized reference graph); stated in Theorem 1 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact directed edge relation from interior prices 0 < v 0 < M by +/-1 steps with reference updates."
+      "notes": "Exact match: requires interior price 0 < v 0 < M and w equal to nextReferences at v 0 + 1 or v 0 - 1."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.nextReferences",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 1.",
+      "canonical_reference": "Defined by this work (reference-vector transition function in normalized h-tick units); stated in Theorem 1 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact one-step update map for reference vectors on the normalized grid."
+      "notes": "Exact match: updates coordinate i to r when q_i divides r and leaves v_i unchanged otherwise."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.flowCount",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 1.",
+      "canonical_reference": "Defined by this work (scale-i flow count functional sum_E A_i(E) f_E); stated in Theorem 1 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact scale-i move-count functional summing f(e) over edges changing coordinate i."
+      "notes": "Exact match: sums f e over copy-graph edges changing coordinate i of the reference vector."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.IsFlow",
       "discipline": "econ-finance",
-      "canonical_reference": "Ravindra K. Ahuja, Thomas L. Magnanti, and James B. Orlin, Network Flows: Theory, Algorithms, and Applications, Prentice Hall, 1993, Chapter 1 (nonnegative network flows with mass balance), adapted to the shadow-price copy graph defined by this work; stated in Theorem 1.",
+      "canonical_reference": "Defined by this work (flow-conservation constraints on the shadow-label copy graph); stated in Theorem 1 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact flow constraints: nonnegative edge flows f, probability distribution alpha supported on starting copies of (y, ..., y), and outflow - inflow = alpha at every interior copy, with no reachability restriction."
+      "notes": "Exact match: nonnegative edge flows f, probability vector alpha supported on copies of (y, ..., y), and outflow minus inflow equal to alpha at every nonterminal copy, with no reachability restriction."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.FollowsReferences",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 1.",
+      "canonical_reference": "Defined by this work (deterministic feedback rule on the reference vector and incoming holding); stated in Theorem 1 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact characterization of a deterministic rule trading only at t = 0 and finest-reference changes as a function g of the current reference tuple and prior holding."
+      "notes": "Exact match: trades only at t = 0 and changes of reference (d 0), using g(references, incoming holding), which forces seed-independence by induction on t."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.CapsEveryRule",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 1 and Theorem 2.",
+      "canonical_reference": "Defined by this work (simultaneous adversarial upper bound by a single price law); stated in Theorem 1 and Theorem 2 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact simultaneous dual-bounding property that one law Q caps every rule with a defined extended mean profit under Q at v."
+      "notes": "Exact match: quantifies over every Rule H whose profit has a defined extended mean under H.seedLaw.prod Q."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.IsReachableFlow",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 1.",
+      "canonical_reference": "Defined by this work (positive-edge reachability criterion for exact attainment); stated in Theorem 1 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact reachability test requiring every edge with f(e) > 0 to start at a copy reachable along positive-flow edges from a copy with alpha(u) > 0."
+      "notes": "Exact match: every edge with f e > 0 starts at a copy reachable along positive-flow edges from a copy with alpha u > 0."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.relaxedTotals",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Corollary.",
+      "canonical_reference": "Defined by this work (set of total flows sum_E f_E in the relaxed program with free finest count and bounded cost); stated in the Corollary to Theorem 1 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact set of total edge flows sum_e f(e) under valid flows matching coarser counts and flowCost <= v."
+      "notes": "Exact match: retains count constraints at scales 2 through L (indices i.succ), bounds flowCost by v, and collects total flow sum_E f_E."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.lawsWithMean",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Section 'Market and data' and Theorem 2.",
+      "canonical_reference": "Defined by this work (single-scale price-law constraint set); stated in the Market and data section and Theorem 2 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact single-scale ambiguity set of price laws with E_Q[K_d] = m."
+      "notes": "Exact match: set of all Q satisfying IsPriceLaw N x Q and HasMeanCount N d m Q."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.ramp",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 2.",
+      "canonical_reference": "Defined by this work (piecewise-linear two-scale value envelope R(f)); stated in Theorem 2 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact piecewise-linear envelope R(f) = max {0, max_{1 <= j < p} (d - h - c - (j - 1) h / 2 - (h + 2 c) f / j)}."
+      "notes": "Exact match: max of 0 and b - (j-1)h/2 - C*f/j over integers 1 <= j < p with b = d - h - c and C = h + 2c."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.jointValue",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 2.",
+      "canonical_reference": "Defined by this work (two-scale joint guaranteed value V(nu, mu)); stated in Theorem 2 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact two-scale guaranteed value V(nu, mu) over price laws with coarse mean mu and fine mean nu."
+      "notes": "Exact match: guaranteedValue on laws with E K_d = mu and E K_h = nu (proved equal to guaranteedValue on lawsWithMeans N x ![h, d] ![nu, mu] in Combined.joint_eq)."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.coarseBoundary",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 2.",
+      "canonical_reference": "Defined by this work (sharp coarse-mean boundary B(f)); stated in Theorem 2 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact sharp coarse-count boundary B(f) = (d k (n - k) - c |n - 2 k| - 2 (d - h - c) - (n - 2) R(f)) / (d - 2 (d - h - c))."
+      "notes": "Exact match: (d*F - c*D - 2*b - (n-2)*R(f)) / (d - 2*b) with F = k(n-k), D = |n - 2k|, b = d - h - c."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.cutoff",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 2.",
+      "canonical_reference": "Defined by this work (exact step-back budget threshold f_*); stated in Theorem 2 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact positive-profit threshold f_* = max {0, max_{1 <= j < p} j (d - h - c - (j - 1) h / 2) / (h + 2 c)}."
+      "notes": "Exact match: max of 0 and (j/C)(b - (j-1)h/2) over integers 1 <= j < p."
     },
     {
       "decl": "CoarseMoveCountTradeableVolatilitySynthesis.outerPosition",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in Theorem 2.",
+      "canonical_reference": "Defined by this work (outer-corridor trading position profile at finest reference s); stated in Theorem 2 of the write-up.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact outer-corridor holding rule -min(1, (d - s) / (j h)) for s <= d, +min(1, (s - N + d) / (j h)) for s >= N - d, and 0 elsewhere."
+      "notes": "Exact match: -min(1, (d-s)/(jh)) for s <= d, +min(1, (s-N+d)/(jh)) for s >= N - d (disjoint from s <= d when N >= 3d), and 0 elsewhere."
     }
   ]
 }
