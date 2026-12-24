@@ -83,6 +83,32 @@ where Lean argues differently.
 
 The toolchain in `lean-toolchain` is `leanprover/lean4:v4.35.0`. The Mathlib tag v4.35.0 in
 `lakefile.toml` resolves in `lake-manifest.json` to `56a005855ea17e0b0958f73ec801ae140b0a1679`.
+The abbreviated revision `56a005855ea1` is the first twelve characters of that same commit.
+The local receipt binds the toolchain, Lake configuration and package manifest by SHA-256.
+To check the revision and all three files against that receipt from the package root, run
+
+```sh
+python3 - <<'PYTHON'
+import hashlib, json
+from pathlib import Path
+
+receipt = json.loads(Path('CoarseMoveCountTradeableVolatilitySynthesis/receipt.json').read_text())
+assert receipt['status'] == 'PASS'
+for name in ('lean-toolchain', 'lakefile.toml', 'lake-manifest.json'):
+    digest = hashlib.sha256(Path(name).read_bytes()).hexdigest()
+    assert digest == receipt['config_sha256'][name], name
+assert Path('lean-toolchain').read_text().strip() == 'leanprover/lean4:v4.35.0'
+packages = json.loads(Path('lake-manifest.json').read_text())['packages']
+mathlib = next(p for p in packages if p['name'] == 'mathlib')
+assert mathlib['inputRev'] == 'v4.35.0'
+assert mathlib['rev'] == '56a005855ea17e0b0958f73ec801ae140b0a1679'
+assert mathlib['rev'][:12] == '56a005855ea1'
+assert receipt['kernel_audit']['spec_comparator_theorems_checked'] == 14
+assert receipt['kernel_audit']['spec_mismatches'] == []
+print(mathlib['inputRev'], mathlib['rev'], '14 local theorem comparisons matched')
+PYTHON
+```
+
 Of the 847 axiom reports in `CoarseMoveCountTradeableVolatilitySynthesis/axioms.out`, 825 list
 all three permitted axioms (`propext`, `Classical.choice` and `Quot.sound`), 11 list only
 `propext` and `Quot.sound`, seven list only `propext` and four list none.
