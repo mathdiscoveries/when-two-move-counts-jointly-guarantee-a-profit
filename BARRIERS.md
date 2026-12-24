@@ -33,6 +33,6 @@ result or an open problem, and the proofs use only the axioms `propext`, `Classi
 
 - The package gives no closed formula for two spacings when c < d/2, or for three or more spacings.
   `value_eq_linear_program` covers these cases at all feasible means.
-- For c ≤ d − h, f ≤ f_* and μ < B(f), the theorem says only that the value is larger than R(f).
+- For feasible means, d/2 ≤ c ≤ d − h, 0 ≤ f ≤ f_* and μ < B(f), the theorem says only that the value is larger than R(f).
 - The theorems say nothing about prices that jump by more than one tick, interest on cash or a cost
   at settlement.

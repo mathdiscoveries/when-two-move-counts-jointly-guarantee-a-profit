@@ -28,8 +28,10 @@ end N = nd. Let ν and μ be the means of the counts at spacings h and d. Feasib
 
 For example, let N = 24, let the start be 8 and the cost 4 ticks, and use the spacings 1 and 8. With
 an average of 16 moves of eight ticks, an average of 128 single ticks guarantees 3 ticks, and 129
-guarantee half a tick. From 388/3 on the value is zero. Each of the means 16, 128 and 129 alone
-guarantees nothing.
+guarantee half a tick. At μ = 16 we have f = (ν − 128)/2. For j = 1 through 7 the j-th line
+is positive exactly when f < j(7 − j)/18. The largest of these cutoffs is 2/3, at j = 3 and j = 4.
+Thus the joint value is zero for every ν ≥ 388/3, including equality. Each of the means 16, 128
+and 129 alone guarantees nothing.
 
 ## What is proved
 
@@ -40,22 +42,26 @@ Every cost c ≥ 0 is allowed there. The gap at a spacing s with next larger spa
 count at s minus s'/s times the mean count at s'. At the largest spacing D it is the mean count minus
 the smaller of x/D and (N − x)/D. Means are called feasible if some price law has them.
 
+The table follows `comparator.json` in order. Prefix each name with
+`CoarseMoveCountTradeableVolatilitySynthesis.` to obtain its fully qualified declaration.
+This is the namespace specified in `formalization.yaml` under `alignment`.
+
 | Theorem | Result |
 |---|---|
 | `feasible_means_iff` | The means that some price law has are those with all gaps nonnegative. |
 | `value_eq_linear_program` | At feasible means the value is the finest spacing times the minimum of an explicit finite linear program. |
 | `program_size` | The program has O(M⁴) variables and constraints, where M is N divided by the finest spacing. One constant serves all grids and costs. |
 | `value_max_affine` | For a fixed grid and cost, the value is a maximum of finitely many affine functions of the feasible means. |
-| `optimal_reference_rule` | At feasible means some deterministic rule attains the value. It trades only at the start and at moves of the finest grid, and uses the last visited multiples and the position held. |
+| `optimal_reference_rule` | At feasible means some deterministic rule attains the value. Its profit is integrable under every law with these means. It trades only at the start and at moves of the finest grid, and uses the last visited multiples and the position held. |
 | `integrable_value_eq` | At feasible means the value does not change if only rules with integrable profit under every allowed law are admitted. |
 | `nearly_attaining_law` | For each ε > 0 one price law with exactly the given feasible means and a finite expected settlement time bounds every rule by the value plus ε. |
-| `attaining_law_iff` | One price law with the given means bounds every rule by the value itself exactly when some optimal flow of the program is reachable from its starting masses. If there is such a law, there is one with a finite expected settlement time. |
+| `attaining_law_iff` | One price law with the given means bounds every rule by the value itself exactly when the program has an optimal flow in which every positive edge is reachable along positive edges from a state with positive initial mass. If there is such a law, there is one with a finite expected settlement time. |
 | `value_along_gap_ray` | Along a ray that starts at feasible means and on which no gap decreases, the value is bounded exactly when the gaps at spacings larger than 2c stay fixed. Then it is nonincreasing and eventually constant. Otherwise it is eventually affine with a positive slope. |
-| `extra_count_improves_iff` | Given feasible means at the other spacings, a feasible mean at a new finest spacing h raises the value exactly when it lies outside an interval read off the linear program. The upper end of the interval is infinite exactly when 2c ≥ h. |
+| `extra_count_improves_iff` | Given feasible means at the other spacings, a feasible mean at a new finest spacing h raises the value exactly when it lies outside an interval read off the linear program. For spacing ratio p and second mean m₂, the endpoints satisfy p m₂ ≤ lower ≤ p² m₂ ≤ upper. The upper end is infinite exactly when 2c ≥ h. |
 | `joint_move_count_threshold` | The results on two spacings above, the zero values for f ≥ f_*, μ ≥ B(f_*), c ≤ d − h and for c ≥ d − h, μ ≥ F, and the joint values in the example. |
 | `example_single_counts` | In the example each of the three means alone has the value zero. |
 | `outer_rule_guarantee` | At every cost c ≥ 0, for each 1 ≤ j < p, an explicit rule has an integrable profit and expects at least the j-th line of R under every law with the two means. |
-| `two_scale_attaining_laws` | Each value R(f) or zero found for two spacings is attained by one price law that has a finite expected settlement time and bounds every rule. |
+| `two_scale_attaining_laws` | Under the hypotheses for each stated equality to R(f) or zero, a law with finite expected settlement time bounds all rules by that value. Each single-count market has its own law. |
 
 The exact statements are in `Challenge.lean`, and [the result](sources/target.md) states them in
 ordinary notation. [The guide](lean-proof.md) follows [the written proof](sources/proof.md) and says
@@ -75,8 +81,17 @@ where Lean argues differently.
 
 ## Checking the package
 
-The package uses Lean and Mathlib v4.35.0. The proofs use only the axioms `propext`,
-`Classical.choice` and `Quot.sound`.
+The toolchain in `lean-toolchain` is `leanprover/lean4:v4.35.0`. The Mathlib tag v4.35.0 in
+`lakefile.toml` resolves in `lake-manifest.json` to `56a005855ea17e0b0958f73ec801ae140b0a1679`.
+Of the 847 axiom reports in `CoarseMoveCountTradeableVolatilitySynthesis/axioms.out`, 825 list
+all three permitted axioms (`propext`, `Classical.choice` and `Quot.sound`), 11 list only
+`propext` and `Quot.sound`, seven list only `propext` and four list none.
+These reports concern the proved library.
+
+The 38 definitions and structures declared in `Challenge.lean` describe the mathematical objects.
+The local kernel audit in `CoarseMoveCountTradeableVolatilitySynthesis/receipt.json` records
+48 definition comparisons. The list in `comparator.json` selects only the 14 theorems.
+No definition receives separate comparison credit.
 
 ```sh
 lake exe cache get
@@ -87,12 +102,13 @@ lake build CoarseMoveCountTradeableVolatilitySynthesis.Verify
 ## Prior Work and Antecedents
 
 The [literature search](sources/litsearch.md) found the following related work. No theorem of these
-papers is used as a hypothesis.
+papers is used as a hypothesis. Entry C8 in that log uses the PDF address of arXiv:1802.01219.
+Entry C10 gives the short title of arXiv:0912.4533. The list below includes the subtitle.
 
 - *[Continuous-time trading and emergence of volatility](https://arxiv.org/abs/0712.1483)* (`arXiv:0712.1483`). Theorem 1 on the variation exponent of a price path. It has a single vanishing grid and no trading cost.
 - *[Robust Hedging with Proportional Transaction Costs](https://arxiv.org/abs/1302.0590)* (`arXiv:1302.0590`). Theorem 2.1, a duality for superreplication with proportional costs over approximate martingale laws with given option prices.
 - *[Belief Movement, Uncertainty Reduction, and Rational Updating](https://doi.org/10.1093/qje/qjaa043)* (`doi:10.1093/qje/qjaa043`). Proposition 1, the identity between expected movement and expected uncertainty reduction for a martingale of beliefs.
-- Abernethy, Bartlett, Frongillo and Wibisono (2013), *How to Hedge an Option Against an Adversary: Black-Scholes Pricing is Minimax Optimal* (NeurIPS 2013). Theorem 1, the limit of a hedging game against price moves with a bounded sum of squares. It has no trading cost.
+- Abernethy, Bartlett, Frongillo and Wibisono (2013), *[How to Hedge an Option Against an Adversary: Black-Scholes Pricing is Minimax Optimal](https://proceedings.neurips.cc/paper_files/paper/2013/hash/ffeed84c7cb1ae7bf4ec4bd78275bb98-Abstract.html)* (NeurIPS 2013). Theorem 1, the limit of a hedging game against price moves with a bounded sum of squares. It has no trading cost.
 - *[Multistep Bayesian strategy in coin-tossing games and its application to asset trading games in continuous time](https://arxiv.org/abs/0802.4311)* (`arXiv:0802.4311`). Lemma 4.1 on upward steps of two nested grids with ratio two, in a game without costs.
 - *[Dynamic Grid Trading Strategy: From Zero Expectation to Market Outperformance](https://arxiv.org/abs/2506.11921)* (`arXiv:2506.11921`). Claim 2, zero expected profit of a grid strategy on a fair walk without fees.
 - *[Consistent Price Systems under Model Uncertainty](https://arxiv.org/abs/1408.5510)* (`arXiv:1408.5510`). Theorem 2.6, an equivalence between a no-arbitrage condition and the existence of consistent price systems.

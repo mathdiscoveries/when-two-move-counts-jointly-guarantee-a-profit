@@ -13,10 +13,10 @@ sources:
     authors: ["Tyler B. Hughes"]
     id: "https://mathdiscoveries.org/results/when-two-move-counts-jointly-guarantee-a-profit"
     type: original-proof
-    location: "sources/target.md and sources/proof.md"
+    location: "sources/target.md"
     relationship: other
     author_endorsement: participated
-    note: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "The proof of the statements in sources/target.md is in sources/proof.md. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
   - title: "Continuous-time trading and emergence of volatility"
     authors: ["Vladimir Vovk"]
     id: "arXiv:0712.1483"
@@ -43,9 +43,9 @@ sources:
     note: "Proposition 1, the identity between expected movement and expected uncertainty reduction for a martingale of beliefs."
   - title: "How to Hedge an Option Against an Adversary: Black-Scholes Pricing is Minimax Optimal"
     authors: ["Jacob Abernethy", "Peter L. Bartlett", "Rafael Frongillo", "Andre Wibisono"]
-    id: "NeurIPS-2013-hedge-an-option"
+    id: "https://proceedings.neurips.cc/paper_files/paper/2013/hash/ffeed84c7cb1ae7bf4ec4bd78275bb98-Abstract.html"
     type: paper
-    location: "NeurIPS 2013"
+    location: "https://proceedings.neurips.cc/paper_files/paper/2013/hash/ffeed84c7cb1ae7bf4ec4bd78275bb98-Abstract.html"
     relationship: background
     author_endorsement: not-contacted
     note: "Theorem 1, the limit of a hedging game against price moves with a bounded sum of squares. It has no trading cost."
@@ -179,7 +179,7 @@ alignment:
     - name: extra_count_improves_iff
       informal: "For at least two spacings, c ≥ 0 and feasible means at all but the finest spacing h, a feasible mean m_1 at h strictly raises the value exactly when it lies outside the interval from the minimum to the supremum of the total flow in the relaxed program. With p the ratio of the two finest spacings and m_2 the mean at the second, the minimum is between p m_2 and p² m_2 and the supremum is at least p² m_2. The supremum is infinite exactly when 2c ≥ h."
     - name: joint_move_count_threshold
-      informal: "For n ≥ 3, p ≥ 2, 0 < k < n, h ≥ 1, d = ph, c ≥ d/2 and feasible means the value is R(f) for μ ≥ pF, where either mean alone has the value zero. For c ≤ d−h and f ≤ f_* it is R(f) exactly when μ ≥ B(f) and larger otherwise. It is zero for c ≤ d−h, f ≥ f_*, μ ≥ B(f_*) and for c ≥ d−h, μ ≥ F. In the example with N = 24, start 8, spacings 1 and 8, c = 4 and μ = 16 the values are 3 at ν = 128, 1/2 at ν = 129 and 0 for ν ≥ 388/3."
+      informal: "For n ≥ 3, p ≥ 2, 0 < k < n, h ≥ 1, d = ph, c ≥ d/2 and means μ ≥ min(k, n−k), ν ≥ pμ, put F = k(n−k) and f = (ν−pμ)/2. For μ ≥ pF either mean alone has value zero and the pair has value R(f). In this range R(f) is positive exactly for f < f_*, and f_* is positive exactly for c < d−h. For c ≤ d−h and f ≤ f_* it is R(f) exactly when μ ≥ B(f) and larger otherwise. It is zero for c ≤ d−h, f ≥ f_*, μ ≥ B(f_*) and for c ≥ d−h, μ ≥ F. In the example with N = 24, start 8, spacings 1 and 8, c = 4 and μ = 16 the values are 3 at ν = 128, 1/2 at ν = 129 and 0 for ν ≥ 388/3."
     - name: example_single_counts
       informal: "In the example the mean 16 at spacing 8, the mean 128 at spacing 1 and the mean 129 at spacing 1 each have the value zero alone."
     - name: outer_rule_guarantee
