@@ -1,0 +1,220 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "1c570a9215cdf43a4257f6dda14d700e5077ad62bcb478f3398f466b07f1a031",
+    "lake-manifest.json": "c91333df7f937121f549772e3296cf9193b56960562070bcf856b2532ff0c22c",
+    "lakefile.toml": "fe1eb5436102d6b0392485eeac18027e47dcbfed411db613ed14d99ebe36835e",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "fb0b8ca320e3a714257f2dc6686032edb134023381f792e6146c114370ebe5c7",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.HasMeanCount",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.mk",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.rec",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.attaining_law_iff",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.coarseBoundary",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.cutoff",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.extra_count_improves_iff",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.gap",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.gap",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.guaranteedValue",
+        "details": [
+          "iInf",
+          "iSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.integrable_value_eq",
+        "details": [
+          "iInf",
+          "iSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.joint_move_count_threshold",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.joint_move_count_threshold",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.outerPosition",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.outer_rule_guarantee",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.program_size",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.ramp",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.settleTime",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.two_scale_attaining_laws",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.two_scale_attaining_laws",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "CoarseMoveCountTradeableVolatilitySynthesis.value_eq_linear_program",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      }
+    ],
+    "nonvacuity": {
+      "CoarseMoveCountTradeableVolatilitySynthesis.attaining_law_iff": "∃ (L : ℕ) (N : ℕ) (x : ℕ) (d : Fin (L + 1) → ℕ) (_ : CoarseMoveCountTradeableVolatilitySynthesis.IsGrid N x d) (c : ℝ) (_ : 0 ≤ c) (m : Fin (L + 1) → ℝ) (_ : ∀ (i : Fin (L + 1)), 0 ≤ CoarseMoveCountTradeableVolatilitySynthesis.gap N x d m i), True",
+      "CoarseMoveCountTradeableVolatilitySynthesis.example_single_counts": "True",
+      "CoarseMoveCountTradeableVolatilitySynthesis.extra_count_improves_iff": "∃ (L : ℕ) (N : ℕ) (x : ℕ) (d : Fin (L + 2) → ℕ) (_ : CoarseMoveCountTradeableVolatilitySynthesis.IsGrid N x d) (c : ℝ) (_ : 0 ≤ c) (m : Fin (L + 1) → ℝ) (_ : ∀ (i : Fin (L + 1)), 0 ≤ CoarseMoveCountTradeableVolatilitySynthesis.gap N x (fun (j : Fin (L + 1)) => d j.succ) m i), True",
+      "CoarseMoveCountTradeableVolatilitySynthesis.feasible_means_iff": "∃ (L : ℕ) (N : ℕ) (x : ℕ) (d : Fin (L + 1) → ℕ) (_ : CoarseMoveCountTradeableVolatilitySynthesis.IsGrid N x d) (m : Fin (L + 1) → ℝ), True",
+      "CoarseMoveCountTradeableVolatilitySynthesis.integrable_value_eq": "∃ (L : ℕ) (N : ℕ) (x : ℕ) (d : Fin (L + 1) → ℕ) (_ : CoarseMoveCountTradeableVolatilitySynthesis.IsGrid N x d) (c : ℝ) (_ : 0 ≤ c) (m : Fin (L + 1) → ℝ) (_ : ∀ (i : Fin (L + 1)), 0 ≤ CoarseMoveCountTradeableVolatilitySynthesis.gap N x d m i), True",
+      "CoarseMoveCountTradeableVolatilitySynthesis.joint_move_count_threshold": "True",
+      "CoarseMoveCountTradeableVolatilitySynthesis.nearly_attaining_law": "∃ (L : ℕ) (N : ℕ) (x : ℕ) (d : Fin (L + 1) → ℕ) (_ : CoarseMoveCountTradeableVolatilitySynthesis.IsGrid N x d) (c : ℝ) (_ : 0 ≤ c) (m : Fin (L + 1) → ℝ) (_ : ∀ (i : Fin (L + 1)), 0 ≤ CoarseMoveCountTradeableVolatilitySynthesis.gap N x d m i) (ε : ℝ) (_ : 0 < ε), True",
+      "CoarseMoveCountTradeableVolatilitySynthesis.optimal_reference_rule": "∃ (L : ℕ) (N : ℕ) (x : ℕ) (d : Fin (L + 1) → ℕ) (_ : CoarseMoveCountTradeableVolatilitySynthesis.IsGrid N x d) (c : ℝ) (_ : 0 ≤ c) (m : Fin (L + 1) → ℝ) (_ : ∀ (i : Fin (L + 1)), 0 ≤ CoarseMoveCountTradeableVolatilitySynthesis.gap N x d m i), True",
+      "CoarseMoveCountTradeableVolatilitySynthesis.outer_rule_guarantee": "∃ (n : ℕ) (p : ℕ) (k : ℕ) (h : ℕ) (j : ℕ) (c : ℝ) (_ : 3 ≤ n) (_ : 0 < k) (_ : k < n) (_ : 1 ≤ h) (_ : 1 ≤ j) (_ : j < p) (_ : 0 ≤ c), True",
+      "CoarseMoveCountTradeableVolatilitySynthesis.program_size": "True",
+      "CoarseMoveCountTradeableVolatilitySynthesis.two_scale_attaining_laws": "∃ (n : ℕ) (p : ℕ) (k : ℕ) (h : ℕ) (c : ℝ) (μ : ℝ) (ν : ℝ) (_ : 3 ≤ n) (_ : 2 ≤ p) (_ : 0 < k) (_ : k < n) (_ : 1 ≤ h) (_ : ↑(p * h) ≤ 2 * c) (_ : ↑(min k (n - k)) ≤ μ) (_ : ↑p * μ ≤ ν), True",
+      "CoarseMoveCountTradeableVolatilitySynthesis.value_along_gap_ray": "∃ (L : ℕ) (N : ℕ) (x : ℕ) (d : Fin (L + 1) → ℕ) (_ : CoarseMoveCountTradeableVolatilitySynthesis.IsGrid N x d) (c : ℝ) (_ : 0 ≤ c) (m : Fin (L + 1) → ℝ) (w : Fin (L + 1) → ℝ) (_ : ∀ (i : Fin (L + 1)), 0 ≤ CoarseMoveCountTradeableVolatilitySynthesis.gap N x d m i) (_ : ∀ (i : Fin (L + 1)), CoarseMoveCountTradeableVolatilitySynthesis.gap N x d m i ≤ CoarseMoveCountTradeableVolatilitySynthesis.gap N x d (m + w) i), True",
+      "CoarseMoveCountTradeableVolatilitySynthesis.value_eq_linear_program": "∃ (L : ℕ) (N : ℕ) (x : ℕ) (d : Fin (L + 1) → ℕ) (_ : CoarseMoveCountTradeableVolatilitySynthesis.IsGrid N x d) (c : ℝ) (_ : 0 ≤ c) (m : Fin (L + 1) → ℝ) (_ : ∀ (i : Fin (L + 1)), 0 ≤ CoarseMoveCountTradeableVolatilitySynthesis.gap N x d m i), True",
+      "CoarseMoveCountTradeableVolatilitySynthesis.value_max_affine": "∃ (L : ℕ) (N : ℕ) (x : ℕ) (d : Fin (L + 1) → ℕ) (_ : CoarseMoveCountTradeableVolatilitySynthesis.IsGrid N x d) (c : ℝ) (_ : 0 ≤ c), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "CoarseMoveCountTradeableVolatilitySynthesis.attaining_law_iff": "07e710aff15e71426c33ad1a6989f7b470280a6ca1e3d1ad38a39686b3e542b6",
+      "CoarseMoveCountTradeableVolatilitySynthesis.example_single_counts": "5a87a0b0fd80d64e289f76b2b8ea05ec731b47be3aa2c9ee0239bcab91d5f48b",
+      "CoarseMoveCountTradeableVolatilitySynthesis.extra_count_improves_iff": "90b0a082dac1fb3311b514de53b27afa59d45937e5c2e1817e080b9e1bd455af",
+      "CoarseMoveCountTradeableVolatilitySynthesis.feasible_means_iff": "acd806b63f9dd7b05b0ecfd9b621c090469c298f9b2d38176ab9d8c8f4c1492c",
+      "CoarseMoveCountTradeableVolatilitySynthesis.integrable_value_eq": "1ebe47cc6beef1122230e4664b4d24ce40d7a05b1baf1f001b719851e499d0b3",
+      "CoarseMoveCountTradeableVolatilitySynthesis.joint_move_count_threshold": "ccd3b2147b22a11ae5747200123cec68eb34a4e17334dac3dc47249dc3ab88da",
+      "CoarseMoveCountTradeableVolatilitySynthesis.nearly_attaining_law": "d8361a8a793f70a7073a6106b91d979b663a63edc22d84a1e14d7444ae4d4cb8",
+      "CoarseMoveCountTradeableVolatilitySynthesis.optimal_reference_rule": "6a1720b8eb0a183675d7e54ef8151913e966f39d434078fdd3d8142c6cb6ca11",
+      "CoarseMoveCountTradeableVolatilitySynthesis.outer_rule_guarantee": "cc2d58a7ef6cf168a83dc260e43a1873c3d54e66fbc78f2308c58a530df1626e",
+      "CoarseMoveCountTradeableVolatilitySynthesis.program_size": "4d81e05a4ee84b9e275e5fe1a91257e66c147f3a19cb6300aad7126fb18eb485",
+      "CoarseMoveCountTradeableVolatilitySynthesis.two_scale_attaining_laws": "a15df689b6cee5dbe15e12412a3af2b4ebd86380feefedeb24c2a917a6ad7fc6",
+      "CoarseMoveCountTradeableVolatilitySynthesis.value_along_gap_ray": "ab420a117e372bc3a9d89b7670e7dcb1e95730be55dbaaf0c331e65be257dc8e",
+      "CoarseMoveCountTradeableVolatilitySynthesis.value_eq_linear_program": "63ba74176159fbf3ee39b107cfe139ecf103d36de899a4a6a3b4d58e4326cdfb",
+      "CoarseMoveCountTradeableVolatilitySynthesis.value_max_affine": "f2ff2c8c1cff170ba7cc0198b8955c3e047ec0218684d9211047b90748a4f4a8"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "CoarseMoveCountTradeableVolatilitySynthesis"
+}

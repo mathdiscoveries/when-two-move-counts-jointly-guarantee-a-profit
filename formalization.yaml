@@ -1,0 +1,176 @@
+version: "v0.4"
+project:
+  name: "A sharp joint profit threshold for two price movement counts that separately guarantee zero"
+  description: "Take integers n ≥ 3, p ≥ 2, h ≥ 1, 0 < k < n and put d = ph. A price starts at kd and moves by one tick until it first reaches 0 or nd. Only the finite means ν and μ of its move counts on the grids of spacing h and d are known, with μ ≥ min(k, n−k) and ν ≥ pμ. A trader starts flat, holds at most one unit, pays c per unit traded and settles free. For c ≥ d/2 and μ ≥ pk(n−k), either mean alone guarantees zero expected profit. The pair guarantees an explicit amount R(f), f = (ν−pμ)/2, positive exactly below a cutoff. For any c ≥ 0, feasible means and finite nested family of grids whose largest spacing divides the start and the upper end and has at least three steps, the value is a multiple of the minimum of a finite linear program. Lean proves all 14 compared theorems. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/when-two-move-counts-jointly-guarantee-a-profit"
+  authors: ["Tyler B. Hughes"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Tyler B. Hughes"]
+classification:
+  arxiv: ["q-fin.MF", "math.PR"]
+  msc2020: ["91G10", "90C05"]
+sources:
+  - title: "A sharp joint profit threshold for two price movement counts that separately guarantee zero"
+    authors: ["Tyler B. Hughes"]
+    id: "https://mathdiscoveries.org/results/when-two-move-counts-jointly-guarantee-a-profit"
+    type: original-proof
+    location: "sources/target.md and sources/proof.md"
+    relationship: other
+    author_endorsement: participated
+    note: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Continuous-time trading and emergence of volatility"
+    id: "arXiv:0712.1483"
+    type: paper
+    location: "https://arxiv.org/abs/0712.1483"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theorem 1 on the variation exponent of a price path. It has a single vanishing grid and no trading cost."
+  - title: "Robust Hedging with Proportional Transaction Costs"
+    id: "arXiv:1302.0590"
+    type: paper
+    location: "https://arxiv.org/abs/1302.0590"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theorem 2.1, a duality for superreplication with proportional costs over approximate martingale laws with given option prices."
+  - title: "Belief Movement, Uncertainty Reduction, and Rational Updating"
+    id: "doi:10.1093/qje/qjaa043"
+    type: paper
+    location: "https://doi.org/10.1093/qje/qjaa043"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Proposition 1, the identity between expected movement and expected uncertainty reduction for a martingale of beliefs."
+  - title: "How to Hedge an Option Against an Adversary: Black-Scholes Pricing is Minimax Optimal"
+    id: "NeurIPS-2013-hedge-an-option"
+    type: paper
+    location: "NeurIPS 2013"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theorem 1, the limit of a hedging game against price moves with a bounded sum of squares. It has no trading cost."
+  - title: "Multistep Bayesian strategy in coin-tossing games and its application to asset trading games in continuous time"
+    id: "arXiv:0802.4311"
+    type: paper
+    location: "https://arxiv.org/abs/0802.4311"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Lemma 4.1 on upward steps of two nested grids with ratio two, in a game without costs."
+  - title: "Dynamic Grid Trading Strategy: From Zero Expectation to Market Outperformance"
+    id: "arXiv:2506.11921"
+    type: paper
+    location: "https://arxiv.org/abs/2506.11921"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Claim 2, zero expected profit of a grid strategy on a fair walk without fees."
+  - title: "Consistent Price Systems under Model Uncertainty"
+    id: "arXiv:1408.5510"
+    type: paper
+    location: "https://arxiv.org/abs/1408.5510"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theorem 2.6, an equivalence between a no-arbitrage condition and the existence of consistent price systems."
+  - title: "A game-theoretic derivation of the √dt effect"
+    id: "arXiv:1802.01219"
+    type: paper
+    location: "https://arxiv.org/abs/1802.01219"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theorems 3 and 4 on game-theoretic probabilities given a bound on the sum of squared increments at one scale."
+  - title: "Model-free Analysis of Dynamic Trading Strategies"
+    id: "arXiv:2011.02870"
+    type: paper
+    location: "https://arxiv.org/abs/2011.02870"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Pathwise formulas for the number of trades and the realized profit of given rules, by excursions of a fixed size."
+  - title: "Truncated Variation, Upward Truncated Variation and Downward Truncated Variation of Brownian Motion with Drift"
+    id: "arXiv:0912.4533"
+    type: paper
+    location: "https://arxiv.org/abs/0912.4533"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Upward truncated variation as a bound on the return of any trading with a flat commission, for Brownian motion with drift."
+  - title: "Frictional martingale optimal transport and robust hedging"
+    id: "arXiv:2510.08182"
+    type: paper
+    location: "https://arxiv.org/abs/2510.08182"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theorem 2.1, a strong duality with frictions under marginal constraints."
+  - title: "Consistent price systems and superhedging under model uncertainty with transaction costs and short-sale constraints"
+    id: "arXiv:2608.21873"
+    type: paper
+    location: "https://arxiv.org/abs/2608.21873"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Superhedging duality on finite trees by separation and linear programming duality."
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "CoarseMoveCountTradeableVolatilitySynthesis"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "CoarseMoveCountTradeableVolatilitySynthesis/Verify.lean"
+  sanity_file: "CoarseMoveCountTradeableVolatilitySynthesis/Sanity.lean"
+verification:
+  status: "verified"
+  compared_theorems: 14
+  exact_claims: 16
+  total_claims: 16
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+related_formalizations:
+  - id: "coarse-move-count-tradeable-volatility-disprove"
+    relationship: independent
+    note: "Lean 4 package by the same author on the guaranteed value when one count is known. The present package does not import it, and no code is shared."
+status:
+  scope: "All 14 theorems of Challenge.lean, under the hypotheses they state. No cited result is assumed."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "The models wrote the Lean statements and proofs. The Lean kernel checks the library, and Verify.lean prints the axioms of its public theorems. Challenge.lean holds one placeholder for each compared theorem."
+      prompting_notes: "The models worked from the written statement and proof in sources/."
+  spend_usd: "not tracked"
+  notes: "The human author built and operated the automated workflow and oversees release decisions. AI systems handled mathematical discovery, proof drafting and Lean 4 formalization. The Lean 4 kernel checked the library during lake build, and Verify.lean reported the axioms. Challenge.lean contains specification placeholders for the comparator. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Specific AI model names and versions are not included in this archive."
+fidelity:
+  divergences: "All claims keep their full range. The seed of a rule is one real number with any law. Several proofs differ from the written one. Linear programming duality is replaced by elimination of variables, the necessity of the reachability test uses a fixed point on the infinite tree of moves, and one two-parameter family of flows replaces the corner laws for two spacings. See lean-proof.md."
+review:
+  status: unchecked
+  reviewers: []
+alignment:
+  namespace: "CoarseMoveCountTradeableVolatilitySynthesis"
+  theorems:
+    - name: feasible_means_iff
+      informal: "For nested grids as in IsGrid, some price law has the finite means m exactly when every gap is nonnegative."
+    - name: value_eq_linear_program
+      informal: "For such grids, every cost c ≥ 0 and all means with nonnegative gaps, the linear program in units of the finest spacing has a minimum, and the guaranteed value is the finest spacing times this minimum."
+    - name: program_size
+      informal: "One constant C bounds the numbers of variables and constraints of the linearized program by C M^4 for all such grids and all c ≥ 0, where M is N divided by the finest spacing."
+    - name: value_max_affine
+      informal: "For fixed grids and fixed c ≥ 0 the value is the maximum of finitely many affine functions of the means wherever all gaps are nonnegative."
+    - name: optimal_reference_rule
+      informal: "At c ≥ 0 and nonnegative gaps some rule without a seed trades only at time zero and when the finest reference changes, to a position given by the current references and the position held. Under every law with the means its profit is integrable and its expected profit is at least the value."
+    - name: integrable_value_eq
+      informal: "At c ≥ 0 and nonnegative gaps the supremum over the rules with integrable profit under every law with the means equals the value."
+    - name: nearly_attaining_law
+      informal: "At c ≥ 0 and nonnegative gaps, for every ε > 0 one price law with exactly these means and a finite expected settlement time bounds the expected profit of every rule by the value plus ε."
+    - name: attaining_law_iff
+      informal: "At c ≥ 0 and nonnegative gaps, one price law with these means bounds every rule by the value exactly when the program has an optimal flow whose positive edges can all be reached along positive edges from a copy with positive initial mass. If such a law exists, there is one with a finite expected settlement time."
+    - name: value_along_gap_ray
+      informal: "Let c ≥ 0, let the gaps of m be nonnegative and let no gap decrease from m to m + w. Along m + t w, t ≥ 0, the value is bounded exactly when the gaps at all spacings larger than 2c are constant. It is then nonincreasing and eventually constant, and otherwise eventually affine with positive slope."
+    - name: extra_count_improves_iff
+      informal: "For at least two spacings, c ≥ 0 and feasible means at all but the finest spacing h, a feasible mean m_1 at h strictly raises the value exactly when it lies outside the interval from the minimum to the supremum of the total flow in the relaxed program. With p the ratio of the two finest spacings and m_2 the mean at the second, the minimum is between p m_2 and p² m_2 and the supremum is at least p² m_2. The supremum is infinite exactly when 2c ≥ h."
+    - name: joint_move_count_threshold
+      informal: "For n ≥ 3, p ≥ 2, 0 < k < n, h ≥ 1, d = ph, c ≥ d/2 and feasible means the value is R(f) for μ ≥ pF, where either mean alone has the value zero. For c ≤ d−h and f ≤ f_* it is R(f) exactly when μ ≥ B(f) and larger otherwise. It is zero for c ≤ d−h, f ≥ f_*, μ ≥ B(f_*) and for c ≥ d−h, μ ≥ F. In the example with N = 24, start 8, spacings 1 and 8, c = 4 and μ = 16 the values are 3 at ν = 128, 1/2 at ν = 129 and 0 for ν ≥ 388/3."
+    - name: example_single_counts
+      informal: "In the example the mean 16 at spacing 8, the mean 128 at spacing 1 and the mean 129 at spacing 1 each have the value zero alone."
+    - name: outer_rule_guarantee
+      informal: "For n ≥ 3, 0 < k < n, h ≥ 1, 1 ≤ j < p and c ≥ 0, the outer rule with index j has integrable profit and expected profit at least the j-th line of R at f = (ν − pμ)/2 under every price law with the finite means ν and μ."
+    - name: two_scale_attaining_laws
+      informal: "In the setting of joint_move_count_threshold, each value R(f) or zero stated there, for the pair or for one mean, is attained by one price law with a finite expected settlement time that bounds every rule by the value."

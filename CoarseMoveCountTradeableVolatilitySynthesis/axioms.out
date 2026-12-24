@@ -1,0 +1,1421 @@
+'CoarseMoveCountTradeableVolatilitySynthesis.feasible_means_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.value_eq_linear_program' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.program_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.value_max_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.optimal_reference_rule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.integrable_value_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.nearly_attaining_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.attaining_law_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.value_along_gap_ray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.extra_count_improves_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.joint_move_count_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.example_single_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.outer_rule_guarantee' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.two_scale_attaining_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Attain.costlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Attain.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Attain.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Attain.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Attain.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Attain.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Attain.value_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Attain.widen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Banded.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Banded.trade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.CapsEveryRule.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.FollowsReferences.upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.Mixtures.combine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.cap_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.continuous_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.continuous_payoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.event_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.extended_guarantee' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.lower_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.measurable_payoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.mix_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.mix_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.profit_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.pure_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.pure_profit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.short_alternative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.simultaneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.splice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Game.value_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get40' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get46' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get47' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get49' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get50' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get51' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get52' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.get9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.market' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.HalfTick.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.at_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.changed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.divides_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.divides_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.excursion_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.gap_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.gaps_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.initial_state' depends on axioms: [propext, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.last_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.mul_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.mul_state' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.near_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.num_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.realize_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.realize_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.same_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.scale_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.scale_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.scaled_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.scaled_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.scales_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.single_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.single_trips' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.state_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.timely' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.travel_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.trip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.trips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsGrid.with_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsPricePath.before' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsPricePath.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.IsPricePath.unit_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Described.absolute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Described.all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Described.and' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Described.column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Described.columns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Described.zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Support.accounts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Support.action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Support.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Support.closing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Support.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Support.drift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Support.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Support.expected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Support.no_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Support.opening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Support.path_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Support.select' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Support.start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Support.terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.Support.trader' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.accrued_final' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.best_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.copy_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.described_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.described_system' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.edge_decompose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.eval_rhs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.interval_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.label_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.labels_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.minimum_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.reserve_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.residual_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.system_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.LP.system_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Ladder.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Ladder.coarse_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Ladder.coarse_only' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Ladder.coarse_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Ladder.fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Ladder.fine_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Ladder.fine_only' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Ladder.fine_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Ladder.market' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Ladder.sum32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Ladder.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Ladder.zero_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.CostLe.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.CostLe.exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.CostLe.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.CostLe.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.CostLe.refine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.CostLe.shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.CostLe.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.CostLe.split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.CostLe.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.CostLe.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.From.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.From.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.bal_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.filter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.out_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.position' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.refine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.tick_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.IsNet.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.Piece.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.Piece.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.Piece.single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.Piece.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.Piece.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.Piece.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.Reach.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.Reach.attach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.Reach.refine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.Reach.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.Reach.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.Valid.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.add_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.back_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.back_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.best_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.block_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.block_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.block_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.cash_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.changed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.coarse_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.coarse_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.copy_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.copy_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.copy_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.corr_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.corr_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.corr_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.corr_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.corr_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.corr_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.count_nested' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.count_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.count_refine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.count_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.count_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.count_track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.cut_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.cut_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.deep_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.deep_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.deep_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.deep_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.edge_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.family_bal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.family_drift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.family_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.family_piece' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.family_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.fan_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.filter_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.filter_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.flow_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.flow_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.flow_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.flow_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.flow_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.flow_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.fst_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.halve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.hub_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.init_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.left_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.level_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.lift_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.lift_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.link_bal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.link_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.link_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.link_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.link_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.local_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.loop_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.marginal_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.masses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.move_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.ne_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.ne_refine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.ne_refineInit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.ne_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.ne_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.ne_track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.not_multiple' depends on axioms: [propext, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.outer_bal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.outer_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.outer_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.outer_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_fan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_refine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_refineInit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pair_zero_fun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.price_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pt_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pt_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pt_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pt_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pt_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pt_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pt_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.pt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.refineInit_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.refineInit_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.refine_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.refine_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.refine_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.refine_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.right_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.run_bal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.run_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.run_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.run_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.share_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.share_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.share_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.share_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.share_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.share_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.shift_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.shift_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.slide_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.smul_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.snd_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.split_bal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.split_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.split_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.split_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.stage_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.stage_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.step_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.step_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.steps_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.steps_refine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.sum_into' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.sum_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.sum_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.sum_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.sum_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.tilt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.track_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.track_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.track_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.track_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.upper_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Net.used_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Balance.hasSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Balance.limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Balance.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Balance.partial_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Balance.reachable_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Balance.summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.avg_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.avg_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.avg_state' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.avg_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.generation_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.integrable_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.integral_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.law_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.partial_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.slice_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.sum_hist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.sum_reward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.terminal_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.total_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.total_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.total_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.total_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.wt_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Chain.wt_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Diagram.Market.cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Diagram.Market.mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Diagram.Market.shadow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Diagram.Valid.reaches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Diagram.Valid.transitions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Diagram.Valid.weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Diagram.branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.Shadow.cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.Shadow.lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.Shadow.next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.Shadow.pays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.Tracks.correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.Tracks.increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.Tracks.mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.Tracks.signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.agree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.at_stop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.changes_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.changes_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.finite_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.integrable_of_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.law_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.path_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.path_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Occupation.Walk.prefix_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.Market.account' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.Market.budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.Market.center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.Market.fine_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.Market.guarantee' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.Market.holding_rule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.Market.last_trade' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.Market.middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.Market.pos' does not depend on any axioms
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.Market.profit_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.Market.profit_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.Market.tick' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.book_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.book_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.clip_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.clip_mono' depends on axioms: [propext, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.clip_zero' depends on axioms: [propext, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.potential_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.retreat_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.retreats_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.step_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.turnover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.up_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.up_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.weight_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.weight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Outer.weight_zero' depends on axioms: [propext, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Prefix.displacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Prefix.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Prefix.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Prefix.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Prefix.near' depends on axioms: [propext, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Prefix.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Prefix.take' does not depend on any axioms
+'CoarseMoveCountTradeableVolatilitySynthesis.Prefix.travel_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Realizes.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.attaining_law_iff_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.boundary_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.boundary_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.cap_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.cap_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.copies_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.copies_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.costs_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.costs_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.count_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.count_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.cutoff_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.cutoff_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.defined_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.defined_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.edges_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.edges_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.example_tail_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.expected_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.expected_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.extended_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.extended_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.extra_count_improves_iff_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.feasible_means_iff_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.final_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.fine_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.fine_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flat_defined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flat_profit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_cost_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_cost_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_count_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_count_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.flow_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.follows_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.follows_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.gap_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.gap_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.grid_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.grid_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.holding_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.holding_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.initial_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.integrable_value_eq_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.joint_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.joint_move_count_threshold_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.joint_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.labels_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.labels_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.last_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.law_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.law_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.list_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.list_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.many_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.many_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.mean_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.mean_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.move_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.move_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.nearly_attaining_law_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.next_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.next_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.nonnegative_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.one_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.one_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.optimal_reference_rule_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.outer_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.outer_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.outer_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.outer_rule_guarantee_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.path_bad' depends on axioms: [propext]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.path_ok' depends on axioms: [propext, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.previous_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.previous_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.profit_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.profit_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.program_size_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.ramp_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.ramp_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.ramp_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.reachable_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.reachable_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.reference_bad' depends on axioms: [propext]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.reference_ok' depends on axioms: [propext]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.rule_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.rule_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.settlement_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.settlement_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.start_copy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.stop_copy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.terminal_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.totals_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.totals_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.two_scale_attaining_laws_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_along_gap_ray_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_eq_linear_program_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_max_affine_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.value_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.vertices_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.vertices_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Sanity.zero_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Straight.between' depends on axioms: [propext, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Straight.no_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Straight.take' does not depend on any axioms
+'CoarseMoveCountTradeableVolatilitySynthesis.Straight.travel_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get40' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get46' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get47' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get49' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get50' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get51' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get52' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.get9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.market' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tail.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get40' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get46' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get47' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.get9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.market' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Three.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tree.flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tree.mass_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tree.mass_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tree.mass_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tree.mass_vector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tree.mass_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tree.parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tree.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.Tree.vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.along_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.along_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.along_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.attach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.attach_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.attain_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.attain_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.band_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.bands_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.boundary_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.boundary_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.cap_of_seed_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.cap_payoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.capped_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.cash_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.cash_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.chance_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.chance_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.chance_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.chance_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.combined_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.cons_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.cons_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.cons_injective' depends on axioms: [propext]
+'CoarseMoveCountTradeableVolatilitySynthesis.cons_later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.cutoff_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.cutoff_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.cutoff_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.cutoff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.event_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.eventually_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.example_guarantees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.example_joint_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.example_positive_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.extended_defined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.extended_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.family_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.feedback_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.feedback_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.finite_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.finite_profit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.flow_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.follow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.follow_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.follow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.gap_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.gap_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.hasSum_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.hasSum_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.hasSum_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.holding_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.integral_along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.integral_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.joint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.joint_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.labels_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.large_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.list_holding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.list_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.list_profit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.measurable_along' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.measurable_profit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.measurable_record' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.measurable_settlement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.mem_relaxed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.move_jump' depends on axioms: [propext]
+'CoarseMoveCountTradeableVolatilitySynthesis.neighbours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.net_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.next_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.not_cons' does not depend on any axioms
+'CoarseMoveCountTradeableVolatilitySynthesis.offset_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.optimal_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.pair_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.pair_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.pair_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.pair_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.pair_units' depends on axioms: [propext]
+'CoarseMoveCountTradeableVolatilitySynthesis.positive_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.prev_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.previous_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.profit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.program_guarantee' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.program_le_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.program_min_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.ramp_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.ramp_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.ramp_le_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.ramp_lt_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.ramp_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.ramp_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.ramp_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.reachable_attain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.record_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.record_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.record_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.record_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.record_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.reference_congr' depends on axioms: [propext, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.reference_hit' depends on axioms: [propext]
+'CoarseMoveCountTradeableVolatilitySynthesis.refined_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.returns_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.returns_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.square_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.state_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.trace_congr' depends on axioms: [propext, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.trace_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.trace_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.travel_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.travel_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.travel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.unit_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.updated_near' depends on axioms: [propext, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.value_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.value_le_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.value_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.vertex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.vertex_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.vertex_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseMoveCountTradeableVolatilitySynthesis.zero_attain' depends on axioms: [propext, Classical.choice, Quot.sound]

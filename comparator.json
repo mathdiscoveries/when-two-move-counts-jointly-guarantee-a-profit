@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CoarseMoveCountTradeableVolatilitySynthesis.feasible_means_iff",
+    "CoarseMoveCountTradeableVolatilitySynthesis.value_eq_linear_program",
+    "CoarseMoveCountTradeableVolatilitySynthesis.program_size",
+    "CoarseMoveCountTradeableVolatilitySynthesis.value_max_affine",
+    "CoarseMoveCountTradeableVolatilitySynthesis.optimal_reference_rule",
+    "CoarseMoveCountTradeableVolatilitySynthesis.integrable_value_eq",
+    "CoarseMoveCountTradeableVolatilitySynthesis.nearly_attaining_law",
+    "CoarseMoveCountTradeableVolatilitySynthesis.attaining_law_iff",
+    "CoarseMoveCountTradeableVolatilitySynthesis.value_along_gap_ray",
+    "CoarseMoveCountTradeableVolatilitySynthesis.extra_count_improves_iff",
+    "CoarseMoveCountTradeableVolatilitySynthesis.joint_move_count_threshold",
+    "CoarseMoveCountTradeableVolatilitySynthesis.example_single_counts",
+    "CoarseMoveCountTradeableVolatilitySynthesis.outer_rule_guarantee",
+    "CoarseMoveCountTradeableVolatilitySynthesis.two_scale_attaining_laws"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

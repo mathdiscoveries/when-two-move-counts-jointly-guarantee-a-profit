@@ -1,0 +1,88 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "A sharp joint profit threshold for two price movement counts that separately guarantee zero",
+  "description": "Take integers n ≥ 3, p ≥ 2, h ≥ 1, 0 < k < n and put d = ph. A price starts at kd and moves by one tick until it first reaches 0 or nd. Only the finite means ν and μ of its move counts on the grids of spacing h and d are known, with μ ≥ min(k, n−k) and ν ≥ pμ. A trader starts flat, holds at most one unit, pays c per unit traded and settles free. For c ≥ d/2 and μ ≥ pk(n−k), either mean alone guarantees zero expected profit. The pair guarantees an explicit amount R(f), f = (ν−pμ)/2, positive exactly below a cutoff. For any c ≥ 0, feasible means and finite nested family of grids whose largest spacing divides the start and the upper end and has at least three steps, the value is a multiple of the minimum of a finite linear program. Lean proves all 14 compared theorems. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/when-two-move-counts-jointly-guarantee-a-profit",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "transaction costs",
+    "linear programming",
+    "q-fin.MF",
+    "math.PR",
+    "MSC 2020: 91G10",
+    "MSC 2020: 90C05"
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems.",
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/when-two-move-counts-jointly-guarantee-a-profit",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:0712.1483",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1302.0590",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1093/qje/qjaa043",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:0802.4311",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2506.11921",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1408.5510",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1802.01219",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2011.02870",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:0912.4533",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2510.08182",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2608.21873",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
