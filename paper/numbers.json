@@ -1,0 +1,28 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "last zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "value at 128",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "value at 129",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "value at 388/3",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {}
+}
